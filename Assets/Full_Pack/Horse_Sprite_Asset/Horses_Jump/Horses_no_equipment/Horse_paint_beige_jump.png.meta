@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: b5ab663ee351c34428a8764013106a22
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7093818548050587237
+    second: Horse_paint_beige_jump_0
+  - first:
+      213: -1710265154975753226
+    second: Horse_paint_beige_jump_1
+  - first:
+      213: 2541428852961098806
+    second: Horse_paint_beige_jump_2
+  - first:
+      213: -7893386542183633564
+    second: Horse_paint_beige_jump_3
+  - first:
+      213: 331681552760171280
+    second: Horse_paint_beige_jump_4
+  - first:
+      213: 4389898548380395548
+    second: Horse_paint_beige_jump_5
+  - first:
+      213: 3548887105340944202
+    second: Horse_paint_beige_jump_6
+  - first:
+      213: 1068530491712274075
+    second: Horse_paint_beige_jump_7
+  - first:
+      213: 1645148775453178520
+    second: Horse_paint_beige_jump_8
+  - first:
+      213: -7725756589180296896
+    second: Horse_paint_beige_jump_9
+  - first:
+      213: -8107463084927960904
+    second: Horse_paint_beige_jump_10
+  - first:
+      213: -4317196884625855793
+    second: Horse_paint_beige_jump_11
+  - first:
+      213: 4762429842681892160
+    second: Horse_paint_beige_jump_12
+  - first:
+      213: 2474365373254346102
+    second: Horse_paint_beige_jump_13
+  - first:
+      213: -7043686715309405775
+    second: Horse_paint_beige_jump_14
+  - first:
+      213: -7735051969866758949
+    second: Horse_paint_beige_jump_15
+  - first:
+      213: 5962245813567870828
+    second: Horse_paint_beige_jump_16
+  - first:
+      213: -2286075360452625424
+    second: Horse_paint_beige_jump_17
+  - first:
+      213: 6162534666314924285
+    second: Horse_paint_beige_jump_18
+  - first:
+      213: 2529579702033040691
+    second: Horse_paint_beige_jump_19
+  - first:
+      213: 3964058151355118374
+    second: Horse_paint_beige_jump_20
+  - first:
+      213: -1647538948869974302
+    second: Horse_paint_beige_jump_21
+  - first:
+      213: 3660703505073758121
+    second: Horse_paint_beige_jump_22
+  - first:
+      213: -7762643841966958875
+    second: Horse_paint_beige_jump_23
+  - first:
+      213: 228052194946524283
+    second: Horse_paint_beige_jump_24
+  - first:
+      213: -3113830374615847354
+    second: Horse_paint_beige_jump_25
+  - first:
+      213: 5782305554737834647
+    second: Horse_paint_beige_jump_26
+  - first:
+      213: 8899568150394541941
+    second: Horse_paint_beige_jump_27
+  - first:
+      213: 1670015172106207936
+    second: Horse_paint_beige_jump_28
+  - first:
+      213: 6357218900596938754
+    second: Horse_paint_beige_jump_29
+  - first:
+      213: 2106592950582121681
+    second: Horse_paint_beige_jump_30
+  - first:
+      213: -7378678945528257726
+    second: Horse_paint_beige_jump_31
+  - first:
+      213: -3770325572626672201
+    second: Horse_paint_beige_jump_32
+  - first:
+      213: 394169647531039958
+    second: Horse_paint_beige_jump_33
+  - first:
+      213: 5703465455527768705
+    second: Horse_paint_beige_jump_34
+  - first:
+      213: -7136545319577541779
+    second: Horse_paint_beige_jump_35
+  - first:
+      213: 8883363975556324303
+    second: Horse_paint_beige_jump_36
+  - first:
+      213: 3412999660294704790
+    second: Horse_paint_beige_jump_37
+  - first:
+      213: 6711579701311206168
+    second: Horse_paint_beige_jump_38
+  - first:
+      213: -3779297370862770616
+    second: Horse_paint_beige_jump_39
+  - first:
+      213: -235121670806611081
+    second: Horse_paint_beige_jump_40
+  - first:
+      213: -6219758854170121337
+    second: Horse_paint_beige_jump_41
+  - first:
+      213: 4891556410685213517
+    second: Horse_paint_beige_jump_42
+  - first:
+      213: 6772800251452022095
+    second: Horse_paint_beige_jump_43
+  - first:
+      213: -7399231742853485565
+    second: Horse_paint_beige_jump_44
+  - first:
+      213: 5302824762451779580
+    second: Horse_paint_beige_jump_45
+  - first:
+      213: 8341835175838319809
+    second: Horse_paint_beige_jump_46
+  - first:
+      213: -6910550946853746985
+    second: Horse_paint_beige_jump_47
+  - first:
+      213: -5101512566556154847
+    second: Horse_paint_beige_jump_48
+  - first:
+      213: 2974284393281867336
+    second: Horse_paint_beige_jump_49
+  - first:
+      213: -2912991734250965071
+    second: Horse_paint_beige_jump_50
+  - first:
+      213: -6431879287621303706
+    second: Horse_paint_beige_jump_51
+  - first:
+      213: -7138969383920402987
+    second: Horse_paint_beige_jump_52
+  - first:
+      213: -2038804198389929021
+    second: Horse_paint_beige_jump_53
+  - first:
+      213: -8839956875062052308
+    second: Horse_paint_beige_jump_54
+  - first:
+      213: 8406546597065225643
+    second: Horse_paint_beige_jump_55
+  - first:
+      213: 1098561913077099143
+    second: Horse_paint_beige_jump_56
+  - first:
+      213: 377039903642219161
+    second: Horse_paint_beige_jump_57
+  - first:
+      213: -771133784168673203
+    second: Horse_paint_beige_jump_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 245
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ee1a1826e427260800000000000000
+      internalID: 7093818548050587237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 245
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb11f527eae348e0800000000000000
+      internalID: -1710265154975753226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 245
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cbca2a318f44320800000000000000
+      internalID: 2541428852961098806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_3
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 245
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46dab46c2ce057290800000000000000
+      internalID: -7893386542183633564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_4
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 245
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01be1da6d9e5a9400800000000000000
+      internalID: 331681552760171280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_5
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 245
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c186738987d0cec30800000000000000
+      internalID: 4389898548380395548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 245
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fafcdf40e204130800000000000000
+      internalID: 3548887105340944202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_7
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 251
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9efe2622de24de00800000000000000
+      internalID: 1068530491712274075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_8
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 262
+        width: 64
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a3e8b481eb4d610800000000000000
+      internalID: 1645148775453178520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_9
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 257
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04166c0a05998c490800000000000000
+      internalID: -7725756589180296896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_10
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 245
+        width: 70
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8b64987418c7f80800000000000000
+      internalID: -8107463084927960904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_11
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 245
+        width: 69
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcae3729e4c3614c0800000000000000
+      internalID: -4317196884625855793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_12
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 245
+        width: 67
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d06c0a5bc871240800000000000000
+      internalID: 4762429842681892160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_13
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 245
+        width: 71
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6752a5d7236b65220800000000000000
+      internalID: 2474365373254346102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_14
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 245
+        width: 71
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b948d0604ccf3e90800000000000000
+      internalID: -7043686715309405775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_15
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 245
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd408e8273397a490800000000000000
+      internalID: -7735051969866758949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_16
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 163
+        width: 74
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67d5456af62eb250800000000000000
+      internalID: 5962245813567870828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_17
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 163
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbb272629a3640e0800000000000000
+      internalID: -2286075360452625424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_18
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 163
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df04bb5e0a8b58550800000000000000
+      internalID: 6162534666314924285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_19
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 163
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335c7b2365fda1320800000000000000
+      internalID: 2529579702033040691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_20
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 163
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623738cd2e9230730800000000000000
+      internalID: 3964058151355118374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_21
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 163
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e61cf61e04c229e0800000000000000
+      internalID: -1647538948869974302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_22
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 163
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afd2ff417e6dc230800000000000000
+      internalID: 3660703505073758121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_23
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 169
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e69fa1dd8c854490800000000000000
+      internalID: -7762643841966958875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_24
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 180
+        width: 64
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74290653443a2300800000000000000
+      internalID: 228052194946524283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_25
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 175
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e6336a5c379c4d0800000000000000
+      internalID: -3113830374615847354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_26
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 163
+        width: 70
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79aaaec1440ee3050800000000000000
+      internalID: 5782305554737834647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_27
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 163
+        width: 69
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57795a2b41e918b70800000000000000
+      internalID: 8899568150394541941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_28
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 163
+        width: 67
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c247ee63f51d2710800000000000000
+      internalID: 1670015172106207936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_29
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 163
+        width: 71
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208da7978e0693850800000000000000
+      internalID: 6357218900596938754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_30
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 163
+        width: 71
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d41ac9902f1c3d10800000000000000
+      internalID: 2106592950582121681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_31
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 163
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243622cc79aa99990800000000000000
+      internalID: -7378678945528257726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_32
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 81
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b514042edc1dabc0800000000000000
+      internalID: -3770325572626672201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_33
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 81
+        width: 20
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc145eb43f587500800000000000000
+      internalID: 394169647531039958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_34
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 84
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182b1711d97c62f40800000000000000
+      internalID: 5703465455527768705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_35
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 83
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63aa17c7d5e5fc90800000000000000
+      internalID: -7136545319577541779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_36
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 94
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb598d387c084b70800000000000000
+      internalID: 8883363975556324303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_37
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 95
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e0562bb196d5f20800000000000000
+      internalID: 3412999660294704790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_38
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 104
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813706acd22542d50800000000000000
+      internalID: 6711579701311206168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_39
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 108
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8462825901d3d8bc0800000000000000
+      internalID: -3779297370862770616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_40
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 99
+        width: 20
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b539c061eacbcf0800000000000000
+      internalID: -235121670806611081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_41
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 88
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b699c964afea9a0800000000000000
+      internalID: -6219758854170121337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_42
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 85
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b4da193ac42e340800000000000000
+      internalID: 4891556410685213517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_43
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 83
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d5972e1f1ddfd50800000000000000
+      internalID: 6772800251452022095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_44
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 83
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c6c64cee5a05990800000000000000
+      internalID: -7399231742853485565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_45
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff5510a60b679940800000000000000
+      internalID: 5302824762451779580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_46
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c483be35e624c370800000000000000
+      internalID: 8341835175838319809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_47
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 3
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d60b8a078ac810a0800000000000000
+      internalID: -6910550946853746985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_48
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124aa358959c339b0800000000000000
+      internalID: -5101512566556154847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_49
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ecd82b5e7c64920800000000000000
+      internalID: 2974284393281867336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_50
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7725e8379f297d0800000000000000
+      internalID: -2912991734250965071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_51
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 6
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662c32f8ddf5db6a0800000000000000
+      internalID: -6431879287621303706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_52
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 12
+        width: 20
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ddf8015b294dec90800000000000000
+      internalID: -7138969383920402987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_53
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 21
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cba4643266b4b3e0800000000000000
+      internalID: -2038804198389929021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_54
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 16
+        width: 20
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a7728ee0a225580800000000000000
+      internalID: -8839956875062052308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_55
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 7
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba577d9179d0aa470800000000000000
+      internalID: 8406546597065225643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_56
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78aebb05d30ee3f00800000000000000
+      internalID: 1098561913077099143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_57
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 2
+        width: 20
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992fdb27bc38b3500800000000000000
+      internalID: 377039903642219161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_beige_jump_58
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 0
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40d250b8e16c45f0800000000000000
+      internalID: -771133784168673203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Horse_paint_beige_jump_0: 7093818548050587237
+      Horse_paint_beige_jump_1: -1710265154975753226
+      Horse_paint_beige_jump_10: -8107463084927960904
+      Horse_paint_beige_jump_11: -4317196884625855793
+      Horse_paint_beige_jump_12: 4762429842681892160
+      Horse_paint_beige_jump_13: 2474365373254346102
+      Horse_paint_beige_jump_14: -7043686715309405775
+      Horse_paint_beige_jump_15: -7735051969866758949
+      Horse_paint_beige_jump_16: 5962245813567870828
+      Horse_paint_beige_jump_17: -2286075360452625424
+      Horse_paint_beige_jump_18: 6162534666314924285
+      Horse_paint_beige_jump_19: 2529579702033040691
+      Horse_paint_beige_jump_2: 2541428852961098806
+      Horse_paint_beige_jump_20: 3964058151355118374
+      Horse_paint_beige_jump_21: -1647538948869974302
+      Horse_paint_beige_jump_22: 3660703505073758121
+      Horse_paint_beige_jump_23: -7762643841966958875
+      Horse_paint_beige_jump_24: 228052194946524283
+      Horse_paint_beige_jump_25: -3113830374615847354
+      Horse_paint_beige_jump_26: 5782305554737834647
+      Horse_paint_beige_jump_27: 8899568150394541941
+      Horse_paint_beige_jump_28: 1670015172106207936
+      Horse_paint_beige_jump_29: 6357218900596938754
+      Horse_paint_beige_jump_3: -7893386542183633564
+      Horse_paint_beige_jump_30: 2106592950582121681
+      Horse_paint_beige_jump_31: -7378678945528257726
+      Horse_paint_beige_jump_32: -3770325572626672201
+      Horse_paint_beige_jump_33: 394169647531039958
+      Horse_paint_beige_jump_34: 5703465455527768705
+      Horse_paint_beige_jump_35: -7136545319577541779
+      Horse_paint_beige_jump_36: 8883363975556324303
+      Horse_paint_beige_jump_37: 3412999660294704790
+      Horse_paint_beige_jump_38: 6711579701311206168
+      Horse_paint_beige_jump_39: -3779297370862770616
+      Horse_paint_beige_jump_4: 331681552760171280
+      Horse_paint_beige_jump_40: -235121670806611081
+      Horse_paint_beige_jump_41: -6219758854170121337
+      Horse_paint_beige_jump_42: 4891556410685213517
+      Horse_paint_beige_jump_43: 6772800251452022095
+      Horse_paint_beige_jump_44: -7399231742853485565
+      Horse_paint_beige_jump_45: 5302824762451779580
+      Horse_paint_beige_jump_46: 8341835175838319809
+      Horse_paint_beige_jump_47: -6910550946853746985
+      Horse_paint_beige_jump_48: -5101512566556154847
+      Horse_paint_beige_jump_49: 2974284393281867336
+      Horse_paint_beige_jump_5: 4389898548380395548
+      Horse_paint_beige_jump_50: -2912991734250965071
+      Horse_paint_beige_jump_51: -6431879287621303706
+      Horse_paint_beige_jump_52: -7138969383920402987
+      Horse_paint_beige_jump_53: -2038804198389929021
+      Horse_paint_beige_jump_54: -8839956875062052308
+      Horse_paint_beige_jump_55: 8406546597065225643
+      Horse_paint_beige_jump_56: 1098561913077099143
+      Horse_paint_beige_jump_57: 377039903642219161
+      Horse_paint_beige_jump_58: -771133784168673203
+      Horse_paint_beige_jump_6: 3548887105340944202
+      Horse_paint_beige_jump_7: 1068530491712274075
+      Horse_paint_beige_jump_8: 1645148775453178520
+      Horse_paint_beige_jump_9: -7725756589180296896
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

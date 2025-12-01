@@ -1,0 +1,3536 @@
+fileFormatVersion: 2
+guid: 128e238b4ac30ca4898236e804997107
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 578405051338154439
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_0
+  - first:
+      213: -6001663848212906801
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_1
+  - first:
+      213: 1745079320552587080
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_2
+  - first:
+      213: -8375903133877443810
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_3
+  - first:
+      213: 5178374249073071926
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_4
+  - first:
+      213: 1022021462714770255
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_5
+  - first:
+      213: -4792697797354772548
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_6
+  - first:
+      213: -6089167062114574963
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_7
+  - first:
+      213: 4998260089606107970
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_8
+  - first:
+      213: -434938496764378935
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_9
+  - first:
+      213: -5039689005737564167
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_10
+  - first:
+      213: -1589738482870855134
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_11
+  - first:
+      213: -2264267851414337194
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_12
+  - first:
+      213: 3957450036066641500
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_13
+  - first:
+      213: -6333066494448445323
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_14
+  - first:
+      213: -3107486678898930827
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_15
+  - first:
+      213: -5153176472973966892
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_16
+  - first:
+      213: 3243943514079351749
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_17
+  - first:
+      213: 8671755799803944184
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_18
+  - first:
+      213: 4183181122375505982
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_19
+  - first:
+      213: -1712963414535461510
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_20
+  - first:
+      213: -8497371723918291098
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_21
+  - first:
+      213: -1250877933452232241
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_22
+  - first:
+      213: 9155975001939173822
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_23
+  - first:
+      213: -917380294481055639
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_24
+  - first:
+      213: 9088571794256015374
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_25
+  - first:
+      213: 8565171442962832487
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_26
+  - first:
+      213: 5931089567199999419
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_27
+  - first:
+      213: 3317705686079730842
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_28
+  - first:
+      213: -8418828246155456032
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_29
+  - first:
+      213: -7774062461402400740
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_30
+  - first:
+      213: 2235783521298950904
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_31
+  - first:
+      213: 5293935390324847966
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_32
+  - first:
+      213: 1061497517444714473
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_33
+  - first:
+      213: -2260287058794057027
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_34
+  - first:
+      213: 4950845768433172535
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_35
+  - first:
+      213: -4301259386259519171
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_36
+  - first:
+      213: 978704623010389132
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_37
+  - first:
+      213: 2428585954822410637
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_38
+  - first:
+      213: -900126158106713247
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_39
+  - first:
+      213: -8147725408547484266
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_40
+  - first:
+      213: -7465785609376394659
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_41
+  - first:
+      213: 9101491324392404648
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_42
+  - first:
+      213: 9205966692301597543
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_43
+  - first:
+      213: -2197567564793771000
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_44
+  - first:
+      213: -3635451844732501522
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_45
+  - first:
+      213: -5966363611441926649
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_46
+  - first:
+      213: 7873641003021154301
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_47
+  - first:
+      213: -7730590235833541837
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_48
+  - first:
+      213: 505438947548638173
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_49
+  - first:
+      213: -4472420045623336786
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_50
+  - first:
+      213: 6337811486402795324
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_51
+  - first:
+      213: 9076932105194006821
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_52
+  - first:
+      213: 642240885187858886
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_53
+  - first:
+      213: 5996533719940498733
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_54
+  - first:
+      213: 7936798400552009820
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_55
+  - first:
+      213: 7468322610987848534
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_56
+  - first:
+      213: 7769573127352935336
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_57
+  - first:
+      213: 3670876067068187404
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_58
+  - first:
+      213: 2851530576950672783
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_59
+  - first:
+      213: -2164816357696513525
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_60
+  - first:
+      213: 6482859322130109572
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_61
+  - first:
+      213: 3286989152867039572
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_62
+  - first:
+      213: -2857052082622846895
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_63
+  - first:
+      213: 1524182339583621028
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_64
+  - first:
+      213: -478709034315744080
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_65
+  - first:
+      213: 4174714922651326536
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_66
+  - first:
+      213: -8843584076269762135
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_67
+  - first:
+      213: 5548519929773167318
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_68
+  - first:
+      213: -7948258566272458871
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_69
+  - first:
+      213: -4082510256362938913
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_70
+  - first:
+      213: 2096265561037391809
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_71
+  - first:
+      213: 1573418980932935376
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_72
+  - first:
+      213: 2288291542161769628
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_73
+  - first:
+      213: 1624715068764558647
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_74
+  - first:
+      213: -5951447900634729895
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_75
+  - first:
+      213: 3422292674999109662
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_76
+  - first:
+      213: -1156447323127668130
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_77
+  - first:
+      213: 7383921820635335335
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_78
+  - first:
+      213: -9167678731820160321
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_79
+  - first:
+      213: 3807624280687761958
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_80
+  - first:
+      213: -4074389802664665945
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_81
+  - first:
+      213: -2049160079566319896
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_82
+  - first:
+      213: -7437730846008054391
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_83
+  - first:
+      213: -1028179972560401378
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_84
+  - first:
+      213: -8170488291147987982
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_85
+  - first:
+      213: 7698179184831773396
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_86
+  - first:
+      213: -7099972326818366257
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_87
+  - first:
+      213: -8702802061467388469
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_88
+  - first:
+      213: -2686407803623708844
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_89
+  - first:
+      213: 2001513808457102752
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_90
+  - first:
+      213: -5602812200783879596
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_91
+  - first:
+      213: 719540807121804219
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_92
+  - first:
+      213: 4089999676948946160
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_93
+  - first:
+      213: -7538040052154203775
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_94
+  - first:
+      213: -4665813809664006910
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_95
+  - first:
+      213: 3211204416348690269
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_96
+  - first:
+      213: -4586439279518621981
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_97
+  - first:
+      213: 1141403773911181231
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_98
+  - first:
+      213: -3474352714763044333
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_99
+  - first:
+      213: 5734155728604530044
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_100
+  - first:
+      213: -517139532626155326
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_101
+  - first:
+      213: -1715230448376763075
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_102
+  - first:
+      213: 746775420379259662
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_103
+  - first:
+      213: -2754583307095858280
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_104
+  - first:
+      213: 1093820859148862021
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_105
+  - first:
+      213: 7923294836506019707
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_106
+  - first:
+      213: -8028434342667209148
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_107
+  - first:
+      213: -3466064502030876388
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_108
+  - first:
+      213: -5284518438961767156
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_109
+  - first:
+      213: -5273112859757241817
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_110
+  - first:
+      213: -5096751469729639574
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_111
+  - first:
+      213: 8295851600573913094
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_112
+  - first:
+      213: 8528098307210478961
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_113
+  - first:
+      213: 6762250005061305880
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_114
+  - first:
+      213: 7796806138181283864
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_115
+  - first:
+      213: 855955207515310240
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_116
+  - first:
+      213: 278686553471412334
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_117
+  - first:
+      213: -4318750348256201603
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_118
+  - first:
+      213: 4040528312494202869
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_119
+  - first:
+      213: -1371493654322625568
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_120
+  - first:
+      213: -4799053679031743948
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_121
+  - first:
+      213: 6250708893465242340
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_122
+  - first:
+      213: -6106190245722931060
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_123
+  - first:
+      213: 526153657829797430
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_124
+  - first:
+      213: 6176442606338645380
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_125
+  - first:
+      213: -3225187118721459026
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_126
+  - first:
+      213: 2194896047772061463
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_127
+  - first:
+      213: 5210110606538736536
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_128
+  - first:
+      213: -2140692547898506941
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_129
+  - first:
+      213: 453537534234331401
+    second: Horse_fullcolor_paint_black_brownsaddled_riding_130
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1087
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c16d456458e60800800000000000000
+      internalID: 578405051338154439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_1
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1087
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc37f9378ec5bca0800000000000000
+      internalID: -6001663848212906801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1087
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fba6e6564c73810800000000000000
+      internalID: 1745079320552587080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_3
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1087
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1367282a70d2cb80800000000000000
+      internalID: -8375903133877443810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_4
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1087
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637d70e71f74dd740800000000000000
+      internalID: 5178374249073071926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_5
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1087
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4360fdfa13fe2e00800000000000000
+      internalID: 1022021462714770255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_6
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1087
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb72fd00fbaec7db0800000000000000
+      internalID: -4792697797354772548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_7
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1087
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8dd6ac91deee7ba0800000000000000
+      internalID: -6089167062114574963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_8
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1087
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243fbffc1136d5540800000000000000
+      internalID: 4998260089606107970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_9
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1087
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c08739ddb9c6f9f0800000000000000
+      internalID: -434938496764378935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_10
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1087
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7229afc8d6f0ab0800000000000000
+      internalID: -5039689005737564167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_11
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1023
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ad6bac54d10f9e0800000000000000
+      internalID: -1589738482870855134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_12
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1023
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6598c10c264b390e0800000000000000
+      internalID: -2264267851414337194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_13
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1023
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56eb1027dfabe630800000000000000
+      internalID: 3957450036066641500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_14
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1023
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578d87bc39d6c18a0800000000000000
+      internalID: -6333066494448445323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_15
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1023
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b88f7645dffd4d0800000000000000
+      internalID: -3107486678898930827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_16
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1023
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d18c7fec4d3c78b0800000000000000
+      internalID: -5153176472973966892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_17
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1023
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3d12c507dc40d20800000000000000
+      internalID: 3243943514079351749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_18
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1023
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc5f3a74f3485870800000000000000
+      internalID: 8671755799803944184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_19
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 959
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38df4e3115ad0a30800000000000000
+      internalID: 4183181122375505982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_20
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 959
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75af53a9d45a38e0800000000000000
+      internalID: -1712963414535461510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_21
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 959
+        width: 65
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fc6672075431a80800000000000000
+      internalID: -8497371723918291098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_22
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 959
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9743f952df3aee0800000000000000
+      internalID: -1250877933452232241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_23
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 959
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1e0faf0ce801f70800000000000000
+      internalID: 9155975001939173822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_24
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 959
+        width: 66
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960738f8b7fc443f0800000000000000
+      internalID: -917380294481055639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_25
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 959
+        width: 64
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00b340c4e7112e70800000000000000
+      internalID: 9088571794256015374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_26
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 959
+        width: 63
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c9e121c0a9dd670800000000000000
+      internalID: 8565171442962832487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_27
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 959
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb53bff79867f4250800000000000000
+      internalID: 5931089567199999419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 897
+        width: 73
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9473185ebbda0e20800000000000000
+      internalID: 3317705686079730842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_29
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 895
+        width: 73
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e111e2a0505a2b80800000000000000
+      internalID: -8418828246155456032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_30
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 895
+        width: 73
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18396e416bfc1490800000000000000
+      internalID: -7774062461402400740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_31
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 896
+        width: 74
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa22b55449170f10800000000000000
+      internalID: 2235783521298950904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_32
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 898
+        width: 73
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e557e246036d77940800000000000000
+      internalID: 5293935390324847966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_33
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 895
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef40493e523bbe00800000000000000
+      internalID: 1061497517444714473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_34
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 895
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2fa2245e8d1a0e0800000000000000
+      internalID: -2260287058794057027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_35
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 895
+        width: 75
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7308435eeffe4b440800000000000000
+      internalID: 4950845768433172535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 831
+        width: 73
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39cf23906bde44c0800000000000000
+      internalID: -4301259386259519171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_37
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 831
+        width: 73
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c11925bae059d00800000000000000
+      internalID: 978704623010389132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_38
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 831
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8151b70f0214b120800000000000000
+      internalID: 2428585954822410637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_39
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 835
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163230d370c1283f0800000000000000
+      internalID: -900126158106713247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_40
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 831
+        width: 72
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d4a10d8e67dee80800000000000000
+      internalID: -8147725408547484266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_41
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 831
+        width: 73
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5295ef2b83346890800000000000000
+      internalID: -7465785609376394659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_42
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 767
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a675b4432efe4e70800000000000000
+      internalID: 9101491324392404648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_43
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 767
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76be6bc6ee922cf70800000000000000
+      internalID: 9205966692301597543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_44
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 767
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c0c8a61fba081e0800000000000000
+      internalID: -2197567564793771000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_45
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 767
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee14ea40fc74c8dc0800000000000000
+      internalID: -3635451844732501522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_46
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 767
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70eef2318e7333da0800000000000000
+      internalID: -5966363611441926649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_47
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 767
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7b602a6cac44d60800000000000000
+      internalID: 7873641003021154301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_48
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 767
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bd901932d67b490800000000000000
+      internalID: -7730590235833541837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_49
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 767
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddba84c7b0ea30700800000000000000
+      internalID: 505438947548638173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_50
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 767
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0e8461aa5cee1c0800000000000000
+      internalID: -4472420045623336786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_51
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 767
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37dd6cb7fd64f750800000000000000
+      internalID: 6337811486402795324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_52
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 767
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5296d6478adb7fd70800000000000000
+      internalID: 9076932105194006821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_53
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 703
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1daddaea2b9e800800000000000000
+      internalID: 642240885187858886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_54
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 703
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2584b4b5a7f73350800000000000000
+      internalID: 5996533719940498733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_55
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 703
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c508ac6281c252e60800000000000000
+      internalID: 7936798400552009820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_56
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 703
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653d2f788dfc4a760800000000000000
+      internalID: 7468322610987848534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_57
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 703
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3ea48289113db60800000000000000
+      internalID: 7769573127352935336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_58
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 703
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c031518755291f230800000000000000
+      internalID: 3670876067068187404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_59
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 703
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d3f41a3fba29720800000000000000
+      internalID: 2851530576950672783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_60
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 703
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a5b8b0ef605f1e0800000000000000
+      internalID: -2164816357696513525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_61
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 639
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4841560b43eb7f950800000000000000
+      internalID: 6482859322130109572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_62
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 639
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459b335283bbd9d20800000000000000
+      internalID: 3286989152867039572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_63
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 639
+        width: 65
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158a976a446b958d0800000000000000
+      internalID: -2857052082622846895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_64
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 639
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a73ecb23cbf62510800000000000000
+      internalID: 1524182339583621028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_65
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 639
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bcf6da6ba84b59f0800000000000000
+      internalID: -478709034315744080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_66
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 639
+        width: 66
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84897238a119fe930800000000000000
+      internalID: 4174714922651326536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_67
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 639
+        width: 64
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9c3a05327454580800000000000000
+      internalID: -8843584076269762135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_68
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 639
+        width: 63
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d21e439a7d400d40800000000000000
+      internalID: 5548519929773167318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_69
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 639
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fdf5612fc12b190800000000000000
+      internalID: -7948258566272458871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_70
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 577
+        width: 74
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd19994d820857c0800000000000000
+      internalID: -4082510256362938913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_71
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 575
+        width: 73
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7c488db6e671d10800000000000000
+      internalID: 2096265561037391809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_72
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 575
+        width: 73
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de5d511a38e5d510800000000000000
+      internalID: 1573418980932935376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_73
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 576
+        width: 74
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c944511a805a1cf10800000000000000
+      internalID: 2288291542161769628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_74
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 578
+        width: 73
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7359fe63fb52c8610800000000000000
+      internalID: 1624715068764558647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_75
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 575
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9523c6f9aa5386da0800000000000000
+      internalID: -5951447900634729895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_76
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 575
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e184eba4e0d6e7f20800000000000000
+      internalID: 3422292674999109662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_77
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 575
+        width: 75
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e522687694973ffe0800000000000000
+      internalID: -1156447323127668130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_78
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 511
+        width: 74
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa893036c5f87660800000000000000
+      internalID: 7383921820635335335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_79
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 511
+        width: 73
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbaa4fe04ccd5c080800000000000000
+      internalID: -9167678731820160321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_80
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 511
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62adb801c1667d430800000000000000
+      internalID: 3807624280687761958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_81
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 515
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acd2bfbf0cd477c0800000000000000
+      internalID: -4074389802664665945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_82
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 511
+        width: 72
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eec989b3cbef83e0800000000000000
+      internalID: -2049160079566319896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_83
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 511
+        width: 73
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d69bcc33fd7c890800000000000000
+      internalID: -7437730846008054391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_84
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 447
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ccd5233cb2bb1f0800000000000000
+      internalID: -1028179972560401378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_85
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 447
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3c2a430389c9e80800000000000000
+      internalID: -8170488291147987982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_86
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 447
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da34319e2d65da60800000000000000
+      internalID: 7698179184831773396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_87
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 447
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc33e839c4d77d90800000000000000
+      internalID: -7099972326818366257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_88
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 385
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5f2bf62af693780800000000000000
+      internalID: -8702802061467388469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_89
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 386
+        width: 20
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457eb27f556f7bad0800000000000000
+      internalID: -2686407803623708844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_90
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 383
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5ff1e443ec6cb10800000000000000
+      internalID: 2001513808457102752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_91
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 384
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4526d050dffce32b0800000000000000
+      internalID: -5602812200783879596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_92
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 386
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb94e14d825cf900800000000000000
+      internalID: 719540807121804219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_93
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 387
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc1104590992c830800000000000000
+      internalID: 4089999676948946160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_94
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 386
+        width: 20
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1818ea4c280836790800000000000000
+      internalID: -7538040052154203775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_95
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 383
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2056dd68f03bf3fb0800000000000000
+      internalID: -4665813809664006910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_96
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5711a9276d709c20800000000000000
+      internalID: 3211204416348690269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_97
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 322
+        width: 21
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eed46876c1b950c0800000000000000
+      internalID: -4586439279518621981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_98
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 319
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa724495fa417df00800000000000000
+      internalID: 1141403773911181231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_99
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 319
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a72242d9e98cfc0800000000000000
+      internalID: -3474352714763044333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_100
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 322
+        width: 21
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c758e3a1140d39f40800000000000000
+      internalID: 5734155728604530044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_101
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 324
+        width: 21
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8a182c550c2d8f0800000000000000
+      internalID: -517139532626155326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_102
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 323
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3da190bef64238e0800000000000000
+      internalID: -1715230448376763075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_103
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 319
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03e2bac9441d5a00800000000000000
+      internalID: 746775420379259662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_104
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 255
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893a45c9311c5c9d0800000000000000
+      internalID: -2754583307095858280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_105
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 255
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5420b7da6480e2f00800000000000000
+      internalID: 1093820859148862021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_106
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 258
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77c0a4aca235fd60800000000000000
+      internalID: 7923294836506019707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_107
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 262
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44636c67085459090800000000000000
+      internalID: -8028434342667209148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_108
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 259
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11cbdb03b016efc0800000000000000
+      internalID: -3466064502030876388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_109
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 257
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d9ea47a7e99a6b0800000000000000
+      internalID: -5284518438961767156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_110
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 63
+        width: 20
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a10adcac322d6b0800000000000000
+      internalID: -5273112859757241817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_111
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 128
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a639052ca83b449b0800000000000000
+      internalID: -5096751469729639574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_112
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 128
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6085091d319c02370800000000000000
+      internalID: 8295851600573913094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_113
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 127
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17504e20a34e95670800000000000000
+      internalID: 8528098307210478961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_114
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 128
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816001a3d8658dd50800000000000000
+      internalID: 6762250005061305880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_115
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 130
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81071e89fd1d33c60800000000000000
+      internalID: 7796806138181283864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_116
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 130
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a88897e9b6f0eb00800000000000000
+      internalID: 855955207515310240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_117
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 128
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68675f91f71ed300800000000000000
+      internalID: 278686553471412334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_118
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d743892a077b014c0800000000000000
+      internalID: -4318750348256201603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_119
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff1023b717d21830800000000000000
+      internalID: 4040528312494202869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_120
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3c562b9c977fce0800000000000000
+      internalID: -1371493654322625568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_121
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a084bfa16566db0800000000000000
+      internalID: -4799053679031743948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_122
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eaee55fe9afeb650800000000000000
+      internalID: 6250708893465242340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_123
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80cab0d254724ba0800000000000000
+      internalID: -6106190245722931060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_124
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ea730d6f54d4700800000000000000
+      internalID: 526153657829797430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_125
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d176683d127b550800000000000000
+      internalID: 6176442606338645380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_126
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac117e3765dd33d0800000000000000
+      internalID: -3225187118721459026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_127
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 3
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fcc5e8356d57e10800000000000000
+      internalID: 2194896047772061463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_128
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8938c370ef70e4840800000000000000
+      internalID: 5210110606538736536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_129
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3410f25387bba42e0800000000000000
+      internalID: -2140692547898506941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_paint_black_brownsaddled_riding_130
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90908540cf94b4600800000000000000
+      internalID: 453537534234331401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Horse_fullcolor_paint_black_brownsaddled_riding_0: 578405051338154439
+      Horse_fullcolor_paint_black_brownsaddled_riding_1: -6001663848212906801
+      Horse_fullcolor_paint_black_brownsaddled_riding_10: -5039689005737564167
+      Horse_fullcolor_paint_black_brownsaddled_riding_100: 5734155728604530044
+      Horse_fullcolor_paint_black_brownsaddled_riding_101: -517139532626155326
+      Horse_fullcolor_paint_black_brownsaddled_riding_102: -1715230448376763075
+      Horse_fullcolor_paint_black_brownsaddled_riding_103: 746775420379259662
+      Horse_fullcolor_paint_black_brownsaddled_riding_104: -2754583307095858280
+      Horse_fullcolor_paint_black_brownsaddled_riding_105: 1093820859148862021
+      Horse_fullcolor_paint_black_brownsaddled_riding_106: 7923294836506019707
+      Horse_fullcolor_paint_black_brownsaddled_riding_107: -8028434342667209148
+      Horse_fullcolor_paint_black_brownsaddled_riding_108: -3466064502030876388
+      Horse_fullcolor_paint_black_brownsaddled_riding_109: -5284518438961767156
+      Horse_fullcolor_paint_black_brownsaddled_riding_11: -1589738482870855134
+      Horse_fullcolor_paint_black_brownsaddled_riding_110: -5273112859757241817
+      Horse_fullcolor_paint_black_brownsaddled_riding_111: -5096751469729639574
+      Horse_fullcolor_paint_black_brownsaddled_riding_112: 8295851600573913094
+      Horse_fullcolor_paint_black_brownsaddled_riding_113: 8528098307210478961
+      Horse_fullcolor_paint_black_brownsaddled_riding_114: 6762250005061305880
+      Horse_fullcolor_paint_black_brownsaddled_riding_115: 7796806138181283864
+      Horse_fullcolor_paint_black_brownsaddled_riding_116: 855955207515310240
+      Horse_fullcolor_paint_black_brownsaddled_riding_117: 278686553471412334
+      Horse_fullcolor_paint_black_brownsaddled_riding_118: -4318750348256201603
+      Horse_fullcolor_paint_black_brownsaddled_riding_119: 4040528312494202869
+      Horse_fullcolor_paint_black_brownsaddled_riding_12: -2264267851414337194
+      Horse_fullcolor_paint_black_brownsaddled_riding_120: -1371493654322625568
+      Horse_fullcolor_paint_black_brownsaddled_riding_121: -4799053679031743948
+      Horse_fullcolor_paint_black_brownsaddled_riding_122: 6250708893465242340
+      Horse_fullcolor_paint_black_brownsaddled_riding_123: -6106190245722931060
+      Horse_fullcolor_paint_black_brownsaddled_riding_124: 526153657829797430
+      Horse_fullcolor_paint_black_brownsaddled_riding_125: 6176442606338645380
+      Horse_fullcolor_paint_black_brownsaddled_riding_126: -3225187118721459026
+      Horse_fullcolor_paint_black_brownsaddled_riding_127: 2194896047772061463
+      Horse_fullcolor_paint_black_brownsaddled_riding_128: 5210110606538736536
+      Horse_fullcolor_paint_black_brownsaddled_riding_129: -2140692547898506941
+      Horse_fullcolor_paint_black_brownsaddled_riding_13: 3957450036066641500
+      Horse_fullcolor_paint_black_brownsaddled_riding_130: 453537534234331401
+      Horse_fullcolor_paint_black_brownsaddled_riding_14: -6333066494448445323
+      Horse_fullcolor_paint_black_brownsaddled_riding_15: -3107486678898930827
+      Horse_fullcolor_paint_black_brownsaddled_riding_16: -5153176472973966892
+      Horse_fullcolor_paint_black_brownsaddled_riding_17: 3243943514079351749
+      Horse_fullcolor_paint_black_brownsaddled_riding_18: 8671755799803944184
+      Horse_fullcolor_paint_black_brownsaddled_riding_19: 4183181122375505982
+      Horse_fullcolor_paint_black_brownsaddled_riding_2: 1745079320552587080
+      Horse_fullcolor_paint_black_brownsaddled_riding_20: -1712963414535461510
+      Horse_fullcolor_paint_black_brownsaddled_riding_21: -8497371723918291098
+      Horse_fullcolor_paint_black_brownsaddled_riding_22: -1250877933452232241
+      Horse_fullcolor_paint_black_brownsaddled_riding_23: 9155975001939173822
+      Horse_fullcolor_paint_black_brownsaddled_riding_24: -917380294481055639
+      Horse_fullcolor_paint_black_brownsaddled_riding_25: 9088571794256015374
+      Horse_fullcolor_paint_black_brownsaddled_riding_26: 8565171442962832487
+      Horse_fullcolor_paint_black_brownsaddled_riding_27: 5931089567199999419
+      Horse_fullcolor_paint_black_brownsaddled_riding_28: 3317705686079730842
+      Horse_fullcolor_paint_black_brownsaddled_riding_29: -8418828246155456032
+      Horse_fullcolor_paint_black_brownsaddled_riding_3: -8375903133877443810
+      Horse_fullcolor_paint_black_brownsaddled_riding_30: -7774062461402400740
+      Horse_fullcolor_paint_black_brownsaddled_riding_31: 2235783521298950904
+      Horse_fullcolor_paint_black_brownsaddled_riding_32: 5293935390324847966
+      Horse_fullcolor_paint_black_brownsaddled_riding_33: 1061497517444714473
+      Horse_fullcolor_paint_black_brownsaddled_riding_34: -2260287058794057027
+      Horse_fullcolor_paint_black_brownsaddled_riding_35: 4950845768433172535
+      Horse_fullcolor_paint_black_brownsaddled_riding_36: -4301259386259519171
+      Horse_fullcolor_paint_black_brownsaddled_riding_37: 978704623010389132
+      Horse_fullcolor_paint_black_brownsaddled_riding_38: 2428585954822410637
+      Horse_fullcolor_paint_black_brownsaddled_riding_39: -900126158106713247
+      Horse_fullcolor_paint_black_brownsaddled_riding_4: 5178374249073071926
+      Horse_fullcolor_paint_black_brownsaddled_riding_40: -8147725408547484266
+      Horse_fullcolor_paint_black_brownsaddled_riding_41: -7465785609376394659
+      Horse_fullcolor_paint_black_brownsaddled_riding_42: 9101491324392404648
+      Horse_fullcolor_paint_black_brownsaddled_riding_43: 9205966692301597543
+      Horse_fullcolor_paint_black_brownsaddled_riding_44: -2197567564793771000
+      Horse_fullcolor_paint_black_brownsaddled_riding_45: -3635451844732501522
+      Horse_fullcolor_paint_black_brownsaddled_riding_46: -5966363611441926649
+      Horse_fullcolor_paint_black_brownsaddled_riding_47: 7873641003021154301
+      Horse_fullcolor_paint_black_brownsaddled_riding_48: -7730590235833541837
+      Horse_fullcolor_paint_black_brownsaddled_riding_49: 505438947548638173
+      Horse_fullcolor_paint_black_brownsaddled_riding_5: 1022021462714770255
+      Horse_fullcolor_paint_black_brownsaddled_riding_50: -4472420045623336786
+      Horse_fullcolor_paint_black_brownsaddled_riding_51: 6337811486402795324
+      Horse_fullcolor_paint_black_brownsaddled_riding_52: 9076932105194006821
+      Horse_fullcolor_paint_black_brownsaddled_riding_53: 642240885187858886
+      Horse_fullcolor_paint_black_brownsaddled_riding_54: 5996533719940498733
+      Horse_fullcolor_paint_black_brownsaddled_riding_55: 7936798400552009820
+      Horse_fullcolor_paint_black_brownsaddled_riding_56: 7468322610987848534
+      Horse_fullcolor_paint_black_brownsaddled_riding_57: 7769573127352935336
+      Horse_fullcolor_paint_black_brownsaddled_riding_58: 3670876067068187404
+      Horse_fullcolor_paint_black_brownsaddled_riding_59: 2851530576950672783
+      Horse_fullcolor_paint_black_brownsaddled_riding_6: -4792697797354772548
+      Horse_fullcolor_paint_black_brownsaddled_riding_60: -2164816357696513525
+      Horse_fullcolor_paint_black_brownsaddled_riding_61: 6482859322130109572
+      Horse_fullcolor_paint_black_brownsaddled_riding_62: 3286989152867039572
+      Horse_fullcolor_paint_black_brownsaddled_riding_63: -2857052082622846895
+      Horse_fullcolor_paint_black_brownsaddled_riding_64: 1524182339583621028
+      Horse_fullcolor_paint_black_brownsaddled_riding_65: -478709034315744080
+      Horse_fullcolor_paint_black_brownsaddled_riding_66: 4174714922651326536
+      Horse_fullcolor_paint_black_brownsaddled_riding_67: -8843584076269762135
+      Horse_fullcolor_paint_black_brownsaddled_riding_68: 5548519929773167318
+      Horse_fullcolor_paint_black_brownsaddled_riding_69: -7948258566272458871
+      Horse_fullcolor_paint_black_brownsaddled_riding_7: -6089167062114574963
+      Horse_fullcolor_paint_black_brownsaddled_riding_70: -4082510256362938913
+      Horse_fullcolor_paint_black_brownsaddled_riding_71: 2096265561037391809
+      Horse_fullcolor_paint_black_brownsaddled_riding_72: 1573418980932935376
+      Horse_fullcolor_paint_black_brownsaddled_riding_73: 2288291542161769628
+      Horse_fullcolor_paint_black_brownsaddled_riding_74: 1624715068764558647
+      Horse_fullcolor_paint_black_brownsaddled_riding_75: -5951447900634729895
+      Horse_fullcolor_paint_black_brownsaddled_riding_76: 3422292674999109662
+      Horse_fullcolor_paint_black_brownsaddled_riding_77: -1156447323127668130
+      Horse_fullcolor_paint_black_brownsaddled_riding_78: 7383921820635335335
+      Horse_fullcolor_paint_black_brownsaddled_riding_79: -9167678731820160321
+      Horse_fullcolor_paint_black_brownsaddled_riding_8: 4998260089606107970
+      Horse_fullcolor_paint_black_brownsaddled_riding_80: 3807624280687761958
+      Horse_fullcolor_paint_black_brownsaddled_riding_81: -4074389802664665945
+      Horse_fullcolor_paint_black_brownsaddled_riding_82: -2049160079566319896
+      Horse_fullcolor_paint_black_brownsaddled_riding_83: -7437730846008054391
+      Horse_fullcolor_paint_black_brownsaddled_riding_84: -1028179972560401378
+      Horse_fullcolor_paint_black_brownsaddled_riding_85: -8170488291147987982
+      Horse_fullcolor_paint_black_brownsaddled_riding_86: 7698179184831773396
+      Horse_fullcolor_paint_black_brownsaddled_riding_87: -7099972326818366257
+      Horse_fullcolor_paint_black_brownsaddled_riding_88: -8702802061467388469
+      Horse_fullcolor_paint_black_brownsaddled_riding_89: -2686407803623708844
+      Horse_fullcolor_paint_black_brownsaddled_riding_9: -434938496764378935
+      Horse_fullcolor_paint_black_brownsaddled_riding_90: 2001513808457102752
+      Horse_fullcolor_paint_black_brownsaddled_riding_91: -5602812200783879596
+      Horse_fullcolor_paint_black_brownsaddled_riding_92: 719540807121804219
+      Horse_fullcolor_paint_black_brownsaddled_riding_93: 4089999676948946160
+      Horse_fullcolor_paint_black_brownsaddled_riding_94: -7538040052154203775
+      Horse_fullcolor_paint_black_brownsaddled_riding_95: -4665813809664006910
+      Horse_fullcolor_paint_black_brownsaddled_riding_96: 3211204416348690269
+      Horse_fullcolor_paint_black_brownsaddled_riding_97: -4586439279518621981
+      Horse_fullcolor_paint_black_brownsaddled_riding_98: 1141403773911181231
+      Horse_fullcolor_paint_black_brownsaddled_riding_99: -3474352714763044333
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3536 @@
+fileFormatVersion: 2
+guid: b7f836873bd6c9d44b3bb8b4bcd8ea04
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8681312308479983025
+    second: Horse_socks_brown_blacksaddled_riding_0
+  - first:
+      213: 5423888328171599345
+    second: Horse_socks_brown_blacksaddled_riding_1
+  - first:
+      213: 8371522776108334309
+    second: Horse_socks_brown_blacksaddled_riding_2
+  - first:
+      213: 2417821751342634153
+    second: Horse_socks_brown_blacksaddled_riding_3
+  - first:
+      213: 4984450547367280086
+    second: Horse_socks_brown_blacksaddled_riding_4
+  - first:
+      213: 7159850409704072413
+    second: Horse_socks_brown_blacksaddled_riding_5
+  - first:
+      213: 1368972170991798284
+    second: Horse_socks_brown_blacksaddled_riding_6
+  - first:
+      213: 841410806695648020
+    second: Horse_socks_brown_blacksaddled_riding_7
+  - first:
+      213: 2750908729704635003
+    second: Horse_socks_brown_blacksaddled_riding_8
+  - first:
+      213: 8523854732787262081
+    second: Horse_socks_brown_blacksaddled_riding_9
+  - first:
+      213: 442878584553833055
+    second: Horse_socks_brown_blacksaddled_riding_10
+  - first:
+      213: -6886123788304985894
+    second: Horse_socks_brown_blacksaddled_riding_11
+  - first:
+      213: 6039699479731904952
+    second: Horse_socks_brown_blacksaddled_riding_12
+  - first:
+      213: 3357402479011192055
+    second: Horse_socks_brown_blacksaddled_riding_13
+  - first:
+      213: -1371031978798391074
+    second: Horse_socks_brown_blacksaddled_riding_14
+  - first:
+      213: 1279989553541700073
+    second: Horse_socks_brown_blacksaddled_riding_15
+  - first:
+      213: 5997005479476422134
+    second: Horse_socks_brown_blacksaddled_riding_16
+  - first:
+      213: -6265933282475174048
+    second: Horse_socks_brown_blacksaddled_riding_17
+  - first:
+      213: 422720885113046380
+    second: Horse_socks_brown_blacksaddled_riding_18
+  - first:
+      213: -2135634407930402882
+    second: Horse_socks_brown_blacksaddled_riding_19
+  - first:
+      213: -109250803524142261
+    second: Horse_socks_brown_blacksaddled_riding_20
+  - first:
+      213: 5703866673758907508
+    second: Horse_socks_brown_blacksaddled_riding_21
+  - first:
+      213: -3913905031838241802
+    second: Horse_socks_brown_blacksaddled_riding_22
+  - first:
+      213: 6864314192450255238
+    second: Horse_socks_brown_blacksaddled_riding_23
+  - first:
+      213: -5685404322836956015
+    second: Horse_socks_brown_blacksaddled_riding_24
+  - first:
+      213: 2968671859658260755
+    second: Horse_socks_brown_blacksaddled_riding_25
+  - first:
+      213: -2561236943303684704
+    second: Horse_socks_brown_blacksaddled_riding_26
+  - first:
+      213: -4948795464584571377
+    second: Horse_socks_brown_blacksaddled_riding_27
+  - first:
+      213: -922083353208878867
+    second: Horse_socks_brown_blacksaddled_riding_28
+  - first:
+      213: -4812780817394527597
+    second: Horse_socks_brown_blacksaddled_riding_29
+  - first:
+      213: -4720918540784088115
+    second: Horse_socks_brown_blacksaddled_riding_30
+  - first:
+      213: -1540886255794658051
+    second: Horse_socks_brown_blacksaddled_riding_31
+  - first:
+      213: 2400750460686551356
+    second: Horse_socks_brown_blacksaddled_riding_32
+  - first:
+      213: -8815611358222447269
+    second: Horse_socks_brown_blacksaddled_riding_33
+  - first:
+      213: -7630225166526440981
+    second: Horse_socks_brown_blacksaddled_riding_34
+  - first:
+      213: -4753796766133647855
+    second: Horse_socks_brown_blacksaddled_riding_35
+  - first:
+      213: -8393206626630733056
+    second: Horse_socks_brown_blacksaddled_riding_36
+  - first:
+      213: 8932614950346682684
+    second: Horse_socks_brown_blacksaddled_riding_37
+  - first:
+      213: 1451202076701523989
+    second: Horse_socks_brown_blacksaddled_riding_38
+  - first:
+      213: -2203963782707910700
+    second: Horse_socks_brown_blacksaddled_riding_39
+  - first:
+      213: 6137887612865043356
+    second: Horse_socks_brown_blacksaddled_riding_40
+  - first:
+      213: 8192750936108126069
+    second: Horse_socks_brown_blacksaddled_riding_41
+  - first:
+      213: 4434581429694521314
+    second: Horse_socks_brown_blacksaddled_riding_42
+  - first:
+      213: -7460455494759175872
+    second: Horse_socks_brown_blacksaddled_riding_43
+  - first:
+      213: 3628647454820441221
+    second: Horse_socks_brown_blacksaddled_riding_44
+  - first:
+      213: 9123113012786308822
+    second: Horse_socks_brown_blacksaddled_riding_45
+  - first:
+      213: 9013038512452784752
+    second: Horse_socks_brown_blacksaddled_riding_46
+  - first:
+      213: 6517681592255224655
+    second: Horse_socks_brown_blacksaddled_riding_47
+  - first:
+      213: 8573523946273767485
+    second: Horse_socks_brown_blacksaddled_riding_48
+  - first:
+      213: 6943720586127721298
+    second: Horse_socks_brown_blacksaddled_riding_49
+  - first:
+      213: 5135110372937037166
+    second: Horse_socks_brown_blacksaddled_riding_50
+  - first:
+      213: 6849457341885467699
+    second: Horse_socks_brown_blacksaddled_riding_51
+  - first:
+      213: -4364766004917237579
+    second: Horse_socks_brown_blacksaddled_riding_52
+  - first:
+      213: 6906606216702287045
+    second: Horse_socks_brown_blacksaddled_riding_53
+  - first:
+      213: -9111013740878765362
+    second: Horse_socks_brown_blacksaddled_riding_54
+  - first:
+      213: -5069304746768726250
+    second: Horse_socks_brown_blacksaddled_riding_55
+  - first:
+      213: -9216110590806517085
+    second: Horse_socks_brown_blacksaddled_riding_56
+  - first:
+      213: -4696799425771807879
+    second: Horse_socks_brown_blacksaddled_riding_57
+  - first:
+      213: -6017985704450704149
+    second: Horse_socks_brown_blacksaddled_riding_58
+  - first:
+      213: 7935637022907192856
+    second: Horse_socks_brown_blacksaddled_riding_59
+  - first:
+      213: 4644115328027252163
+    second: Horse_socks_brown_blacksaddled_riding_60
+  - first:
+      213: 5450280630778468719
+    second: Horse_socks_brown_blacksaddled_riding_61
+  - first:
+      213: 5306770916708776060
+    second: Horse_socks_brown_blacksaddled_riding_62
+  - first:
+      213: -4650387929784417109
+    second: Horse_socks_brown_blacksaddled_riding_63
+  - first:
+      213: -4571067978485333041
+    second: Horse_socks_brown_blacksaddled_riding_64
+  - first:
+      213: -3529996045995673497
+    second: Horse_socks_brown_blacksaddled_riding_65
+  - first:
+      213: -4899351898631310886
+    second: Horse_socks_brown_blacksaddled_riding_66
+  - first:
+      213: -5994791744957073040
+    second: Horse_socks_brown_blacksaddled_riding_67
+  - first:
+      213: 6433520336019584448
+    second: Horse_socks_brown_blacksaddled_riding_68
+  - first:
+      213: 2672275875078522212
+    second: Horse_socks_brown_blacksaddled_riding_69
+  - first:
+      213: 9177632978229091722
+    second: Horse_socks_brown_blacksaddled_riding_70
+  - first:
+      213: 4395653689572443778
+    second: Horse_socks_brown_blacksaddled_riding_71
+  - first:
+      213: -5193595830136328552
+    second: Horse_socks_brown_blacksaddled_riding_72
+  - first:
+      213: 6445210500757772842
+    second: Horse_socks_brown_blacksaddled_riding_73
+  - first:
+      213: 5943761093895220084
+    second: Horse_socks_brown_blacksaddled_riding_74
+  - first:
+      213: 4763336853519206888
+    second: Horse_socks_brown_blacksaddled_riding_75
+  - first:
+      213: -2665079316909253554
+    second: Horse_socks_brown_blacksaddled_riding_76
+  - first:
+      213: -3613054532042872083
+    second: Horse_socks_brown_blacksaddled_riding_77
+  - first:
+      213: 2110039020112333367
+    second: Horse_socks_brown_blacksaddled_riding_78
+  - first:
+      213: 8321375335715687083
+    second: Horse_socks_brown_blacksaddled_riding_79
+  - first:
+      213: 1790820713483519584
+    second: Horse_socks_brown_blacksaddled_riding_80
+  - first:
+      213: -1551177215581752294
+    second: Horse_socks_brown_blacksaddled_riding_81
+  - first:
+      213: 3062535486432263532
+    second: Horse_socks_brown_blacksaddled_riding_82
+  - first:
+      213: -2061806236171616536
+    second: Horse_socks_brown_blacksaddled_riding_83
+  - first:
+      213: 4347258614821501915
+    second: Horse_socks_brown_blacksaddled_riding_84
+  - first:
+      213: 5986607701649829217
+    second: Horse_socks_brown_blacksaddled_riding_85
+  - first:
+      213: 1542829730686831259
+    second: Horse_socks_brown_blacksaddled_riding_86
+  - first:
+      213: -8934533253624452463
+    second: Horse_socks_brown_blacksaddled_riding_87
+  - first:
+      213: -7798087633361622919
+    second: Horse_socks_brown_blacksaddled_riding_88
+  - first:
+      213: -7352763206068700377
+    second: Horse_socks_brown_blacksaddled_riding_89
+  - first:
+      213: 3897609776577159911
+    second: Horse_socks_brown_blacksaddled_riding_90
+  - first:
+      213: -6822523452439474836
+    second: Horse_socks_brown_blacksaddled_riding_91
+  - first:
+      213: 8390337893374969907
+    second: Horse_socks_brown_blacksaddled_riding_92
+  - first:
+      213: -3921795980998612413
+    second: Horse_socks_brown_blacksaddled_riding_93
+  - first:
+      213: -1083469954626712573
+    second: Horse_socks_brown_blacksaddled_riding_94
+  - first:
+      213: 4085074041051440051
+    second: Horse_socks_brown_blacksaddled_riding_95
+  - first:
+      213: 866816522743291739
+    second: Horse_socks_brown_blacksaddled_riding_96
+  - first:
+      213: -5089757658393255158
+    second: Horse_socks_brown_blacksaddled_riding_97
+  - first:
+      213: -2903383478619284842
+    second: Horse_socks_brown_blacksaddled_riding_98
+  - first:
+      213: 245601265222235765
+    second: Horse_socks_brown_blacksaddled_riding_99
+  - first:
+      213: -8145267097063903794
+    second: Horse_socks_brown_blacksaddled_riding_100
+  - first:
+      213: -8530967432935418733
+    second: Horse_socks_brown_blacksaddled_riding_101
+  - first:
+      213: 1756199891528676421
+    second: Horse_socks_brown_blacksaddled_riding_102
+  - first:
+      213: 3339102783980566495
+    second: Horse_socks_brown_blacksaddled_riding_103
+  - first:
+      213: -3235018966445530312
+    second: Horse_socks_brown_blacksaddled_riding_104
+  - first:
+      213: 6389971526524230715
+    second: Horse_socks_brown_blacksaddled_riding_105
+  - first:
+      213: -5434886657527145943
+    second: Horse_socks_brown_blacksaddled_riding_106
+  - first:
+      213: 340875153374916483
+    second: Horse_socks_brown_blacksaddled_riding_107
+  - first:
+      213: 6508660632468010638
+    second: Horse_socks_brown_blacksaddled_riding_108
+  - first:
+      213: -1418302117062176589
+    second: Horse_socks_brown_blacksaddled_riding_109
+  - first:
+      213: 7702006403118460181
+    second: Horse_socks_brown_blacksaddled_riding_110
+  - first:
+      213: -5692024910109591671
+    second: Horse_socks_brown_blacksaddled_riding_111
+  - first:
+      213: 5048132604052551307
+    second: Horse_socks_brown_blacksaddled_riding_112
+  - first:
+      213: 4968102970569371171
+    second: Horse_socks_brown_blacksaddled_riding_113
+  - first:
+      213: -8028052444152400938
+    second: Horse_socks_brown_blacksaddled_riding_114
+  - first:
+      213: 7126876295678395830
+    second: Horse_socks_brown_blacksaddled_riding_115
+  - first:
+      213: -8651053742343694812
+    second: Horse_socks_brown_blacksaddled_riding_116
+  - first:
+      213: -6316672511886459578
+    second: Horse_socks_brown_blacksaddled_riding_117
+  - first:
+      213: -8028218169916517249
+    second: Horse_socks_brown_blacksaddled_riding_118
+  - first:
+      213: -7180972006803489122
+    second: Horse_socks_brown_blacksaddled_riding_119
+  - first:
+      213: 7208587181756435996
+    second: Horse_socks_brown_blacksaddled_riding_120
+  - first:
+      213: 6994446187773293067
+    second: Horse_socks_brown_blacksaddled_riding_121
+  - first:
+      213: 4409430252431592069
+    second: Horse_socks_brown_blacksaddled_riding_122
+  - first:
+      213: 561284383410546080
+    second: Horse_socks_brown_blacksaddled_riding_123
+  - first:
+      213: 7751518744801325979
+    second: Horse_socks_brown_blacksaddled_riding_124
+  - first:
+      213: -6310666856408362843
+    second: Horse_socks_brown_blacksaddled_riding_125
+  - first:
+      213: -6806878331318180607
+    second: Horse_socks_brown_blacksaddled_riding_126
+  - first:
+      213: 2741554107204777231
+    second: Horse_socks_brown_blacksaddled_riding_127
+  - first:
+      213: 6654998214546764948
+    second: Horse_socks_brown_blacksaddled_riding_128
+  - first:
+      213: 5812616858326653439
+    second: Horse_socks_brown_blacksaddled_riding_129
+  - first:
+      213: 3332406221224865479
+    second: Horse_socks_brown_blacksaddled_riding_130
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1087
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4203d47378c58780800000000000000
+      internalID: -8681312308479983025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_1
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1087
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f53e0e82b5854b40800000000000000
+      internalID: 5423888328171599345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1087
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec77035c9f9d2470800000000000000
+      internalID: 8371522776108334309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_3
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1087
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a49dfa9214dd8120800000000000000
+      internalID: 2417821751342634153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_4
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1087
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddf3543d535c2540800000000000000
+      internalID: 4984450547367280086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_5
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1087
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4a85b5306ec5360800000000000000
+      internalID: 7159850409704072413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_6
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1087
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c088c57bfe09ff210800000000000000
+      internalID: 1368972170991798284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_7
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1087
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bd443bbaa4dab00800000000000000
+      internalID: 841410806695648020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_8
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1087
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ad09b2ae03d2620800000000000000
+      internalID: 2750908729704635003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_9
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1087
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18221d8d7b0da4670800000000000000
+      internalID: 8523854732787262081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_10
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1087
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5285f6e9bb652600800000000000000
+      internalID: 442878584553833055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_11
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1023
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0d6b616e29f60a0800000000000000
+      internalID: -6886123788304985894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_12
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1023
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b128875da251d350800000000000000
+      internalID: 6039699479731904952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_13
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1023
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc5a7134c3e79e20800000000000000
+      internalID: 3357402479011192055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_14
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1023
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed06508edad19fce0800000000000000
+      internalID: -1371031978798391074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_15
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1023
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9501f97bf63c110800000000000000
+      internalID: 1279989553541700073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_16
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1023
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f56348c5b4a93350800000000000000
+      internalID: 5997005479476422134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_17
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1023
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06715cfb0eeea09a0800000000000000
+      internalID: -6265933282475174048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_18
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1023
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c654d44c76ecdd500800000000000000
+      internalID: 422720885113046380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_19
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 959
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7e43132d3bc52e0800000000000000
+      internalID: -2135634407930402882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_20
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 959
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b748819fcdb7ef0800000000000000
+      internalID: -109250803524142261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_21
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 959
+        width: 65
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ca697f484382f40800000000000000
+      internalID: 5703866673758907508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_22
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 959
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbeaac3c140fa9c0800000000000000
+      internalID: -3913905031838241802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_23
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 959
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6897baba361f24f50800000000000000
+      internalID: 6864314192450255238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_24
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 959
+        width: 66
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c35d414e26911b0800000000000000
+      internalID: -5685404322836956015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_25
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 959
+        width: 64
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31101a1e357d23920800000000000000
+      internalID: 2968671859658260755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_26
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 959
+        width: 63
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adc6c0f198a47cd0800000000000000
+      internalID: -2561236943303684704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_27
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 959
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f065f5baeb8525bb0800000000000000
+      internalID: -4948795464584571377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 897
+        width: 73
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de80fae531a1433f0800000000000000
+      internalID: -922083353208878867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_29
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 895
+        width: 73
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39292658851953db0800000000000000
+      internalID: -4812780817394527597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_30
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 895
+        width: 73
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb4203899deb7eb0800000000000000
+      internalID: -4720918540784088115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_31
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 896
+        width: 74
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4e3144d1cad9ae0800000000000000
+      internalID: -1540886255794658051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_32
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 898
+        width: 73
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39c39303dd215120800000000000000
+      internalID: 2400750460686551356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_33
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 895
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d80434d28a8a580800000000000000
+      internalID: -8815611358222447269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_34
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 895
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be912f043aefb1690800000000000000
+      internalID: -7630225166526440981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_35
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 895
+        width: 75
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1160434270f170eb0800000000000000
+      internalID: -4753796766133647855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 831
+        width: 73
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003783dca07558b80800000000000000
+      internalID: -8393206626630733056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_37
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 831
+        width: 73
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31f1c668f507fb70800000000000000
+      internalID: 8932614950346682684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_38
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 831
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5108a179994b32410800000000000000
+      internalID: 1451202076701523989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_39
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 835
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d76ed1ed92f961e0800000000000000
+      internalID: -2203963782707910700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_40
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 831
+        width: 72
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b571493482e2550800000000000000
+      internalID: 6137887612865043356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_41
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 831
+        width: 73
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f49ffb19f72b170800000000000000
+      internalID: 8192750936108126069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_42
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 767
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef5c7c905cca8d30800000000000000
+      internalID: 4434581429694521314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_43
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 767
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049a4443143277890800000000000000
+      internalID: -7460455494759175872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_44
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 767
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c92bf72ab8b5230800000000000000
+      internalID: 3628647454820441221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_45
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 767
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d62fd4e2fecb9e70800000000000000
+      internalID: 9123113012786308822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_46
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 767
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072d9a126ceb41d70800000000000000
+      internalID: 9013038512452784752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_47
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 767
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b997140e4737a50800000000000000
+      internalID: 6517681592255224655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_48
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 767
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3004faca964bf670800000000000000
+      internalID: 8573523946273767485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_49
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 767
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253c5bb651d0d5060800000000000000
+      internalID: 6943720586127721298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_50
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 767
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65f55d5da3934740800000000000000
+      internalID: 5135110372937037166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_51
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 767
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c464799292e0f50800000000000000
+      internalID: 6849457341885467699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_52
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 767
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8053da17c3d63c0800000000000000
+      internalID: -4364766004917237579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_53
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 703
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc5b06e2c139df50800000000000000
+      internalID: 6906606216702287045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_54
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 703
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2e73f564d2f8180800000000000000
+      internalID: -9111013740878765362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_55
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 703
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61706aee03636a9b0800000000000000
+      internalID: -5069304746768726250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_56
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 703
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa13482f3cc91080800000000000000
+      internalID: -9216110590806517085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_57
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 703
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bdc959ecd91deb0800000000000000
+      internalID: -4696799425771807879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_58
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 703
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec36dee2e1db7ca0800000000000000
+      internalID: -6017985704450704149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_59
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 703
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81652d8d3db012e60800000000000000
+      internalID: 7935637022907192856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_60
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 703
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5d2070946337040800000000000000
+      internalID: 4644115328027252163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_61
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 639
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f691ebb5b5943ab40800000000000000
+      internalID: 5450280630778468719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_62
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 639
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78fcc2480075a940800000000000000
+      internalID: 5306770916708776060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_63
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 639
+        width: 65
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba48f6111d0867fb0800000000000000
+      internalID: -4650387929784417109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_64
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 639
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3083264ed4090c0800000000000000
+      internalID: -4571067978485333041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_65
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 639
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768f4e38c4fe20fc0800000000000000
+      internalID: -3529996045995673497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_66
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 639
+        width: 66
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1f174f761020cb0800000000000000
+      internalID: -4899351898631310886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_67
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 639
+        width: 64
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079b3637ba83ecca0800000000000000
+      internalID: -5994791744957073040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_68
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 639
+        width: 63
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5f2bbc8a4784950800000000000000
+      internalID: 6433520336019584448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_69
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 639
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465c6e300c4d51520800000000000000
+      internalID: 2672275875078522212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_70
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 577
+        width: 74
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d514a81908d5f70800000000000000
+      internalID: 9177632978229091722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_71
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 575
+        width: 73
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286c992ddbf700d30800000000000000
+      internalID: 4395653689572443778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_72
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 575
+        width: 73
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e26cdfb14ace7b0800000000000000
+      internalID: -5193595830136328552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_73
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 576
+        width: 74
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ad8406dccf17950800000000000000
+      internalID: 6445210500757772842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_74
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 578
+        width: 73
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b6967393b7c7250800000000000000
+      internalID: 5943761093895220084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_75
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 575
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e90a8b81a5ca1240800000000000000
+      internalID: 4763336853519206888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_76
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 575
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c12614b7cb30bd0800000000000000
+      internalID: -2665079316909253554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_77
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 575
+        width: 75
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea287fbb0adbddc0800000000000000
+      internalID: -3613054532042872083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_78
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 511
+        width: 74
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a42003f4d584d10800000000000000
+      internalID: 2110039020112333367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_79
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 511
+        width: 73
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baac70087c67b7370800000000000000
+      internalID: 8321375335715687083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_80
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 511
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066c89363f54ad810800000000000000
+      internalID: 1790820713483519584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_81
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 515
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14f1997a8c197ae0800000000000000
+      internalID: -1551177215581752294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_82
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 511
+        width: 72
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6db2d48ccf408a20800000000000000
+      internalID: 3062535486432263532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_83
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 511
+        width: 73
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee3e41f62ef263e0800000000000000
+      internalID: -2061806236171616536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_84
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 447
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb313b6da0945c30800000000000000
+      internalID: 4347258614821501915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_85
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 447
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16da47a7cf3b41350800000000000000
+      internalID: 5986607701649829217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_86
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 447
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a008e377b396510800000000000000
+      internalID: 1542829730686831259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_87
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 447
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19aaccfc759220480800000000000000
+      internalID: -8934533253624452463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_88
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 385
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9782d1e0d90a7c390800000000000000
+      internalID: -7798087633361622919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_89
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 386
+        width: 20
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b76b812dcb5f990800000000000000
+      internalID: -7352763206068700377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_90
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 383
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2a8fdf077171630800000000000000
+      internalID: 3897609776577159911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_91
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 384
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6dc29931178151a0800000000000000
+      internalID: -6822523452439474836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_92
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 386
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3384d103cd7707470800000000000000
+      internalID: 8390337893374969907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_93
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 387
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ae507755bf299c0800000000000000
+      internalID: -3921795980998612413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_94
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 386
+        width: 20
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c8aa511ddb6f0f0800000000000000
+      internalID: -1083469954626712573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_95
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 383
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b36a0a523911b830800000000000000
+      internalID: 4085074041051440051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_96
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f9d8be80d870c00800000000000000
+      internalID: 866816522743291739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_97
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 322
+        width: 21
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0365aa506c8d59b0800000000000000
+      internalID: -5089757658393255158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_98
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 319
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ad826eb1c15b7d0800000000000000
+      internalID: -2903383478619284842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_99
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 319
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57635f9ac0d886300800000000000000
+      internalID: 245601265222235765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_100
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 322
+        width: 21
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd24de0bb236fe80800000000000000
+      internalID: -8145267097063903794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_101
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 324
+        width: 21
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3945579915aeb9980800000000000000
+      internalID: -8530967432935418733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_102
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 323
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54475212f764f5810800000000000000
+      internalID: 1756199891528676421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_103
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 319
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7fdab6a40e65e20800000000000000
+      internalID: 3339102783980566495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_104
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 255
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833ec5fc367ea13d0800000000000000
+      internalID: -3235018966445530312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_105
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 255
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c56537f3dbda850800000000000000
+      internalID: 6389971526524230715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_106
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 258
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a959751676394b0800000000000000
+      internalID: -5434886657527145943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_107
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 262
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f2bad55280bb400800000000000000
+      internalID: 340875153374916483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_108
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 259
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8633d16c58635a50800000000000000
+      internalID: 6508660632468010638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_109
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 257
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b013503dbd215ce0800000000000000
+      internalID: -1418302117062176589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_110
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 63
+        width: 20
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51de8a3440603ea60800000000000000
+      internalID: 7702006403118460181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_111
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 128
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9873e3c708dd101b0800000000000000
+      internalID: -5692024910109591671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_112
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 128
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86be937bd19e0640800000000000000
+      internalID: 5048132604052551307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_113
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 127
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ea950645f32f440800000000000000
+      internalID: 4968102970569371171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_114
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 128
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3f61426d0a69090800000000000000
+      internalID: -8028052444152400938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_115
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 130
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5001a2b30c7e260800000000000000
+      internalID: 7126876295678395830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_116
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 130
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4265ac2e47841f780800000000000000
+      internalID: -8651053742343694812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_117
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 128
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d788e41dba658a0800000000000000
+      internalID: -6316672511886459578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_118
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f741aca1c1a069090800000000000000
+      internalID: -8028218169916517249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_119
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e34789100185c90800000000000000
+      internalID: -7180972006803489122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_120
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ec60d59db0a0460800000000000000
+      internalID: 7208587181756435996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_121
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02ffc6efb3411160800000000000000
+      internalID: 6994446187773293067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_122
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58acb02d371713d30800000000000000
+      internalID: 4409430252431592069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_123
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5e8234c251ac700800000000000000
+      internalID: 561284383410546080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_124
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b933aa5aa3de29b60800000000000000
+      internalID: 7751518744801325979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_125
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0d2ffede10c68a0800000000000000
+      internalID: -6310666856408362843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_126
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105e978d83c1981a0800000000000000
+      internalID: -6806878331318180607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_127
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 3
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0534746fe4fb0620800000000000000
+      internalID: 2741554107204777231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_128
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4943beecd9d4b5c50800000000000000
+      internalID: 6654998214546764948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_129
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9d1007c309aa050800000000000000
+      internalID: 5812616858326653439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_blacksaddled_riding_130
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cee8676dc51f3e20800000000000000
+      internalID: 3332406221224865479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Horse_socks_brown_blacksaddled_riding_0: -8681312308479983025
+      Horse_socks_brown_blacksaddled_riding_1: 5423888328171599345
+      Horse_socks_brown_blacksaddled_riding_10: 442878584553833055
+      Horse_socks_brown_blacksaddled_riding_100: -8145267097063903794
+      Horse_socks_brown_blacksaddled_riding_101: -8530967432935418733
+      Horse_socks_brown_blacksaddled_riding_102: 1756199891528676421
+      Horse_socks_brown_blacksaddled_riding_103: 3339102783980566495
+      Horse_socks_brown_blacksaddled_riding_104: -3235018966445530312
+      Horse_socks_brown_blacksaddled_riding_105: 6389971526524230715
+      Horse_socks_brown_blacksaddled_riding_106: -5434886657527145943
+      Horse_socks_brown_blacksaddled_riding_107: 340875153374916483
+      Horse_socks_brown_blacksaddled_riding_108: 6508660632468010638
+      Horse_socks_brown_blacksaddled_riding_109: -1418302117062176589
+      Horse_socks_brown_blacksaddled_riding_11: -6886123788304985894
+      Horse_socks_brown_blacksaddled_riding_110: 7702006403118460181
+      Horse_socks_brown_blacksaddled_riding_111: -5692024910109591671
+      Horse_socks_brown_blacksaddled_riding_112: 5048132604052551307
+      Horse_socks_brown_blacksaddled_riding_113: 4968102970569371171
+      Horse_socks_brown_blacksaddled_riding_114: -8028052444152400938
+      Horse_socks_brown_blacksaddled_riding_115: 7126876295678395830
+      Horse_socks_brown_blacksaddled_riding_116: -8651053742343694812
+      Horse_socks_brown_blacksaddled_riding_117: -6316672511886459578
+      Horse_socks_brown_blacksaddled_riding_118: -8028218169916517249
+      Horse_socks_brown_blacksaddled_riding_119: -7180972006803489122
+      Horse_socks_brown_blacksaddled_riding_12: 6039699479731904952
+      Horse_socks_brown_blacksaddled_riding_120: 7208587181756435996
+      Horse_socks_brown_blacksaddled_riding_121: 6994446187773293067
+      Horse_socks_brown_blacksaddled_riding_122: 4409430252431592069
+      Horse_socks_brown_blacksaddled_riding_123: 561284383410546080
+      Horse_socks_brown_blacksaddled_riding_124: 7751518744801325979
+      Horse_socks_brown_blacksaddled_riding_125: -6310666856408362843
+      Horse_socks_brown_blacksaddled_riding_126: -6806878331318180607
+      Horse_socks_brown_blacksaddled_riding_127: 2741554107204777231
+      Horse_socks_brown_blacksaddled_riding_128: 6654998214546764948
+      Horse_socks_brown_blacksaddled_riding_129: 5812616858326653439
+      Horse_socks_brown_blacksaddled_riding_13: 3357402479011192055
+      Horse_socks_brown_blacksaddled_riding_130: 3332406221224865479
+      Horse_socks_brown_blacksaddled_riding_14: -1371031978798391074
+      Horse_socks_brown_blacksaddled_riding_15: 1279989553541700073
+      Horse_socks_brown_blacksaddled_riding_16: 5997005479476422134
+      Horse_socks_brown_blacksaddled_riding_17: -6265933282475174048
+      Horse_socks_brown_blacksaddled_riding_18: 422720885113046380
+      Horse_socks_brown_blacksaddled_riding_19: -2135634407930402882
+      Horse_socks_brown_blacksaddled_riding_2: 8371522776108334309
+      Horse_socks_brown_blacksaddled_riding_20: -109250803524142261
+      Horse_socks_brown_blacksaddled_riding_21: 5703866673758907508
+      Horse_socks_brown_blacksaddled_riding_22: -3913905031838241802
+      Horse_socks_brown_blacksaddled_riding_23: 6864314192450255238
+      Horse_socks_brown_blacksaddled_riding_24: -5685404322836956015
+      Horse_socks_brown_blacksaddled_riding_25: 2968671859658260755
+      Horse_socks_brown_blacksaddled_riding_26: -2561236943303684704
+      Horse_socks_brown_blacksaddled_riding_27: -4948795464584571377
+      Horse_socks_brown_blacksaddled_riding_28: -922083353208878867
+      Horse_socks_brown_blacksaddled_riding_29: -4812780817394527597
+      Horse_socks_brown_blacksaddled_riding_3: 2417821751342634153
+      Horse_socks_brown_blacksaddled_riding_30: -4720918540784088115
+      Horse_socks_brown_blacksaddled_riding_31: -1540886255794658051
+      Horse_socks_brown_blacksaddled_riding_32: 2400750460686551356
+      Horse_socks_brown_blacksaddled_riding_33: -8815611358222447269
+      Horse_socks_brown_blacksaddled_riding_34: -7630225166526440981
+      Horse_socks_brown_blacksaddled_riding_35: -4753796766133647855
+      Horse_socks_brown_blacksaddled_riding_36: -8393206626630733056
+      Horse_socks_brown_blacksaddled_riding_37: 8932614950346682684
+      Horse_socks_brown_blacksaddled_riding_38: 1451202076701523989
+      Horse_socks_brown_blacksaddled_riding_39: -2203963782707910700
+      Horse_socks_brown_blacksaddled_riding_4: 4984450547367280086
+      Horse_socks_brown_blacksaddled_riding_40: 6137887612865043356
+      Horse_socks_brown_blacksaddled_riding_41: 8192750936108126069
+      Horse_socks_brown_blacksaddled_riding_42: 4434581429694521314
+      Horse_socks_brown_blacksaddled_riding_43: -7460455494759175872
+      Horse_socks_brown_blacksaddled_riding_44: 3628647454820441221
+      Horse_socks_brown_blacksaddled_riding_45: 9123113012786308822
+      Horse_socks_brown_blacksaddled_riding_46: 9013038512452784752
+      Horse_socks_brown_blacksaddled_riding_47: 6517681592255224655
+      Horse_socks_brown_blacksaddled_riding_48: 8573523946273767485
+      Horse_socks_brown_blacksaddled_riding_49: 6943720586127721298
+      Horse_socks_brown_blacksaddled_riding_5: 7159850409704072413
+      Horse_socks_brown_blacksaddled_riding_50: 5135110372937037166
+      Horse_socks_brown_blacksaddled_riding_51: 6849457341885467699
+      Horse_socks_brown_blacksaddled_riding_52: -4364766004917237579
+      Horse_socks_brown_blacksaddled_riding_53: 6906606216702287045
+      Horse_socks_brown_blacksaddled_riding_54: -9111013740878765362
+      Horse_socks_brown_blacksaddled_riding_55: -5069304746768726250
+      Horse_socks_brown_blacksaddled_riding_56: -9216110590806517085
+      Horse_socks_brown_blacksaddled_riding_57: -4696799425771807879
+      Horse_socks_brown_blacksaddled_riding_58: -6017985704450704149
+      Horse_socks_brown_blacksaddled_riding_59: 7935637022907192856
+      Horse_socks_brown_blacksaddled_riding_6: 1368972170991798284
+      Horse_socks_brown_blacksaddled_riding_60: 4644115328027252163
+      Horse_socks_brown_blacksaddled_riding_61: 5450280630778468719
+      Horse_socks_brown_blacksaddled_riding_62: 5306770916708776060
+      Horse_socks_brown_blacksaddled_riding_63: -4650387929784417109
+      Horse_socks_brown_blacksaddled_riding_64: -4571067978485333041
+      Horse_socks_brown_blacksaddled_riding_65: -3529996045995673497
+      Horse_socks_brown_blacksaddled_riding_66: -4899351898631310886
+      Horse_socks_brown_blacksaddled_riding_67: -5994791744957073040
+      Horse_socks_brown_blacksaddled_riding_68: 6433520336019584448
+      Horse_socks_brown_blacksaddled_riding_69: 2672275875078522212
+      Horse_socks_brown_blacksaddled_riding_7: 841410806695648020
+      Horse_socks_brown_blacksaddled_riding_70: 9177632978229091722
+      Horse_socks_brown_blacksaddled_riding_71: 4395653689572443778
+      Horse_socks_brown_blacksaddled_riding_72: -5193595830136328552
+      Horse_socks_brown_blacksaddled_riding_73: 6445210500757772842
+      Horse_socks_brown_blacksaddled_riding_74: 5943761093895220084
+      Horse_socks_brown_blacksaddled_riding_75: 4763336853519206888
+      Horse_socks_brown_blacksaddled_riding_76: -2665079316909253554
+      Horse_socks_brown_blacksaddled_riding_77: -3613054532042872083
+      Horse_socks_brown_blacksaddled_riding_78: 2110039020112333367
+      Horse_socks_brown_blacksaddled_riding_79: 8321375335715687083
+      Horse_socks_brown_blacksaddled_riding_8: 2750908729704635003
+      Horse_socks_brown_blacksaddled_riding_80: 1790820713483519584
+      Horse_socks_brown_blacksaddled_riding_81: -1551177215581752294
+      Horse_socks_brown_blacksaddled_riding_82: 3062535486432263532
+      Horse_socks_brown_blacksaddled_riding_83: -2061806236171616536
+      Horse_socks_brown_blacksaddled_riding_84: 4347258614821501915
+      Horse_socks_brown_blacksaddled_riding_85: 5986607701649829217
+      Horse_socks_brown_blacksaddled_riding_86: 1542829730686831259
+      Horse_socks_brown_blacksaddled_riding_87: -8934533253624452463
+      Horse_socks_brown_blacksaddled_riding_88: -7798087633361622919
+      Horse_socks_brown_blacksaddled_riding_89: -7352763206068700377
+      Horse_socks_brown_blacksaddled_riding_9: 8523854732787262081
+      Horse_socks_brown_blacksaddled_riding_90: 3897609776577159911
+      Horse_socks_brown_blacksaddled_riding_91: -6822523452439474836
+      Horse_socks_brown_blacksaddled_riding_92: 8390337893374969907
+      Horse_socks_brown_blacksaddled_riding_93: -3921795980998612413
+      Horse_socks_brown_blacksaddled_riding_94: -1083469954626712573
+      Horse_socks_brown_blacksaddled_riding_95: 4085074041051440051
+      Horse_socks_brown_blacksaddled_riding_96: 866816522743291739
+      Horse_socks_brown_blacksaddled_riding_97: -5089757658393255158
+      Horse_socks_brown_blacksaddled_riding_98: -2903383478619284842
+      Horse_socks_brown_blacksaddled_riding_99: 245601265222235765
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

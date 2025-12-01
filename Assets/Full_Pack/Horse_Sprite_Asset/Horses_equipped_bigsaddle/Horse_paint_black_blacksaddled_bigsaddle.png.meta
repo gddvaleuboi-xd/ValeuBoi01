@@ -1,0 +1,3380 @@
+fileFormatVersion: 2
+guid: 6fa71a0e982810346865a90dd85dd3fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8754329318736434598
+    second: Horse_paint_black_blacksaddled_bigsaddle_0
+  - first:
+      213: 5678667585260062186
+    second: Horse_paint_black_blacksaddled_bigsaddle_1
+  - first:
+      213: -8353209618894962934
+    second: Horse_paint_black_blacksaddled_bigsaddle_2
+  - first:
+      213: 241513574766308415
+    second: Horse_paint_black_blacksaddled_bigsaddle_3
+  - first:
+      213: -1574257454552408759
+    second: Horse_paint_black_blacksaddled_bigsaddle_4
+  - first:
+      213: -8941612812930631975
+    second: Horse_paint_black_blacksaddled_bigsaddle_5
+  - first:
+      213: 390286717508052172
+    second: Horse_paint_black_blacksaddled_bigsaddle_6
+  - first:
+      213: 5904945433819384969
+    second: Horse_paint_black_blacksaddled_bigsaddle_7
+  - first:
+      213: 6714240004488800489
+    second: Horse_paint_black_blacksaddled_bigsaddle_8
+  - first:
+      213: -2799379730889043188
+    second: Horse_paint_black_blacksaddled_bigsaddle_9
+  - first:
+      213: 2689971670661538573
+    second: Horse_paint_black_blacksaddled_bigsaddle_10
+  - first:
+      213: -5249396905823142567
+    second: Horse_paint_black_blacksaddled_bigsaddle_11
+  - first:
+      213: -9068187761448333364
+    second: Horse_paint_black_blacksaddled_bigsaddle_12
+  - first:
+      213: 4491466358460731847
+    second: Horse_paint_black_blacksaddled_bigsaddle_13
+  - first:
+      213: -8519746395661454099
+    second: Horse_paint_black_blacksaddled_bigsaddle_14
+  - first:
+      213: -1973302016683883025
+    second: Horse_paint_black_blacksaddled_bigsaddle_15
+  - first:
+      213: 1586224494644169416
+    second: Horse_paint_black_blacksaddled_bigsaddle_16
+  - first:
+      213: 859970066623614434
+    second: Horse_paint_black_blacksaddled_bigsaddle_17
+  - first:
+      213: -2985878401797475902
+    second: Horse_paint_black_blacksaddled_bigsaddle_18
+  - first:
+      213: 4681896707841802374
+    second: Horse_paint_black_blacksaddled_bigsaddle_19
+  - first:
+      213: 2042319712281693664
+    second: Horse_paint_black_blacksaddled_bigsaddle_20
+  - first:
+      213: -6448029223009059482
+    second: Horse_paint_black_blacksaddled_bigsaddle_21
+  - first:
+      213: 6001660919143984435
+    second: Horse_paint_black_blacksaddled_bigsaddle_22
+  - first:
+      213: -1998859282873502015
+    second: Horse_paint_black_blacksaddled_bigsaddle_23
+  - first:
+      213: -2315120537490603385
+    second: Horse_paint_black_blacksaddled_bigsaddle_24
+  - first:
+      213: 2974972862180412977
+    second: Horse_paint_black_blacksaddled_bigsaddle_25
+  - first:
+      213: -3458625954722347357
+    second: Horse_paint_black_blacksaddled_bigsaddle_26
+  - first:
+      213: 2564331309218055127
+    second: Horse_paint_black_blacksaddled_bigsaddle_27
+  - first:
+      213: 2915038464076538887
+    second: Horse_paint_black_blacksaddled_bigsaddle_28
+  - first:
+      213: 8929060869177107023
+    second: Horse_paint_black_blacksaddled_bigsaddle_29
+  - first:
+      213: -3150143615643210739
+    second: Horse_paint_black_blacksaddled_bigsaddle_30
+  - first:
+      213: -4244897144828465202
+    second: Horse_paint_black_blacksaddled_bigsaddle_31
+  - first:
+      213: 5347402106712331353
+    second: Horse_paint_black_blacksaddled_bigsaddle_32
+  - first:
+      213: 6075172304038915104
+    second: Horse_paint_black_blacksaddled_bigsaddle_33
+  - first:
+      213: 8516470130251574671
+    second: Horse_paint_black_blacksaddled_bigsaddle_34
+  - first:
+      213: 997394063111103096
+    second: Horse_paint_black_blacksaddled_bigsaddle_35
+  - first:
+      213: -3203373179233870453
+    second: Horse_paint_black_blacksaddled_bigsaddle_36
+  - first:
+      213: 351764266703486277
+    second: Horse_paint_black_blacksaddled_bigsaddle_37
+  - first:
+      213: 2710748379367009941
+    second: Horse_paint_black_blacksaddled_bigsaddle_38
+  - first:
+      213: -261936733199569568
+    second: Horse_paint_black_blacksaddled_bigsaddle_39
+  - first:
+      213: -2873237439440542406
+    second: Horse_paint_black_blacksaddled_bigsaddle_40
+  - first:
+      213: -5767399714978944837
+    second: Horse_paint_black_blacksaddled_bigsaddle_41
+  - first:
+      213: -4021755147082807169
+    second: Horse_paint_black_blacksaddled_bigsaddle_42
+  - first:
+      213: -154596870099436830
+    second: Horse_paint_black_blacksaddled_bigsaddle_43
+  - first:
+      213: -630646204202125944
+    second: Horse_paint_black_blacksaddled_bigsaddle_44
+  - first:
+      213: -3123854803423323258
+    second: Horse_paint_black_blacksaddled_bigsaddle_45
+  - first:
+      213: -5166034565565529606
+    second: Horse_paint_black_blacksaddled_bigsaddle_46
+  - first:
+      213: 5348124754816324239
+    second: Horse_paint_black_blacksaddled_bigsaddle_47
+  - first:
+      213: 8493331144028214170
+    second: Horse_paint_black_blacksaddled_bigsaddle_48
+  - first:
+      213: 418483418027948183
+    second: Horse_paint_black_blacksaddled_bigsaddle_49
+  - first:
+      213: 271838287571077931
+    second: Horse_paint_black_blacksaddled_bigsaddle_50
+  - first:
+      213: -127235809727595784
+    second: Horse_paint_black_blacksaddled_bigsaddle_51
+  - first:
+      213: -8435272589385673668
+    second: Horse_paint_black_blacksaddled_bigsaddle_52
+  - first:
+      213: 6530045243475902757
+    second: Horse_paint_black_blacksaddled_bigsaddle_53
+  - first:
+      213: 4733260187923181248
+    second: Horse_paint_black_blacksaddled_bigsaddle_54
+  - first:
+      213: -3056718052837806875
+    second: Horse_paint_black_blacksaddled_bigsaddle_55
+  - first:
+      213: -102258799652018058
+    second: Horse_paint_black_blacksaddled_bigsaddle_56
+  - first:
+      213: -1415112178282702116
+    second: Horse_paint_black_blacksaddled_bigsaddle_57
+  - first:
+      213: -5723347542347679958
+    second: Horse_paint_black_blacksaddled_bigsaddle_58
+  - first:
+      213: 9174142062274981397
+    second: Horse_paint_black_blacksaddled_bigsaddle_59
+  - first:
+      213: 3070978728432660931
+    second: Horse_paint_black_blacksaddled_bigsaddle_60
+  - first:
+      213: -733352221179316410
+    second: Horse_paint_black_blacksaddled_bigsaddle_61
+  - first:
+      213: -9294066716346246
+    second: Horse_paint_black_blacksaddled_bigsaddle_62
+  - first:
+      213: -3068083101889718085
+    second: Horse_paint_black_blacksaddled_bigsaddle_63
+  - first:
+      213: 4957728330781421763
+    second: Horse_paint_black_blacksaddled_bigsaddle_64
+  - first:
+      213: 2934990327573195570
+    second: Horse_paint_black_blacksaddled_bigsaddle_65
+  - first:
+      213: -4702171808803306249
+    second: Horse_paint_black_blacksaddled_bigsaddle_66
+  - first:
+      213: -2040181299605784419
+    second: Horse_paint_black_blacksaddled_bigsaddle_67
+  - first:
+      213: 3360693510143950079
+    second: Horse_paint_black_blacksaddled_bigsaddle_68
+  - first:
+      213: 141144346460802471
+    second: Horse_paint_black_blacksaddled_bigsaddle_69
+  - first:
+      213: -6863947521342428695
+    second: Horse_paint_black_blacksaddled_bigsaddle_70
+  - first:
+      213: -558709840243055300
+    second: Horse_paint_black_blacksaddled_bigsaddle_71
+  - first:
+      213: 6749534153112148448
+    second: Horse_paint_black_blacksaddled_bigsaddle_72
+  - first:
+      213: 1478426684354188196
+    second: Horse_paint_black_blacksaddled_bigsaddle_73
+  - first:
+      213: 5246817189561015410
+    second: Horse_paint_black_blacksaddled_bigsaddle_74
+  - first:
+      213: 7558112905136626495
+    second: Horse_paint_black_blacksaddled_bigsaddle_75
+  - first:
+      213: -5644930770339307363
+    second: Horse_paint_black_blacksaddled_bigsaddle_76
+  - first:
+      213: -3447950610127339492
+    second: Horse_paint_black_blacksaddled_bigsaddle_77
+  - first:
+      213: -58068237543500133
+    second: Horse_paint_black_blacksaddled_bigsaddle_78
+  - first:
+      213: 3698722070326796636
+    second: Horse_paint_black_blacksaddled_bigsaddle_79
+  - first:
+      213: 5712751312396148508
+    second: Horse_paint_black_blacksaddled_bigsaddle_80
+  - first:
+      213: -3592701074477352876
+    second: Horse_paint_black_blacksaddled_bigsaddle_81
+  - first:
+      213: 6915090024614829334
+    second: Horse_paint_black_blacksaddled_bigsaddle_82
+  - first:
+      213: 44873481494080301
+    second: Horse_paint_black_blacksaddled_bigsaddle_83
+  - first:
+      213: -6058307633739201551
+    second: Horse_paint_black_blacksaddled_bigsaddle_84
+  - first:
+      213: -3714971559959277495
+    second: Horse_paint_black_blacksaddled_bigsaddle_85
+  - first:
+      213: 6209093002446371615
+    second: Horse_paint_black_blacksaddled_bigsaddle_86
+  - first:
+      213: 1398052244172319854
+    second: Horse_paint_black_blacksaddled_bigsaddle_87
+  - first:
+      213: -8298952942121438585
+    second: Horse_paint_black_blacksaddled_bigsaddle_88
+  - first:
+      213: 6413316327386946170
+    second: Horse_paint_black_blacksaddled_bigsaddle_89
+  - first:
+      213: 4958204699200656958
+    second: Horse_paint_black_blacksaddled_bigsaddle_90
+  - first:
+      213: 1739624257540594996
+    second: Horse_paint_black_blacksaddled_bigsaddle_91
+  - first:
+      213: -4719461402108648857
+    second: Horse_paint_black_blacksaddled_bigsaddle_92
+  - first:
+      213: -6393096433864957966
+    second: Horse_paint_black_blacksaddled_bigsaddle_93
+  - first:
+      213: -559841341771400563
+    second: Horse_paint_black_blacksaddled_bigsaddle_94
+  - first:
+      213: 2205808704897575070
+    second: Horse_paint_black_blacksaddled_bigsaddle_95
+  - first:
+      213: 4893347246611771547
+    second: Horse_paint_black_blacksaddled_bigsaddle_96
+  - first:
+      213: -2862187859120907373
+    second: Horse_paint_black_blacksaddled_bigsaddle_97
+  - first:
+      213: -4460706745381009904
+    second: Horse_paint_black_blacksaddled_bigsaddle_98
+  - first:
+      213: 19136528123924578
+    second: Horse_paint_black_blacksaddled_bigsaddle_99
+  - first:
+      213: -9021247515894560834
+    second: Horse_paint_black_blacksaddled_bigsaddle_100
+  - first:
+      213: -1063622553932958764
+    second: Horse_paint_black_blacksaddled_bigsaddle_101
+  - first:
+      213: 727289968205283267
+    second: Horse_paint_black_blacksaddled_bigsaddle_102
+  - first:
+      213: 1980963292855824128
+    second: Horse_paint_black_blacksaddled_bigsaddle_103
+  - first:
+      213: -8957852447415825233
+    second: Horse_paint_black_blacksaddled_bigsaddle_104
+  - first:
+      213: -7980831907633907615
+    second: Horse_paint_black_blacksaddled_bigsaddle_105
+  - first:
+      213: 1402996107251433794
+    second: Horse_paint_black_blacksaddled_bigsaddle_106
+  - first:
+      213: -2911344458177390775
+    second: Horse_paint_black_blacksaddled_bigsaddle_107
+  - first:
+      213: 3067115119032476304
+    second: Horse_paint_black_blacksaddled_bigsaddle_108
+  - first:
+      213: 3368027102382424391
+    second: Horse_paint_black_blacksaddled_bigsaddle_109
+  - first:
+      213: 1735976208871461570
+    second: Horse_paint_black_blacksaddled_bigsaddle_110
+  - first:
+      213: -8718270624753830290
+    second: Horse_paint_black_blacksaddled_bigsaddle_111
+  - first:
+      213: 3095678883295558007
+    second: Horse_paint_black_blacksaddled_bigsaddle_112
+  - first:
+      213: -6404167543916559929
+    second: Horse_paint_black_blacksaddled_bigsaddle_113
+  - first:
+      213: -7517026740695328329
+    second: Horse_paint_black_blacksaddled_bigsaddle_114
+  - first:
+      213: -7328716291993245758
+    second: Horse_paint_black_blacksaddled_bigsaddle_115
+  - first:
+      213: 8247759908192714819
+    second: Horse_paint_black_blacksaddled_bigsaddle_116
+  - first:
+      213: 7745794790734028585
+    second: Horse_paint_black_blacksaddled_bigsaddle_117
+  - first:
+      213: 1270193905502298792
+    second: Horse_paint_black_blacksaddled_bigsaddle_118
+  - first:
+      213: 210457457010983105
+    second: Horse_paint_black_blacksaddled_bigsaddle_119
+  - first:
+      213: 4072051481326913137
+    second: Horse_paint_black_blacksaddled_bigsaddle_120
+  - first:
+      213: -1123001330097649674
+    second: Horse_paint_black_blacksaddled_bigsaddle_121
+  - first:
+      213: -2001137505279053345
+    second: Horse_paint_black_blacksaddled_bigsaddle_122
+  - first:
+      213: -7294724196034013599
+    second: Horse_paint_black_blacksaddled_bigsaddle_123
+  - first:
+      213: 1528141595122407930
+    second: Horse_paint_black_blacksaddled_bigsaddle_124
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a6de5fddf528680800000000000000
+      internalID: -8754329318736434598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_1
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae583f8f41eaece40800000000000000
+      internalID: 5678667585260062186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_2
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1087
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fb36bdb10731c80800000000000000
+      internalID: -8353209618894962934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_3
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 1087
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c616011570a5300800000000000000
+      internalID: 241513574766308415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_4
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1087
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d94649f2d172ae0800000000000000
+      internalID: -1574257454552408759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_5
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1087
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d63036758209e380800000000000000
+      internalID: -8941612812930631975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_6
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1087
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4ee95a3b39a6500800000000000000
+      internalID: 390286717508052172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_7
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1087
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c8ed8169492f150800000000000000
+      internalID: 5904945433819384969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_8
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8a544e5b5cd2d50800000000000000
+      internalID: 6714240004488800489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_9
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1023
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c031eec67fa9629d0800000000000000
+      internalID: -2799379730889043188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_10
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1023
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0325ad7bf2b45520800000000000000
+      internalID: 2689971670661538573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_11
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1023
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d706f93556627b0800000000000000
+      internalID: -5249396905823142567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_12
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1023
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfc35ab643572280800000000000000
+      internalID: -9068187761448333364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_13
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1023
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c15ba03bd4e45e30800000000000000
+      internalID: 4491466358460731847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_14
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1023
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de43f2eeac7c3c980800000000000000
+      internalID: -8519746395661454099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_15
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1023
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5cef4554c6d94e0800000000000000
+      internalID: -1973302016683883025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_16
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1023
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca0a4116c6630610800000000000000
+      internalID: 1586224494644169416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_17
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 959
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edc192283a3feb00800000000000000
+      internalID: 859970066623614434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_18
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 959
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1b956d9670096d0800000000000000
+      internalID: -2985878401797475902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_19
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 959
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6804bf1004079f040800000000000000
+      internalID: 4681896707841802374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_20
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 959
+        width: 68
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed045825f6c75c10800000000000000
+      internalID: 2042319712281693664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_21
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 959
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66df435b59ff386a0800000000000000
+      internalID: -6448029223009059482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_22
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 959
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33debebcece2a4350800000000000000
+      internalID: 6001660919143984435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_23
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 959
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c635589210a244e0800000000000000
+      internalID: -1998859282873502015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_24
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 959
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78249ae132a0fdfd0800000000000000
+      internalID: -2315120537490603385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_25
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 959
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ec0ba5e0a394920800000000000000
+      internalID: 2974972862180412977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 897
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a604ddc40e7000d0800000000000000
+      internalID: -3458625954722347357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_27
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 895
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3ca544db5569320800000000000000
+      internalID: 2564331309218055127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_28
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 895
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704e1edd90c447820800000000000000
+      internalID: 2915038464076538887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_29
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 896
+        width: 74
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4264256d856aeb70800000000000000
+      internalID: 8929060869177107023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_30
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 898
+        width: 73
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c2f1e52117844d0800000000000000
+      internalID: -3150143615643210739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_31
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 895
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfed6689881715c0800000000000000
+      internalID: -4244897144828465202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_32
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 895
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95493c162e9c53a40800000000000000
+      internalID: 5347402106712331353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_33
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 895
+        width: 75
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ce78bd5095f4450800000000000000
+      internalID: 6075172304038915104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 831
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8daed51674903670800000000000000
+      internalID: 8516470130251574671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_35
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 831
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87222d0bd9477dd00800000000000000
+      internalID: 997394063111103096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_36
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 831
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d50c0d0155b83d0800000000000000
+      internalID: -3203373179233870453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_37
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 835
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d7981acb7b1e400800000000000000
+      internalID: 351764266703486277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_38
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 831
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ee2a3f9438e9520800000000000000
+      internalID: 2710748379367009941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_39
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 831
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d6300dde96d5cf0800000000000000
+      internalID: -261936733199569568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_40
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a352bca95c53028d0800000000000000
+      internalID: -2873237439440542406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_41
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8adf6248416ffa0800000000000000
+      internalID: -5767399714978944837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_42
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 767
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78c78c700bdf28c0800000000000000
+      internalID: -4021755147082807169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_43
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 767
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eaf55a37f2caddf0800000000000000
+      internalID: -154596870099436830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_44
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 767
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885759b5e9e7f37f0800000000000000
+      internalID: -630646204202125944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_45
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 767
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b1e007b96d5a4d0800000000000000
+      internalID: -3123854803423323258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_46
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 767
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1c316feee8e48b0800000000000000
+      internalID: -5166034565565529606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_47
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 767
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82dc41012b583a40800000000000000
+      internalID: 5348124754816324239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_48
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9350970daf5ed570800000000000000
+      internalID: 8493331144028214170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_49
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 703
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79872f39370cec500800000000000000
+      internalID: 418483418027948183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_50
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 703
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b46077b73c5c300800000000000000
+      internalID: 271838287571077931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_51
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 703
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa3a7684b7fb3ef0800000000000000
+      internalID: -127235809727595784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_52
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 703
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34d31e9544efea80800000000000000
+      internalID: -8435272589385673668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_53
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 703
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5214c902d816f9a50800000000000000
+      internalID: 6530045243475902757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_54
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 703
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cee8a2201befa140800000000000000
+      internalID: 4733260187923181248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_55
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 703
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec241a402b5495d0800000000000000
+      internalID: -3056718052837806875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_56
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 703
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678659bd924b49ef0800000000000000
+      internalID: -102258799652018058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_57
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 639
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda5120b8f28c5ce0800000000000000
+      internalID: -1415112178282702116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_58
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 639
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27f24cdbb59290b0800000000000000
+      internalID: -5723347542347679958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_59
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 639
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51eaed45999115f70800000000000000
+      internalID: 9174142062274981397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_60
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 639
+        width: 68
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1720df1ee4e9a20800000000000000
+      internalID: 3070978728432660931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_61
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 639
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647fc515a0c92d5f0800000000000000
+      internalID: -733352221179316410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_62
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 639
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a787ad6781bfedff0800000000000000
+      internalID: -9294066716346246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_63
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 639
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb81c7a9caafb65d0800000000000000
+      internalID: -3068083101889718085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_64
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 639
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0fd1156a36dc440800000000000000
+      internalID: 4957728330781421763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_65
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 639
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b2536172e2bb820800000000000000
+      internalID: 2934990327573195570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_66
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 577
+        width: 74
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f44c6f27a78ebeb0800000000000000
+      internalID: -4702171808803306249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_67
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 575
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d983a97dae1dfa3e0800000000000000
+      internalID: -2040181299605784419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_68
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 575
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc371711f493ae20800000000000000
+      internalID: 3360693510143950079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_69
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 576
+        width: 74
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7adc9d8090275f100800000000000000
+      internalID: 141144346460802471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_70
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 578
+        width: 73
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e92679981c5eb0a0800000000000000
+      internalID: -6863947521342428695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_71
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 575
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c352cc74c501f38f0800000000000000
+      internalID: -558709840243055300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_72
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 575
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9dd9b3d892bad50800000000000000
+      internalID: 6749534153112148448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_73
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 575
+        width: 75
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3d3638c3d648410800000000000000
+      internalID: 1478426684354188196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_74
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 511
+        width: 74
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c92316f6070d840800000000000000
+      internalID: 5246817189561015410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_75
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 511
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bd6f284afc3e860800000000000000
+      internalID: 7558112905136626495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_76
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 511
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90e04c5f5d29a1b0800000000000000
+      internalID: -5644930770339307363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_77
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 515
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10c448203b6620d0800000000000000
+      internalID: -3447950610127339492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_78
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 511
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b969c70ee33b13ff0800000000000000
+      internalID: -58068237543500133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_79
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 511
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51e9b45020845330800000000000000
+      internalID: 3698722070326796636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_80
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 447
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1fd4891d05c74f40800000000000000
+      internalID: 5712751312396148508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_81
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 447
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458fc9f5869242ec0800000000000000
+      internalID: -3592701074477352876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_82
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 385
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d930b5db557ff50800000000000000
+      internalID: 6915090024614829334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_83
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 386
+        width: 20
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b2a44913c6f9000800000000000000
+      internalID: 44873481494080301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_84
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 383
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f300fe2e419ceba0800000000000000
+      internalID: -6058307633739201551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_85
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 384
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940d2f98c05c17cc0800000000000000
+      internalID: -3714971559959277495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_86
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 386
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bfd2440312b2650800000000000000
+      internalID: 6209093002446371615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_87
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 387
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c245fdb11e66310800000000000000
+      internalID: 1398052244172319854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_88
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 386
+        width: 20
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7823b25d44234dc80800000000000000
+      internalID: -8298952942121438585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_89
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 383
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a9c16783da00950800000000000000
+      internalID: 6413316327386946170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_90
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36178b77e41fc440800000000000000
+      internalID: 4958204699200656958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_91
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 322
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d1c599b03642810800000000000000
+      internalID: 1739624257540594996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_92
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 319
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762a52c0cda118eb0800000000000000
+      internalID: -4719461402108648857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_93
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 319
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff99ac5aa82747a0800000000000000
+      internalID: -6393096433864957966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_94
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 322
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a332d044b0b38f0800000000000000
+      internalID: -559841341771400563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_95
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 324
+        width: 21
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9862e9845b9c9e10800000000000000
+      internalID: 2205808704897575070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_96
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 323
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b903eec0569a8e340800000000000000
+      internalID: 4893347246611771547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_97
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 319
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b99a08e477748d0800000000000000
+      internalID: -2862187859120907373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_98
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 255
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016406259d26812c0800000000000000
+      internalID: -4460706745381009904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_99
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 255
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2609f09229cf34000800000000000000
+      internalID: 19136528123924578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_100
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 258
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7ca305e271ec280800000000000000
+      internalID: -9021247515894560834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_101
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 262
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d37bb92ce04d31f0800000000000000
+      internalID: -1063622553932958764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_102
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 259
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfb49b6f5ad71a00800000000000000
+      internalID: 727289968205283267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_103
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 257
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f62c78e9bcd7b10800000000000000
+      internalID: 1980963292855824128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_104
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 63
+        width: 20
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac8a69e8a05fa380800000000000000
+      internalID: -8957852447415825233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_105
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 128
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168b06d0aa36e3190800000000000000
+      internalID: -7980831907633907615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_106
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 128
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2414af1b681787310800000000000000
+      internalID: 1402996107251433794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_107
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 127
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947d887e3a3d897d0800000000000000
+      internalID: -2911344458177390775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_108
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 128
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092292353f4909a20800000000000000
+      internalID: 3067115119032476304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_109
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 130
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74184671ec2adbe20800000000000000
+      internalID: 3368027102382424391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_110
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 130
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c210541a2d671810800000000000000
+      internalID: 1735976208871461570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_111
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 128
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6633d3ee0b720780800000000000000
+      internalID: -8718270624753830290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_112
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7797281fa8f06fa20800000000000000
+      internalID: 3095678883295558007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_113
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c184ceac83df17a0800000000000000
+      internalID: -6404167543916559929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_114
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b91eb991082ea790800000000000000
+      internalID: -7517026740695328329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_115
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7ef149c5b2b4a90800000000000000
+      internalID: -7328716291993245758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_116
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340098020fde57270800000000000000
+      internalID: 8247759908192714819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_117
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92fd5ccb2579e7b60800000000000000
+      internalID: 7745794790734028585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_118
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2a45590a2a0a110800000000000000
+      internalID: 1270193905502298792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_119
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0c87d21f1bbe200800000000000000
+      internalID: 210457457010983105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_120
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17608936f35d28830800000000000000
+      internalID: 4072051481326913137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_121
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 3
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f70d3d7d3c4a60f0800000000000000
+      internalID: -1123001330097649674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_122
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1712b9a088a34e0800000000000000
+      internalID: -2001137505279053345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_123
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16612f82efee3ca90800000000000000
+      internalID: -7294724196034013599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_paint_black_blacksaddled_bigsaddle_124
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af915cf2fac053510800000000000000
+      internalID: 1528141595122407930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Horse_paint_black_blacksaddled_bigsaddle_0: -8754329318736434598
+      Horse_paint_black_blacksaddled_bigsaddle_1: 5678667585260062186
+      Horse_paint_black_blacksaddled_bigsaddle_10: 2689971670661538573
+      Horse_paint_black_blacksaddled_bigsaddle_100: -9021247515894560834
+      Horse_paint_black_blacksaddled_bigsaddle_101: -1063622553932958764
+      Horse_paint_black_blacksaddled_bigsaddle_102: 727289968205283267
+      Horse_paint_black_blacksaddled_bigsaddle_103: 1980963292855824128
+      Horse_paint_black_blacksaddled_bigsaddle_104: -8957852447415825233
+      Horse_paint_black_blacksaddled_bigsaddle_105: -7980831907633907615
+      Horse_paint_black_blacksaddled_bigsaddle_106: 1402996107251433794
+      Horse_paint_black_blacksaddled_bigsaddle_107: -2911344458177390775
+      Horse_paint_black_blacksaddled_bigsaddle_108: 3067115119032476304
+      Horse_paint_black_blacksaddled_bigsaddle_109: 3368027102382424391
+      Horse_paint_black_blacksaddled_bigsaddle_11: -5249396905823142567
+      Horse_paint_black_blacksaddled_bigsaddle_110: 1735976208871461570
+      Horse_paint_black_blacksaddled_bigsaddle_111: -8718270624753830290
+      Horse_paint_black_blacksaddled_bigsaddle_112: 3095678883295558007
+      Horse_paint_black_blacksaddled_bigsaddle_113: -6404167543916559929
+      Horse_paint_black_blacksaddled_bigsaddle_114: -7517026740695328329
+      Horse_paint_black_blacksaddled_bigsaddle_115: -7328716291993245758
+      Horse_paint_black_blacksaddled_bigsaddle_116: 8247759908192714819
+      Horse_paint_black_blacksaddled_bigsaddle_117: 7745794790734028585
+      Horse_paint_black_blacksaddled_bigsaddle_118: 1270193905502298792
+      Horse_paint_black_blacksaddled_bigsaddle_119: 210457457010983105
+      Horse_paint_black_blacksaddled_bigsaddle_12: -9068187761448333364
+      Horse_paint_black_blacksaddled_bigsaddle_120: 4072051481326913137
+      Horse_paint_black_blacksaddled_bigsaddle_121: -1123001330097649674
+      Horse_paint_black_blacksaddled_bigsaddle_122: -2001137505279053345
+      Horse_paint_black_blacksaddled_bigsaddle_123: -7294724196034013599
+      Horse_paint_black_blacksaddled_bigsaddle_124: 1528141595122407930
+      Horse_paint_black_blacksaddled_bigsaddle_13: 4491466358460731847
+      Horse_paint_black_blacksaddled_bigsaddle_14: -8519746395661454099
+      Horse_paint_black_blacksaddled_bigsaddle_15: -1973302016683883025
+      Horse_paint_black_blacksaddled_bigsaddle_16: 1586224494644169416
+      Horse_paint_black_blacksaddled_bigsaddle_17: 859970066623614434
+      Horse_paint_black_blacksaddled_bigsaddle_18: -2985878401797475902
+      Horse_paint_black_blacksaddled_bigsaddle_19: 4681896707841802374
+      Horse_paint_black_blacksaddled_bigsaddle_2: -8353209618894962934
+      Horse_paint_black_blacksaddled_bigsaddle_20: 2042319712281693664
+      Horse_paint_black_blacksaddled_bigsaddle_21: -6448029223009059482
+      Horse_paint_black_blacksaddled_bigsaddle_22: 6001660919143984435
+      Horse_paint_black_blacksaddled_bigsaddle_23: -1998859282873502015
+      Horse_paint_black_blacksaddled_bigsaddle_24: -2315120537490603385
+      Horse_paint_black_blacksaddled_bigsaddle_25: 2974972862180412977
+      Horse_paint_black_blacksaddled_bigsaddle_26: -3458625954722347357
+      Horse_paint_black_blacksaddled_bigsaddle_27: 2564331309218055127
+      Horse_paint_black_blacksaddled_bigsaddle_28: 2915038464076538887
+      Horse_paint_black_blacksaddled_bigsaddle_29: 8929060869177107023
+      Horse_paint_black_blacksaddled_bigsaddle_3: 241513574766308415
+      Horse_paint_black_blacksaddled_bigsaddle_30: -3150143615643210739
+      Horse_paint_black_blacksaddled_bigsaddle_31: -4244897144828465202
+      Horse_paint_black_blacksaddled_bigsaddle_32: 5347402106712331353
+      Horse_paint_black_blacksaddled_bigsaddle_33: 6075172304038915104
+      Horse_paint_black_blacksaddled_bigsaddle_34: 8516470130251574671
+      Horse_paint_black_blacksaddled_bigsaddle_35: 997394063111103096
+      Horse_paint_black_blacksaddled_bigsaddle_36: -3203373179233870453
+      Horse_paint_black_blacksaddled_bigsaddle_37: 351764266703486277
+      Horse_paint_black_blacksaddled_bigsaddle_38: 2710748379367009941
+      Horse_paint_black_blacksaddled_bigsaddle_39: -261936733199569568
+      Horse_paint_black_blacksaddled_bigsaddle_4: -1574257454552408759
+      Horse_paint_black_blacksaddled_bigsaddle_40: -2873237439440542406
+      Horse_paint_black_blacksaddled_bigsaddle_41: -5767399714978944837
+      Horse_paint_black_blacksaddled_bigsaddle_42: -4021755147082807169
+      Horse_paint_black_blacksaddled_bigsaddle_43: -154596870099436830
+      Horse_paint_black_blacksaddled_bigsaddle_44: -630646204202125944
+      Horse_paint_black_blacksaddled_bigsaddle_45: -3123854803423323258
+      Horse_paint_black_blacksaddled_bigsaddle_46: -5166034565565529606
+      Horse_paint_black_blacksaddled_bigsaddle_47: 5348124754816324239
+      Horse_paint_black_blacksaddled_bigsaddle_48: 8493331144028214170
+      Horse_paint_black_blacksaddled_bigsaddle_49: 418483418027948183
+      Horse_paint_black_blacksaddled_bigsaddle_5: -8941612812930631975
+      Horse_paint_black_blacksaddled_bigsaddle_50: 271838287571077931
+      Horse_paint_black_blacksaddled_bigsaddle_51: -127235809727595784
+      Horse_paint_black_blacksaddled_bigsaddle_52: -8435272589385673668
+      Horse_paint_black_blacksaddled_bigsaddle_53: 6530045243475902757
+      Horse_paint_black_blacksaddled_bigsaddle_54: 4733260187923181248
+      Horse_paint_black_blacksaddled_bigsaddle_55: -3056718052837806875
+      Horse_paint_black_blacksaddled_bigsaddle_56: -102258799652018058
+      Horse_paint_black_blacksaddled_bigsaddle_57: -1415112178282702116
+      Horse_paint_black_blacksaddled_bigsaddle_58: -5723347542347679958
+      Horse_paint_black_blacksaddled_bigsaddle_59: 9174142062274981397
+      Horse_paint_black_blacksaddled_bigsaddle_6: 390286717508052172
+      Horse_paint_black_blacksaddled_bigsaddle_60: 3070978728432660931
+      Horse_paint_black_blacksaddled_bigsaddle_61: -733352221179316410
+      Horse_paint_black_blacksaddled_bigsaddle_62: -9294066716346246
+      Horse_paint_black_blacksaddled_bigsaddle_63: -3068083101889718085
+      Horse_paint_black_blacksaddled_bigsaddle_64: 4957728330781421763
+      Horse_paint_black_blacksaddled_bigsaddle_65: 2934990327573195570
+      Horse_paint_black_blacksaddled_bigsaddle_66: -4702171808803306249
+      Horse_paint_black_blacksaddled_bigsaddle_67: -2040181299605784419
+      Horse_paint_black_blacksaddled_bigsaddle_68: 3360693510143950079
+      Horse_paint_black_blacksaddled_bigsaddle_69: 141144346460802471
+      Horse_paint_black_blacksaddled_bigsaddle_7: 5904945433819384969
+      Horse_paint_black_blacksaddled_bigsaddle_70: -6863947521342428695
+      Horse_paint_black_blacksaddled_bigsaddle_71: -558709840243055300
+      Horse_paint_black_blacksaddled_bigsaddle_72: 6749534153112148448
+      Horse_paint_black_blacksaddled_bigsaddle_73: 1478426684354188196
+      Horse_paint_black_blacksaddled_bigsaddle_74: 5246817189561015410
+      Horse_paint_black_blacksaddled_bigsaddle_75: 7558112905136626495
+      Horse_paint_black_blacksaddled_bigsaddle_76: -5644930770339307363
+      Horse_paint_black_blacksaddled_bigsaddle_77: -3447950610127339492
+      Horse_paint_black_blacksaddled_bigsaddle_78: -58068237543500133
+      Horse_paint_black_blacksaddled_bigsaddle_79: 3698722070326796636
+      Horse_paint_black_blacksaddled_bigsaddle_8: 6714240004488800489
+      Horse_paint_black_blacksaddled_bigsaddle_80: 5712751312396148508
+      Horse_paint_black_blacksaddled_bigsaddle_81: -3592701074477352876
+      Horse_paint_black_blacksaddled_bigsaddle_82: 6915090024614829334
+      Horse_paint_black_blacksaddled_bigsaddle_83: 44873481494080301
+      Horse_paint_black_blacksaddled_bigsaddle_84: -6058307633739201551
+      Horse_paint_black_blacksaddled_bigsaddle_85: -3714971559959277495
+      Horse_paint_black_blacksaddled_bigsaddle_86: 6209093002446371615
+      Horse_paint_black_blacksaddled_bigsaddle_87: 1398052244172319854
+      Horse_paint_black_blacksaddled_bigsaddle_88: -8298952942121438585
+      Horse_paint_black_blacksaddled_bigsaddle_89: 6413316327386946170
+      Horse_paint_black_blacksaddled_bigsaddle_9: -2799379730889043188
+      Horse_paint_black_blacksaddled_bigsaddle_90: 4958204699200656958
+      Horse_paint_black_blacksaddled_bigsaddle_91: 1739624257540594996
+      Horse_paint_black_blacksaddled_bigsaddle_92: -4719461402108648857
+      Horse_paint_black_blacksaddled_bigsaddle_93: -6393096433864957966
+      Horse_paint_black_blacksaddled_bigsaddle_94: -559841341771400563
+      Horse_paint_black_blacksaddled_bigsaddle_95: 2205808704897575070
+      Horse_paint_black_blacksaddled_bigsaddle_96: 4893347246611771547
+      Horse_paint_black_blacksaddled_bigsaddle_97: -2862187859120907373
+      Horse_paint_black_blacksaddled_bigsaddle_98: -4460706745381009904
+      Horse_paint_black_blacksaddled_bigsaddle_99: 19136528123924578
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

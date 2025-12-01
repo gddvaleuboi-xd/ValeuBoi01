@@ -1,0 +1,3380 @@
+fileFormatVersion: 2
+guid: 50b4224e037135f42bf4081ac7daf228
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6460015373839482232
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_0"
+  - first:
+      213: -7448247321792701908
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_1"
+  - first:
+      213: 758497992626467955
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_2"
+  - first:
+      213: 244132639773047377
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_3"
+  - first:
+      213: 303084004591296923
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_4"
+  - first:
+      213: -6242309306540763162
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_5"
+  - first:
+      213: 8455414899825696358
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_6"
+  - first:
+      213: 3630241067786218491
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_7"
+  - first:
+      213: -2245088725066225356
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_8"
+  - first:
+      213: 2966957934429399612
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_9"
+  - first:
+      213: 5234385194845135380
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_10"
+  - first:
+      213: -4746427057577032960
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_11"
+  - first:
+      213: -8304351231544326425
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_12"
+  - first:
+      213: -918518597237159300
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_13"
+  - first:
+      213: 3623169112537897084
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_14"
+  - first:
+      213: 723334043096531349
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_15"
+  - first:
+      213: 6008548057846860200
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_16"
+  - first:
+      213: 2525687280219583307
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_17"
+  - first:
+      213: -2377009378500317696
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_18"
+  - first:
+      213: 817938784225998008
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_19"
+  - first:
+      213: -9041860902945918630
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_20"
+  - first:
+      213: 4675814998079785310
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_21"
+  - first:
+      213: 7582184293896555887
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_22"
+  - first:
+      213: -4856746344116877846
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_23"
+  - first:
+      213: 5996392564324431537
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_24"
+  - first:
+      213: 5422787010695567401
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_25"
+  - first:
+      213: 7935925930225481757
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_26"
+  - first:
+      213: 4779386809810270197
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_27"
+  - first:
+      213: 5260162208920259845
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_28"
+  - first:
+      213: 6969911969771490532
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_29"
+  - first:
+      213: -6952477604859211613
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_30"
+  - first:
+      213: -4597945856114411356
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_31"
+  - first:
+      213: 6804399165496947733
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_32"
+  - first:
+      213: 7774621804666327417
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_33"
+  - first:
+      213: -5778734589155063314
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_34"
+  - first:
+      213: 6639350560712697883
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_35"
+  - first:
+      213: 9162482073427644242
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_36"
+  - first:
+      213: 1332450191870149962
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_37"
+  - first:
+      213: 3201448484026492591
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_38"
+  - first:
+      213: -77220497347370490
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_39"
+  - first:
+      213: -188366764123354752
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_40"
+  - first:
+      213: 2400191975902729861
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_41"
+  - first:
+      213: -3780192276977711728
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_42"
+  - first:
+      213: -750453999620215738
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_43"
+  - first:
+      213: -6928490515901297395
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_44"
+  - first:
+      213: -2711302599232259005
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_45"
+  - first:
+      213: 1708947215605008045
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_46"
+  - first:
+      213: 2839613146605827070
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_47"
+  - first:
+      213: -4850329781024215572
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_48"
+  - first:
+      213: 4944450825088129018
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_49"
+  - first:
+      213: 2553939170670725824
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_50"
+  - first:
+      213: -4475012775816623800
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_51"
+  - first:
+      213: -8165181520489447485
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_52"
+  - first:
+      213: -4451358700884633881
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_53"
+  - first:
+      213: 877709646129765146
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_54"
+  - first:
+      213: 1862484850569205809
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_55"
+  - first:
+      213: -2849014240328021062
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_56"
+  - first:
+      213: -9029555222744422056
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_57"
+  - first:
+      213: -1781302282697203759
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_58"
+  - first:
+      213: -8684340975676763478
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_59"
+  - first:
+      213: 4666406997394663249
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_60"
+  - first:
+      213: -499796987512145991
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_61"
+  - first:
+      213: -493062311147248841
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_62"
+  - first:
+      213: 5694082411125316448
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_63"
+  - first:
+      213: -2248192957816195824
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_64"
+  - first:
+      213: -5037312973875397779
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_65"
+  - first:
+      213: 1013383735474871696
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_66"
+  - first:
+      213: 3277474288668480998
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_67"
+  - first:
+      213: -6892353740843589140
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_68"
+  - first:
+      213: -3304371932408063015
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_69"
+  - first:
+      213: 8982046164856248860
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_70"
+  - first:
+      213: 9159185646027019675
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_71"
+  - first:
+      213: 6421511266350257094
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_72"
+  - first:
+      213: 7528488558414727649
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_73"
+  - first:
+      213: 3427612269564584540
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_74"
+  - first:
+      213: -1745631398853773492
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_75"
+  - first:
+      213: 1522826741134536565
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_76"
+  - first:
+      213: 8411222290250040556
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_77"
+  - first:
+      213: -1239913823198145924
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_78"
+  - first:
+      213: -4592864839811015583
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_79"
+  - first:
+      213: 8979324818167206845
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_80"
+  - first:
+      213: 386077533418918147
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_81"
+  - first:
+      213: 3210837698021717120
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_82"
+  - first:
+      213: -484383078397989016
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_83"
+  - first:
+      213: 3724407073033945911
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_84"
+  - first:
+      213: 1631695815355077351
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_85"
+  - first:
+      213: -4751369892704615943
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_86"
+  - first:
+      213: 469827170107516230
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_87"
+  - first:
+      213: -8177968591611313032
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_88"
+  - first:
+      213: -4479983444381714720
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_89"
+  - first:
+      213: 264345852537513237
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_90"
+  - first:
+      213: -3879448948398116040
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_91"
+  - first:
+      213: -6173147905906775035
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_92"
+  - first:
+      213: 4078605380980323714
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_93"
+  - first:
+      213: 8461059470863310695
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_94"
+  - first:
+      213: 8097907421076681758
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_95"
+  - first:
+      213: 7785149852740772462
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_96"
+  - first:
+      213: -381152766854272130
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_97"
+  - first:
+      213: -7195020612037794551
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_98"
+  - first:
+      213: -1426366011435181719
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_99"
+  - first:
+      213: -6111337638958291970
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_100"
+  - first:
+      213: -880983141099585764
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_101"
+  - first:
+      213: -5113336948247841498
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_102"
+  - first:
+      213: -4863811424747058340
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_103"
+  - first:
+      213: 1092717726760473449
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_104"
+  - first:
+      213: 3355053780036058335
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_105"
+  - first:
+      213: -6002445174636992785
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_106"
+  - first:
+      213: -6556424266771155873
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_107"
+  - first:
+      213: -5212326907897488583
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_108"
+  - first:
+      213: -6998373621230199563
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_109"
+  - first:
+      213: 7354152641566565705
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_110"
+  - first:
+      213: -1461339518635008101
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_111"
+  - first:
+      213: -8616759846363620703
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_112"
+  - first:
+      213: 8464558491693644838
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_113"
+  - first:
+      213: 3737668310541010109
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_114"
+  - first:
+      213: 2613973439313269516
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_115"
+  - first:
+      213: 5246156446870364864
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_116"
+  - first:
+      213: 2097634277476854145
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_117"
+  - first:
+      213: -3901068074344824100
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_118"
+  - first:
+      213: -3088318786672578255
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_119"
+  - first:
+      213: 3269777882545358688
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_120"
+  - first:
+      213: -5537916582162313262
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_121"
+  - first:
+      213: 2551840127853048497
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_122"
+  - first:
+      213: -8055474589291896518
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_123"
+  - first:
+      213: -4787382480729351913
+    second: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_124"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_0"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87db34181c596a950800000000000000
+      internalID: 6460015373839482232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_1"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a9a49f58282a890800000000000000
+      internalID: -7448247321792701908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_2"
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1087
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374f855d7e9b68a00800000000000000
+      internalID: 758497992626467955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_3"
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 1087
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a30c7a755536300800000000000000
+      internalID: 244132639773047377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_4"
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1087
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9164cedb45c43400800000000000000
+      internalID: 303084004591296923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_5"
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1087
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7d58542ccde59a0800000000000000
+      internalID: -6242309306540763162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_6"
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1087
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ed7ac7d0ba75570800000000000000
+      internalID: 8455414899825696358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_7"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1087
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbae6e6405316230800000000000000
+      internalID: 3630241067786218491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_8"
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439613513b7d7d0e0800000000000000
+      internalID: -2245088725066225356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_9"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1023
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ae0319580cc2920800000000000000
+      internalID: 2966957934429399612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_10"
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1023
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412ee4c0a9544a840800000000000000
+      internalID: 5234385194845135380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_11"
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1023
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00381d02dbd412eb0800000000000000
+      internalID: -4746427057577032960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_12"
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1023
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e609b1ad8401cc80800000000000000
+      internalID: -8304351231544326425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_13"
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1023
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ac61cc334c043f0800000000000000
+      internalID: -918518597237159300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_14"
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1023
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c781df98c15184230800000000000000
+      internalID: 3623169112537897084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_15"
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1023
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59147b4da7cc90a00800000000000000
+      internalID: 723334043096531349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_16"
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1023
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a943dbbf96a26350800000000000000
+      internalID: 6008548057846860200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_17"
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 959
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43f53f133b0d0320800000000000000
+      internalID: 2525687280219583307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_18"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 959
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e67be609a230fd0800000000000000
+      internalID: -2377009378500317696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_19"
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 959
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b43ec99df6e95b00800000000000000
+      internalID: 817938784225998008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_20"
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 959
+        width: 68
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a517a632a6bd48280800000000000000
+      internalID: -9041860902945918630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_21"
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 959
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e594dfb97f4d3e040800000000000000
+      internalID: 4675814998079785310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_22"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 959
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d00437174593960800000000000000
+      internalID: 7582184293896555887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_23"
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 959
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae58cb2aeee599cb0800000000000000
+      internalID: -4856746344116877846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_24"
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 959
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6f95a5447773350800000000000000
+      internalID: 5996392564324431537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_25"
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 959
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9289c191e0c914b40800000000000000
+      internalID: 5422787010695567401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_26"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 897
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18b6e25692122e60800000000000000
+      internalID: 7935925930225481757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_27"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 895
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7bde23bfac35240800000000000000
+      internalID: 4779386809810270197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_28"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 895
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d40a3d8a9dff840800000000000000
+      internalID: 5260162208920259845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_29"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 896
+        width: 74
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec09f1220a1ab060800000000000000
+      internalID: 6969911969771490532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_30"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 898
+        width: 73
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a012854476d38f90800000000000000
+      internalID: -6952477604859211613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_31"
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 895
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a832d5da90d030c0800000000000000
+      internalID: -4597945856114411356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_32"
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 895
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514f8616df41e6e50800000000000000
+      internalID: 6804399165496947733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_33"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 895
+        width: 75
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9719422f65105eb60800000000000000
+      internalID: 7774621804666327417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_34"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 831
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9462a128fcdcfa0800000000000000
+      internalID: -5778734589155063314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_35"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 831
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18229e7826b32c50800000000000000
+      internalID: 6639350560712697883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_36"
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 831
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f0a8f96eca72f70800000000000000
+      internalID: 9162482073427644242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_37"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 835
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45425fc360dd7210800000000000000
+      internalID: 1332450191870149962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_38"
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 831
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6ac192f64dd6c20800000000000000
+      internalID: 3201448484026492591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_39"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 831
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6022b36ed58adeef0800000000000000
+      internalID: -77220497347370490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_40"
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08900f01d69c26df0800000000000000
+      internalID: -188366764123354752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_41"
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586dc64a2e13f4120800000000000000
+      internalID: 2400191975902729861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_42"
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 767
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0958114072f0a8bc0800000000000000
+      internalID: -3780192276977711728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_43"
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 767
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cad5c301ad595f0800000000000000
+      internalID: -750453999620215738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_44"
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 767
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d4a02a59e09df90800000000000000
+      internalID: -6928490515901297395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_45"
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 767
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34cfa2ea6a48f5ad0800000000000000
+      internalID: -2711302599232259005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_46"
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 767
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6870e207667b710800000000000000
+      internalID: 1708947215605008045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_47"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 767
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef338f6ac15586720800000000000000
+      internalID: 2839613146605827070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_48"
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedad8623ca20bcb0800000000000000
+      internalID: -4850329781024215572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_49"
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 703
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7d3ce14d73e9440800000000000000
+      internalID: 4944450825088129018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_50"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 703
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cac8c5f42a617320800000000000000
+      internalID: 2553939170670725824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_51"
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 703
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8498d1c079f85e1c0800000000000000
+      internalID: -4475012775816623800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_52"
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 703
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf74a80ba27fae80800000000000000
+      internalID: -8165181520489447485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_53"
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 703
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e65de988d89932c0800000000000000
+      internalID: -4451358700884633881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_54"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 703
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b9f79d5404e2c00800000000000000
+      internalID: 877709646129765146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_55"
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 703
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13859bd8a10e8d910800000000000000
+      internalID: 1862484850569205809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_56"
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 703
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb0835a4a44678d0800000000000000
+      internalID: -2849014240328021062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_57"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 639
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859ab849d5390b280800000000000000
+      internalID: -9029555222744422056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_58"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 639
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df9d3af20b8747e0800000000000000
+      internalID: -1781302282697203759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_59"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 639
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2da6ce4e50b7780800000000000000
+      internalID: -8684340975676763478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_60"
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 639
+        width: 68
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1572b11c07862c040800000000000000
+      internalID: 4666406997394663249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_61"
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 639
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b73783b94d5019f0800000000000000
+      internalID: -499796987512145991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_62"
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 639
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7336febb07a4829f0800000000000000
+      internalID: -493062311147248841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_63"
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 639
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b9cecc8c1750f40800000000000000
+      internalID: 5694082411125316448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_64"
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 639
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015b4d29a60dcc0e0800000000000000
+      internalID: -2248192957816195824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_65"
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 639
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bb0b10a8ed71ab0800000000000000
+      internalID: -5037312973875397779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_66"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 577
+        width: 74
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d53266323401e00800000000000000
+      internalID: 1013383735474871696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_67"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 575
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e59f80308deb7d20800000000000000
+      internalID: 3277474288668480998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_68"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 575
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1eeaa3ac07950a0800000000000000
+      internalID: -6892353740843589140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_69"
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 576
+        width: 74
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbdb0b1c338422d0800000000000000
+      internalID: -3304371932408063015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_70"
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 578
+        width: 73
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a9a64e563a6ac70800000000000000
+      internalID: 8982046164856248860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_71"
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 575
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b951c4f41d6fb1f70800000000000000
+      internalID: 9159185646027019675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_72"
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 575
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3d9ff597acd1950800000000000000
+      internalID: 6421511266350257094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_73"
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 575
+        width: 75
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e907ebc4709a7860800000000000000
+      internalID: 7528488558414727649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_74"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 511
+        width: 74
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52ea2be233519f20800000000000000
+      internalID: 3427612269564584540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_75"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 511
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c477d82dd7546c7e0800000000000000
+      internalID: -1745631398853773492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_76"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 511
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f2acf4ada222510800000000000000
+      internalID: 1522826741134536565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_77"
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 515
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce48331cb1aaab470800000000000000
+      internalID: 8411222290250040556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_78"
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 511
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c729d2872f0facee0800000000000000
+      internalID: -1239913823198145924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_79"
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 511
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cdea123cdd240c0800000000000000
+      internalID: -4592864839811015583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_80"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 447
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db394bdf858fc9c70800000000000000
+      internalID: 8979324818167206845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_81"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 447
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301913b987f9b5500800000000000000
+      internalID: 386077533418918147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_82"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 385
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0847406efdf2f8c20800000000000000
+      internalID: 3210837698021717120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_83"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 386
+        width: 20
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fa0e418202749f0800000000000000
+      internalID: -484383078397989016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_84"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 383
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733042b0080cfa330800000000000000
+      internalID: 3724407073033945911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_85"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 384
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e21bbfe2b2f4a610800000000000000
+      internalID: 1631695815355077351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_86"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 386
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f10bd4a14ebf0eb0800000000000000
+      internalID: -4751369892704615943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_87"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 387
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645e51c6259258600800000000000000
+      internalID: 469827170107516230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_88"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 386
+        width: 20
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874c4b805e4028e80800000000000000
+      internalID: -8177968591611313032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_89"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 383
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e63ff51bc6e3d1c0800000000000000
+      internalID: -4479983444381714720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_90"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515a85ef6252ba300800000000000000
+      internalID: 264345852537513237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_91"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 322
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833b7725cbd692ac0800000000000000
+      internalID: -3879448948398116040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_92"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 319
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cea72bfa2945aa0800000000000000
+      internalID: -6173147905906775035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_93"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 319
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28534501cfd1a9830800000000000000
+      internalID: 4078605380980323714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_94"
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 322
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f134892c8bb6570800000000000000
+      internalID: 8461059470863310695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_95"
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 324
+        width: 21
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14764915eb816070800000000000000
+      internalID: 8097907421076681758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_96"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 323
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e626cc72b886a0c60800000000000000
+      internalID: 7785149852740772462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_97"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 319
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b6e76f39fd5baf0800000000000000
+      internalID: -381152766854272130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_98"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 255
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905afdbcfd6262c90800000000000000
+      internalID: -7195020612037794551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_99"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 255
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96917b87ba7843ce0800000000000000
+      internalID: -1426366011435181719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_100"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 258
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3aa6febca203ba0800000000000000
+      internalID: -6111337638958291970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_101"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 262
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1fb6a5308e16c3f0800000000000000
+      internalID: -880983141099585764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_102"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 259
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625bece1327c909b0800000000000000
+      internalID: -5113336948247841498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_103"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 257
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b077d5745408cb0800000000000000
+      internalID: -4863811424747058340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_104"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 63
+        width: 20
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9639457abfc1a2f00800000000000000
+      internalID: 1092717726760473449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_105"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 128
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc716913ab8f8e20800000000000000
+      internalID: 3355053780036058335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_106"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 128
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6210e7ae703bca0800000000000000
+      internalID: -6002445174636992785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_107"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 127
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54ba56edd6e205a0800000000000000
+      internalID: -6556424266771155873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_108"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 128
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b5f891b481aa7b0800000000000000
+      internalID: -5212326907897488583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_109"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 130
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc1c1d3548c0ee90800000000000000
+      internalID: -6998373621230199563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_110"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 130
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94563901dd23f0660800000000000000
+      internalID: 7354152641566565705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_111"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 128
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f1587437748bbe0800000000000000
+      internalID: -1461339518635008101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_112"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa95a2c29e1b6880800000000000000
+      internalID: -8616759846363620703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_113"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c7aedd917287570800000000000000
+      internalID: 8464558491693644838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_114"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db40802868dded330800000000000000
+      internalID: 3737668310541010109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_115"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03d29e5ef2b64420800000000000000
+      internalID: 2613973439313269516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_116"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c265db3e771ec840800000000000000
+      internalID: 5246156446870364864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_117"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189e0b9f24b4c1d10800000000000000
+      internalID: 2097634277476854145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_118"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd24f00514f9cd9c0800000000000000
+      internalID: -3901068074344824100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_119"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13137371d661425d0800000000000000
+      internalID: -3088318786672578255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_120"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0678b8ff8a5906d20800000000000000
+      internalID: 3269777882545358688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_121"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 3
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df487ca53e5523b0800000000000000
+      internalID: -5537916582162313262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_122"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2b4487315f96320800000000000000
+      internalID: 2551840127853048497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_123"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3122107a84353090800000000000000
+      internalID: -8055474589291896518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_124"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719d2389ffccf8db0800000000000000
+      internalID: -4787382480729351913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_0": 6460015373839482232
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_1": -7448247321792701908
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_10": 5234385194845135380
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_100": -6111337638958291970
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_101": -880983141099585764
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_102": -5113336948247841498
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_103": -4863811424747058340
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_104": 1092717726760473449
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_105": 3355053780036058335
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_106": -6002445174636992785
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_107": -6556424266771155873
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_108": -5212326907897488583
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_109": -6998373621230199563
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_11": -4746427057577032960
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_110": 7354152641566565705
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_111": -1461339518635008101
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_112": -8616759846363620703
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_113": 8464558491693644838
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_114": 3737668310541010109
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_115": 2613973439313269516
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_116": 5246156446870364864
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_117": 2097634277476854145
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_118": -3901068074344824100
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_119": -3088318786672578255
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_12": -8304351231544326425
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_120": 3269777882545358688
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_121": -5537916582162313262
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_122": 2551840127853048497
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_123": -8055474589291896518
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_124": -4787382480729351913
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_13": -918518597237159300
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_14": 3623169112537897084
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_15": 723334043096531349
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_16": 6008548057846860200
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_17": 2525687280219583307
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_18": -2377009378500317696
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_19": 817938784225998008
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_2": 758497992626467955
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_20": -9041860902945918630
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_21": 4675814998079785310
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_22": 7582184293896555887
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_23": -4856746344116877846
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_24": 5996392564324431537
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_25": 5422787010695567401
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_26": 7935925930225481757
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_27": 4779386809810270197
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_28": 5260162208920259845
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_29": 6969911969771490532
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_3": 244132639773047377
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_30": -6952477604859211613
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_31": -4597945856114411356
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_32": 6804399165496947733
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_33": 7774621804666327417
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_34": -5778734589155063314
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_35": 6639350560712697883
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_36": 9162482073427644242
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_37": 1332450191870149962
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_38": 3201448484026492591
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_39": -77220497347370490
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_4": 303084004591296923
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_40": -188366764123354752
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_41": 2400191975902729861
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_42": -3780192276977711728
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_43": -750453999620215738
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_44": -6928490515901297395
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_45": -2711302599232259005
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_46": 1708947215605008045
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_47": 2839613146605827070
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_48": -4850329781024215572
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_49": 4944450825088129018
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_5": -6242309306540763162
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_50": 2553939170670725824
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_51": -4475012775816623800
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_52": -8165181520489447485
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_53": -4451358700884633881
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_54": 877709646129765146
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_55": 1862484850569205809
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_56": -2849014240328021062
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_57": -9029555222744422056
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_58": -1781302282697203759
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_59": -8684340975676763478
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_6": 8455414899825696358
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_60": 4666406997394663249
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_61": -499796987512145991
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_62": -493062311147248841
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_63": 5694082411125316448
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_64": -2248192957816195824
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_65": -5037312973875397779
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_66": 1013383735474871696
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_67": 3277474288668480998
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_68": -6892353740843589140
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_69": -3304371932408063015
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_7": 3630241067786218491
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_70": 8982046164856248860
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_71": 9159185646027019675
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_72": 6421511266350257094
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_73": 7528488558414727649
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_74": 3427612269564584540
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_75": -1745631398853773492
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_76": 1522826741134536565
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_77": 8411222290250040556
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_78": -1239913823198145924
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_79": -4592864839811015583
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_8": -2245088725066225356
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_80": 8979324818167206845
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_81": 386077533418918147
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_82": 3210837698021717120
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_83": -484383078397989016
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_84": 3724407073033945911
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_85": 1631695815355077351
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_86": -4751369892704615943
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_87": 469827170107516230
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_88": -8177968591611313032
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_89": -4479983444381714720
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_9": 2966957934429399612
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_90": 264345852537513237
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_91": -3879448948398116040
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_92": -6173147905906775035
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_93": 4078605380980323714
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_94": 8461059470863310695
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_95": 8097907421076681758
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_96": 7785149852740772462
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_97": -381152766854272130
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_98": -7195020612037794551
+      "Horse_socks_beige\u200B\u200B_blacksaddled_bigsaddle_99": -1426366011435181719
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

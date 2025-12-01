@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: dc1508746079e43429ab2a8f66b6c6cb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6114392803846745447
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_0
+  - first:
+      213: 8583163311525831899
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_1
+  - first:
+      213: -246603024471862338
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_2
+  - first:
+      213: -430785217673637633
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_3
+  - first:
+      213: 661639585116121135
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_4
+  - first:
+      213: 7144941801258367378
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_5
+  - first:
+      213: 7255711738648224053
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_6
+  - first:
+      213: -5164117810438034981
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_7
+  - first:
+      213: -2294902802130353481
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_8
+  - first:
+      213: -8288706787970928828
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_9
+  - first:
+      213: -7108346353121891826
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_10
+  - first:
+      213: 7079225683315682790
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_11
+  - first:
+      213: -1699970633793622542
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_12
+  - first:
+      213: -4614174214670866582
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_13
+  - first:
+      213: 5363171394431132431
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_14
+  - first:
+      213: -5132342599876161250
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_15
+  - first:
+      213: -809843682245086540
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_16
+  - first:
+      213: 4721946986145994396
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_17
+  - first:
+      213: -4655665055555453522
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_18
+  - first:
+      213: -8924564733813345247
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_19
+  - first:
+      213: 7878462850717929626
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_20
+  - first:
+      213: -1093497089420288241
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_21
+  - first:
+      213: -7250421479148440429
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_22
+  - first:
+      213: -7759621290695880313
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_23
+  - first:
+      213: -7254792733194500243
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_24
+  - first:
+      213: 1048346321331022797
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_25
+  - first:
+      213: 6061494276883024532
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_26
+  - first:
+      213: -818607117492243186
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_27
+  - first:
+      213: 6559255177945367148
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_28
+  - first:
+      213: -5987889826441074445
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_29
+  - first:
+      213: -3409447953605097147
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_30
+  - first:
+      213: 3090247704347356375
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_31
+  - first:
+      213: -6015444264170867226
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_32
+  - first:
+      213: 3945534324686743266
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_33
+  - first:
+      213: -6088482668896595869
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_34
+  - first:
+      213: 7738126404317531072
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_35
+  - first:
+      213: -7185286592739603448
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_36
+  - first:
+      213: -6705574181281437532
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_37
+  - first:
+      213: 4236013792044570741
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_38
+  - first:
+      213: 3854185618945852054
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_39
+  - first:
+      213: -4916415198688222953
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_40
+  - first:
+      213: -809870652612720898
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_41
+  - first:
+      213: 4782333286677411419
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_42
+  - first:
+      213: -1192588169046631366
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_43
+  - first:
+      213: -1059232855784734885
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_44
+  - first:
+      213: -4811198480093392277
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_45
+  - first:
+      213: -4048890095493527992
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_46
+  - first:
+      213: 5631319777964157604
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_47
+  - first:
+      213: -4808354366670822734
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_48
+  - first:
+      213: 6135162855530425261
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_49
+  - first:
+      213: 1736144895639814998
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_50
+  - first:
+      213: 3542347929443986018
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_51
+  - first:
+      213: 6445856765423272291
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_52
+  - first:
+      213: -4720508864008054581
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_53
+  - first:
+      213: -3193373813945313297
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_54
+  - first:
+      213: 2373502551948517731
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_55
+  - first:
+      213: -1917031437739934881
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_56
+  - first:
+      213: -1081415938772845559
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_57
+  - first:
+      213: 675597077650954383
+    second: Horse_socks_brown_brownsaddled_smallsaddle_jump_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 245
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992928de320552ba0800000000000000
+      internalID: -6114392803846745447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 245
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4a9a86e858d1770800000000000000
+      internalID: 8583163311525831899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 245
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb351d51bd3e39cf0800000000000000
+      internalID: -246603024471862338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_3
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 245
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0d21e702b850af0800000000000000
+      internalID: -430785217673637633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_4
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 245
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28ee2872bd9e2900800000000000000
+      internalID: 661639585116121135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_5
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 245
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29938d476bee72360800000000000000
+      internalID: 7144941801258367378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 245
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53162c6426771b460800000000000000
+      internalID: 7255711738648224053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_7
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 251
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9a29a463e5558b0800000000000000
+      internalID: -5164117810438034981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_8
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 262
+        width: 64
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2c8f47f0ed620e0800000000000000
+      internalID: -2294902802130353481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_9
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 257
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44faf9f771998fc80800000000000000
+      internalID: -8288706787970928828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_10
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 245
+        width: 70
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ae9b947a41a5d90800000000000000
+      internalID: -7108346353121891826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_11
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 245
+        width: 69
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed6ada60467e3260800000000000000
+      internalID: 7079225683315682790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_12
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 245
+        width: 67
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fda22427bd7868e0800000000000000
+      internalID: -1699970633793622542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_13
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 245
+        width: 71
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67a6caaff827ffb0800000000000000
+      internalID: -4614174214670866582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_14
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 245
+        width: 71
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03aa9ac7ffcd6a40800000000000000
+      internalID: 5363171394431132431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_15
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 245
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11d6c4099146c8b0800000000000000
+      internalID: -5132342599876161250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_16
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 163
+        width: 74
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2ff24367bd2c4f0800000000000000
+      internalID: -809843682245086540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_17
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 163
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96557514c9b78140800000000000000
+      internalID: 4721946986145994396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_18
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 163
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadfa6a7c41c36fb0800000000000000
+      internalID: -4655665055555453522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_19
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 163
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124b312b8a3952480800000000000000
+      internalID: -8924564733813345247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_20
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 163
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a905729883ce55d60800000000000000
+      internalID: 7878462850717929626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_21
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 163
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f1e26d03e13d0f0800000000000000
+      internalID: -1093497089420288241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_22
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 163
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394be7f3414516b90800000000000000
+      internalID: -7250421479148440429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_23
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 169
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78193806c89405490800000000000000
+      internalID: -7759621290695880313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_24
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 180
+        width: 64
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d674bda527cc15b90800000000000000
+      internalID: -7254792733194500243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_25
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 175
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbe584cc697c8e00800000000000000
+      internalID: 1048346321331022797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_26
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 163
+        width: 70
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a0dadfde0ce1450800000000000000
+      internalID: 6061494276883024532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_27
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 163
+        width: 69
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05b44fe929b3a4f0800000000000000
+      internalID: -818607117492243186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_28
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 163
+        width: 67
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c624398f4d7270b50800000000000000
+      internalID: 6559255177945367148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_29
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 163
+        width: 71
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8edc49dedb6eca0800000000000000
+      internalID: -5987889826441074445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_30
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 163
+        width: 71
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5498f2576253fa0d0800000000000000
+      internalID: -3409447953605097147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_31
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 163
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc279d0ae3c2ea20800000000000000
+      internalID: 3090247704347356375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_32
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 81
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e53feb1059d48ca0800000000000000
+      internalID: -6015444264170867226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_33
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 81
+        width: 20
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e66010609a51c630800000000000000
+      internalID: 3945534324686743266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_34
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 84
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360db43554d518ba0800000000000000
+      internalID: -6088482668896595869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_35
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 83
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbca6467f8536b60800000000000000
+      internalID: 7738126404317531072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_36
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 94
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c0166c9ebb84c90800000000000000
+      internalID: -7185286592739603448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_37
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 95
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a860bd4fc301f2a0800000000000000
+      internalID: -6705574181281437532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_38
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 104
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578d87ab91859ca30800000000000000
+      internalID: 4236013792044570741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_39
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 108
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692cfab6661dc7530800000000000000
+      internalID: 3854185618945852054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_40
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 99
+        width: 20
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7116bd1dc6265cbb0800000000000000
+      internalID: -4916415198688222953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_41
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 88
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6410daee2c2c4f0800000000000000
+      internalID: -809870652612720898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_42
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 85
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56feed49c24e5240800000000000000
+      internalID: 4782333286677411419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_43
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 83
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c54acf063137fe0800000000000000
+      internalID: -1192588169046631366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_44
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 83
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f37886459dc41f0800000000000000
+      internalID: -1059232855784734885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_45
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62522229703b3db0800000000000000
+      internalID: -4811198480093392277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_46
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846c28bf8e37fc7c0800000000000000
+      internalID: -4048890095493527992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_47
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 3
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa6f268087762e40800000000000000
+      internalID: 5631319777964157604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_48
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b22364ed2b454db0800000000000000
+      internalID: -4808354366670822734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_49
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabef039c1a742550800000000000000
+      internalID: 6135162855530425261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_50
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65308378596081810800000000000000
+      internalID: 1736144895639814998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_51
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 6
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a69557ca2f82130800000000000000
+      internalID: 3542347929443986018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_52
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 12
+        width: 20
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3614a189398447950800000000000000
+      internalID: 6445856765423272291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_53
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 21
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc897b1d2326d7eb0800000000000000
+      internalID: -4720508864008054581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_54
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 16
+        width: 20
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe751c87f6bdea3d0800000000000000
+      internalID: -3193373813945313297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_55
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 7
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361ef52eeff50f020800000000000000
+      internalID: 2373502551948517731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_56
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b314270165565e0800000000000000
+      internalID: -1917031437739934881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_57
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 2
+        width: 20
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cbffaeee90ef0f0800000000000000
+      internalID: -1081415938772845559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_socks_brown_brownsaddled_smallsaddle_jump_58
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 0
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f885da076f3306900800000000000000
+      internalID: 675597077650954383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_0: -6114392803846745447
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_1: 8583163311525831899
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_10: -7108346353121891826
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_11: 7079225683315682790
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_12: -1699970633793622542
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_13: -4614174214670866582
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_14: 5363171394431132431
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_15: -5132342599876161250
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_16: -809843682245086540
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_17: 4721946986145994396
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_18: -4655665055555453522
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_19: -8924564733813345247
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_2: -246603024471862338
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_20: 7878462850717929626
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_21: -1093497089420288241
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_22: -7250421479148440429
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_23: -7759621290695880313
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_24: -7254792733194500243
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_25: 1048346321331022797
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_26: 6061494276883024532
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_27: -818607117492243186
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_28: 6559255177945367148
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_29: -5987889826441074445
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_3: -430785217673637633
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_30: -3409447953605097147
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_31: 3090247704347356375
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_32: -6015444264170867226
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_33: 3945534324686743266
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_34: -6088482668896595869
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_35: 7738126404317531072
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_36: -7185286592739603448
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_37: -6705574181281437532
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_38: 4236013792044570741
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_39: 3854185618945852054
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_4: 661639585116121135
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_40: -4916415198688222953
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_41: -809870652612720898
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_42: 4782333286677411419
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_43: -1192588169046631366
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_44: -1059232855784734885
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_45: -4811198480093392277
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_46: -4048890095493527992
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_47: 5631319777964157604
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_48: -4808354366670822734
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_49: 6135162855530425261
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_5: 7144941801258367378
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_50: 1736144895639814998
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_51: 3542347929443986018
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_52: 6445856765423272291
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_53: -4720508864008054581
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_54: -3193373813945313297
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_55: 2373502551948517731
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_56: -1917031437739934881
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_57: -1081415938772845559
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_58: 675597077650954383
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_6: 7255711738648224053
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_7: -5164117810438034981
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_8: -2294902802130353481
+      Horse_socks_brown_brownsaddled_smallsaddle_jump_9: -8288706787970928828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

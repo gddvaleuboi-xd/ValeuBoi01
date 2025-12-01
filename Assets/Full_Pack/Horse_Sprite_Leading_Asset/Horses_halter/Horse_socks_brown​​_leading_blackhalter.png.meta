@@ -1,0 +1,6110 @@
+fileFormatVersion: 2
+guid: 64c06e603119ca64c8fe582c42f654a7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 996342166571300342
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_0"
+  - first:
+      213: 1011067207930726125
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_1"
+  - first:
+      213: -8082660823795631412
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_2"
+  - first:
+      213: -6324620503530592964
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_3"
+  - first:
+      213: -5976136044579967261
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_4"
+  - first:
+      213: 6772096362303908390
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_5"
+  - first:
+      213: 8265640751532322760
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_6"
+  - first:
+      213: -2258753349811103773
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_7"
+  - first:
+      213: 6714555284692216094
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_8"
+  - first:
+      213: 2153687409805526607
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_9"
+  - first:
+      213: 7115708345788891602
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_10"
+  - first:
+      213: 5250095606191202442
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_11"
+  - first:
+      213: -3553053207399921254
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_12"
+  - first:
+      213: -959354746862131306
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_13"
+  - first:
+      213: -2331138661391765721
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_14"
+  - first:
+      213: -7084598752100807273
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_15"
+  - first:
+      213: 8510979280544703474
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_16"
+  - first:
+      213: -6064925424163701550
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_17"
+  - first:
+      213: 6910579850733832549
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_18"
+  - first:
+      213: -1385739096804924233
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_19"
+  - first:
+      213: 8897826889686506490
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_20"
+  - first:
+      213: -5550577432489854323
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_21"
+  - first:
+      213: 56241972518785968
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_22"
+  - first:
+      213: -6374303684805581024
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_23"
+  - first:
+      213: 3767067437472851350
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_24"
+  - first:
+      213: 5405050074241726256
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_25"
+  - first:
+      213: 5948180741172269654
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_26"
+  - first:
+      213: 8135384380565933522
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_27"
+  - first:
+      213: -6249419876467767770
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_28"
+  - first:
+      213: 1960003202255560377
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_29"
+  - first:
+      213: -8475658564846376118
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_30"
+  - first:
+      213: 9066364069625050972
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_31"
+  - first:
+      213: 5246009243897033953
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_32"
+  - first:
+      213: -3425180137608836700
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_33"
+  - first:
+      213: 1165443288874849535
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_34"
+  - first:
+      213: 7277309544205329175
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_35"
+  - first:
+      213: 6037766392466916596
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_36"
+  - first:
+      213: -4004182914453984161
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_37"
+  - first:
+      213: 837163619212187329
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_38"
+  - first:
+      213: 2690747598401619409
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_39"
+  - first:
+      213: 763362875929509090
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_40"
+  - first:
+      213: 503262588963213081
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_41"
+  - first:
+      213: 9032606676144435713
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_42"
+  - first:
+      213: 3462261794236110147
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_43"
+  - first:
+      213: 7271043989633047870
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_44"
+  - first:
+      213: -3953269007147025367
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_45"
+  - first:
+      213: -2315044646589486014
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_46"
+  - first:
+      213: 2815579368142634398
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_47"
+  - first:
+      213: -5082261203383382580
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_48"
+  - first:
+      213: 7486879774750633792
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_49"
+  - first:
+      213: -2379336127088872587
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_50"
+  - first:
+      213: -2956844431037970032
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_51"
+  - first:
+      213: 4102880071318022099
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_52"
+  - first:
+      213: 4656069836863062805
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_53"
+  - first:
+      213: 3210359988572558477
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_54"
+  - first:
+      213: 5850296967797883233
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_55"
+  - first:
+      213: 3748462787496390991
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_56"
+  - first:
+      213: 5394685188477111618
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_57"
+  - first:
+      213: -7026977594070646644
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_58"
+  - first:
+      213: -7764240831386291961
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_59"
+  - first:
+      213: 8971955346827795859
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_60"
+  - first:
+      213: 165760715484911744
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_61"
+  - first:
+      213: 474543299561984424
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_62"
+  - first:
+      213: 2584504665391663674
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_63"
+  - first:
+      213: 5384818411359617500
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_64"
+  - first:
+      213: -2903373521630712677
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_65"
+  - first:
+      213: 8545581643731367378
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_66"
+  - first:
+      213: -338877287168541692
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_67"
+  - first:
+      213: 461813853995017540
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_68"
+  - first:
+      213: 1582709070865026282
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_69"
+  - first:
+      213: -9009378875130537089
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_70"
+  - first:
+      213: -8036922424075954498
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_71"
+  - first:
+      213: 3318290895398476301
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_72"
+  - first:
+      213: -5794562369690806674
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_73"
+  - first:
+      213: 320736138409271154
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_74"
+  - first:
+      213: -5849492408751159080
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_75"
+  - first:
+      213: -3498508217784578492
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_76"
+  - first:
+      213: -1031909890893008490
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_77"
+  - first:
+      213: -9194555162845302909
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_78"
+  - first:
+      213: -6282423281394333795
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_79"
+  - first:
+      213: -2669982372541105591
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_80"
+  - first:
+      213: 5099603073000484129
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_81"
+  - first:
+      213: 3487130823023680366
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_82"
+  - first:
+      213: -3265594620071417258
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_83"
+  - first:
+      213: -5352048642499188028
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_84"
+  - first:
+      213: -20455213987032655
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_85"
+  - first:
+      213: 675056237192482520
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_86"
+  - first:
+      213: 2091779980408580583
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_87"
+  - first:
+      213: -4701412888161146923
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_88"
+  - first:
+      213: 8436707977476376124
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_89"
+  - first:
+      213: -5461432057735028331
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_90"
+  - first:
+      213: 1898621854676528550
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_91"
+  - first:
+      213: -603595557765994278
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_92"
+  - first:
+      213: 1552604259254455623
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_93"
+  - first:
+      213: 2409554697849761993
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_94"
+  - first:
+      213: -3481307276140475674
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_95"
+  - first:
+      213: 7048138767311415464
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_96"
+  - first:
+      213: 1329885456926050882
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_97"
+  - first:
+      213: 8359599461504075665
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_98"
+  - first:
+      213: 3976767550148625438
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_99"
+  - first:
+      213: 6886187624572274789
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_100"
+  - first:
+      213: 451649843986429510
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_101"
+  - first:
+      213: -8372667459852109483
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_102"
+  - first:
+      213: 8366909033249270907
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_103"
+  - first:
+      213: -7864693303553236941
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_104"
+  - first:
+      213: -7726721213025903830
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_105"
+  - first:
+      213: -6776523626343943057
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_106"
+  - first:
+      213: 8416180352582364030
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_107"
+  - first:
+      213: -2004992539490643852
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_108"
+  - first:
+      213: 6813140272770331887
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_109"
+  - first:
+      213: 7347564670795901189
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_110"
+  - first:
+      213: 7483089532605041114
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_111"
+  - first:
+      213: -7820679759204409530
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_112"
+  - first:
+      213: 6727171467194952251
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_113"
+  - first:
+      213: 7404343816476252799
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_114"
+  - first:
+      213: 320672567273208536
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_115"
+  - first:
+      213: -3781386126608973330
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_116"
+  - first:
+      213: -8903010211570411829
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_117"
+  - first:
+      213: -2382747537150227619
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_118"
+  - first:
+      213: 4498310106389217125
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_119"
+  - first:
+      213: 8083446250639348980
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_120"
+  - first:
+      213: 9124815627554553324
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_121"
+  - first:
+      213: 6026025757620992474
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_122"
+  - first:
+      213: 9043371871160279422
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_123"
+  - first:
+      213: 7275393820995533299
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_124"
+  - first:
+      213: -5189517598456908287
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_125"
+  - first:
+      213: -7537185120860850967
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_126"
+  - first:
+      213: 2090671471308678109
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_127"
+  - first:
+      213: 440092481156214989
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_128"
+  - first:
+      213: -5745668681724412655
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_129"
+  - first:
+      213: 472046813487947916
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_130"
+  - first:
+      213: -7621107096217165181
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_131"
+  - first:
+      213: 7567542926608850606
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_132"
+  - first:
+      213: 1761876477256642023
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_133"
+  - first:
+      213: 5566793767984223111
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_134"
+  - first:
+      213: -3693076300813035695
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_135"
+  - first:
+      213: -6955311971491449482
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_136"
+  - first:
+      213: 6273612286362945992
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_137"
+  - first:
+      213: 3753238669553633845
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_138"
+  - first:
+      213: -3821330505595646782
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_139"
+  - first:
+      213: 7020686625559920801
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_140"
+  - first:
+      213: -1677601099152171228
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_141"
+  - first:
+      213: -5162531732957694510
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_142"
+  - first:
+      213: -1178630558433740183
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_143"
+  - first:
+      213: -4727562301364200605
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_144"
+  - first:
+      213: -6638827967377552119
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_145"
+  - first:
+      213: -1126070320605075628
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_146"
+  - first:
+      213: -255339586068080851
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_147"
+  - first:
+      213: 8468936490212415878
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_148"
+  - first:
+      213: 6747163692191207176
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_149"
+  - first:
+      213: 2092006696206058535
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_150"
+  - first:
+      213: 1281566783278130311
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_151"
+  - first:
+      213: 6239027013756220182
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_152"
+  - first:
+      213: 326802187906173085
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_153"
+  - first:
+      213: 6540694247617758453
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_154"
+  - first:
+      213: 1124864197561891968
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_155"
+  - first:
+      213: -5222738799068303861
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_156"
+  - first:
+      213: 6249929444781375928
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_157"
+  - first:
+      213: 5119651414112723622
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_158"
+  - first:
+      213: -720764622384126412
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_159"
+  - first:
+      213: 3077136737870896351
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_160"
+  - first:
+      213: 6182542818759539107
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_161"
+  - first:
+      213: -3291317448680900530
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_162"
+  - first:
+      213: 5301878118485575824
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_163"
+  - first:
+      213: -6116621170565785975
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_164"
+  - first:
+      213: -6600534865487753428
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_165"
+  - first:
+      213: 7886374261170825832
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_166"
+  - first:
+      213: 6481775678743941740
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_167"
+  - first:
+      213: 1960499299562367643
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_168"
+  - first:
+      213: 921028634609970375
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_169"
+  - first:
+      213: -8258855351558750666
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_170"
+  - first:
+      213: -5051527137088687009
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_171"
+  - first:
+      213: 1766937381726173630
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_172"
+  - first:
+      213: 3057304214094655179
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_173"
+  - first:
+      213: 6882252792876353154
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_174"
+  - first:
+      213: 5516559747436873851
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_175"
+  - first:
+      213: -6245849241066841716
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_176"
+  - first:
+      213: 5377204207278994324
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_177"
+  - first:
+      213: 7254187076858256457
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_178"
+  - first:
+      213: -4891954951232362620
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_179"
+  - first:
+      213: 7414904644157141442
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_180"
+  - first:
+      213: -6593214915035490793
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_181"
+  - first:
+      213: -4363083847362974568
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_182"
+  - first:
+      213: -6130620253660591502
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_183"
+  - first:
+      213: 2796643234516356303
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_184"
+  - first:
+      213: -3068038397403022678
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_185"
+  - first:
+      213: 6680816609689958835
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_186"
+  - first:
+      213: 848768314517741652
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_187"
+  - first:
+      213: -3309891263644813537
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_188"
+  - first:
+      213: 3729828875668723387
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_189"
+  - first:
+      213: -5354342160719660311
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_190"
+  - first:
+      213: -4995709717282707076
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_191"
+  - first:
+      213: -4887364306673239516
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_192"
+  - first:
+      213: -4745985705301447558
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_193"
+  - first:
+      213: -779895694067123189
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_194"
+  - first:
+      213: 5506590256320567953
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_195"
+  - first:
+      213: 439147196047612590
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_196"
+  - first:
+      213: 2558134796405546502
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_197"
+  - first:
+      213: 723849836190399169
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_198"
+  - first:
+      213: -7639179221866905410
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_199"
+  - first:
+      213: -3831761465804866693
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_200"
+  - first:
+      213: 4815570278525483194
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_201"
+  - first:
+      213: -1601591142550582396
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_202"
+  - first:
+      213: 1083412451571437149
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_203"
+  - first:
+      213: -5990810880997322412
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_204"
+  - first:
+      213: -5362923921709814831
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_205"
+  - first:
+      213: -8057772604522062636
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_206"
+  - first:
+      213: -4965941828258680077
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_207"
+  - first:
+      213: 8108835334482540185
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_208"
+  - first:
+      213: -1436793069715074512
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_209"
+  - first:
+      213: -6395534078165759027
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_210"
+  - first:
+      213: 1871012377879469576
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_211"
+  - first:
+      213: -8485453978796217162
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_212"
+  - first:
+      213: -3882030466409677134
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_213"
+  - first:
+      213: 7105626689712866131
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_214"
+  - first:
+      213: 8703671665309420189
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_215"
+  - first:
+      213: -6887805254682097714
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_216"
+  - first:
+      213: -4190517724917510818
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_217"
+  - first:
+      213: -1967913612012276126
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_218"
+  - first:
+      213: 2663765601959071955
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_219"
+  - first:
+      213: -5072484088934743128
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_220"
+  - first:
+      213: 2945420072538975407
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_221"
+  - first:
+      213: 6953633505229348179
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_222"
+  - first:
+      213: 2115394154916494677
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_223"
+  - first:
+      213: 3785799588824869042
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_224"
+  - first:
+      213: 3487139273632885090
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_225"
+  - first:
+      213: -299515212212400122
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_226"
+  - first:
+      213: 6452140287478196348
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_227"
+  - first:
+      213: 1375103634681441771
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_228"
+  - first:
+      213: -8471402467543446416
+    second: "Horse_socks_brown\u200B\u200B_leading_blackhalter_229"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_0"
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5b931fbe7b3dd00800000000000000
+      internalID: 996342166571300342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_1"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6c1ccc448080e00800000000000000
+      internalID: 1011067207930726125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_2"
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccaf1b5fdce94df80800000000000000
+      internalID: -8082660823795631412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_3"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3528eb492f6a38a0800000000000000
+      internalID: -6324620503530592964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_4"
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 2416
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee276d2eef701da0800000000000000
+      internalID: -5976136044579967261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_5"
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 2416
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ae6dbe2c15bfd50800000000000000
+      internalID: 6772096362303908390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_6"
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 2416
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfa314687475b270800000000000000
+      internalID: 8265640751532322760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_7"
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 2416
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e71945bbcb47a0e0800000000000000
+      internalID: -2258753349811103773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_8"
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 2416
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e192dc8c474ee2d50800000000000000
+      internalID: 6714555284692216094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_9"
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 2416
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4680bad94f63ed10800000000000000
+      internalID: 2153687409805526607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_10"
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d187043a0310c260800000000000000
+      internalID: 7115708345788891602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_11"
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2320
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80addb33261cd840800000000000000
+      internalID: 5250095606191202442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_12"
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 2320
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a998dd8cee401bec0800000000000000
+      internalID: -3553053207399921254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_13"
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 2320
+        width: 76
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697a2bbc0ffafa2f0800000000000000
+      internalID: -959354746862131306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_14"
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 2320
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f60950db126afd0800000000000000
+      internalID: -2331138661391765721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_15"
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 2320
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d0bd488f27ead90800000000000000
+      internalID: -7084598752100807273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_16"
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 2320
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3a39300921d1670800000000000000
+      internalID: 8510979280544703474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_17"
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 2320
+        width: 76
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcbc77c57e05dba0800000000000000
+      internalID: -6064925424163701550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_18"
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 2320
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56946faa2cf47ef50800000000000000
+      internalID: 6910579850733832549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_19"
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2224
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4629722add4cce0800000000000000
+      internalID: -1385739096804924233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_20"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2224
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbdea8d96e6b7b70800000000000000
+      internalID: 8897826889686506490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_21"
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2224
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a742ebb3368f2b0800000000000000
+      internalID: -5550577432489854323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_22"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2224
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b31379a6cfc7c000800000000000000
+      internalID: 56241972518785968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_23"
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02723b8329ce987a0800000000000000
+      internalID: -6374303684805581024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_24"
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695a28720ef474430800000000000000
+      internalID: 3767067437472851350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_25"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0377064c768920b40800000000000000
+      internalID: 5405050074241726256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_26"
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65294698ede2c8250800000000000000
+      internalID: 5948180741172269654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_27"
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddc4e2bdf0b6e070800000000000000
+      internalID: 8135384380565933522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_28"
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6268fd2bbb99549a0800000000000000
+      internalID: -6249419876467767770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_29"
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2261
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be12152784533b10800000000000000
+      internalID: 1960003202255560377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_30"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 2224
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ba5d4f079606a80800000000000000
+      internalID: -8475658564846376118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_31"
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 2224
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57bd5ee51232dd70800000000000000
+      internalID: 9066364069625050972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_32"
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 2224
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4f5eedc919dc840800000000000000
+      internalID: 5246009243897033953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_33"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 2224
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a90a1eefc05770d0800000000000000
+      internalID: -3425180137608836700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_34"
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff49f371f7c7c2010800000000000000
+      internalID: 1165443288874849535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_35"
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 2166
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7132bee39723ef460800000000000000
+      internalID: 7277309544205329175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_36"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f448c36b847ac350800000000000000
+      internalID: 6037766392466916596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_37"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 2167
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c2848bad84e68c0800000000000000
+      internalID: -4004182914453984161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_38"
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2128
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6d50e40e33e9b00800000000000000
+      internalID: 837163619212187329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_39"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2128
+        width: 73
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5c6fe3fa4775520800000000000000
+      internalID: 2690747598401619409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_40"
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecbf7ebd72089a00800000000000000
+      internalID: 763362875929509090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_41"
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f45e388a2fbf600800000000000000
+      internalID: 503262588963213081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_42"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 2128
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10239674ae34a5d70800000000000000
+      internalID: 9032606676144435713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_43"
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2128
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34599dc02cc6c0030800000000000000
+      internalID: 3462261794236110147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_44"
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 2128
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d11542cffe7e460800000000000000
+      internalID: 7271043989633047870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_45"
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 2128
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cb07788ca2329c0800000000000000
+      internalID: -3953269007147025367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_46"
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 2128
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c2dd8d82f4fdfd0800000000000000
+      internalID: -2315044646589486014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_47"
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 2128
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d7f0b8482f21720800000000000000
+      internalID: 2815579368142634398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_48"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2032
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd859ccc5e2879b0800000000000000
+      internalID: -5082261203383382580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_49"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2032
+        width: 79
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f611aec7db6e760800000000000000
+      internalID: 7486879774750633792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_50"
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2032
+        width: 81
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5733d9f0666eafed0800000000000000
+      internalID: -2379336127088872587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_51"
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 2032
+        width: 84
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099c3efe7ad27f6d0800000000000000
+      internalID: -2956844431037970032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_52"
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 2032
+        width: 83
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7a0f6dfab50f830800000000000000
+      internalID: 4102880071318022099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_53"
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 2032
+        width: 83
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51342a309dead9040800000000000000
+      internalID: 4656069836863062805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_54"
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 2032
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d849eff766d7d8c20800000000000000
+      internalID: 3210359988572558477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_55"
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2032
+        width: 79
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1614324981e603150800000000000000
+      internalID: 5850296967797883233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_56"
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 2032
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f413e768b07350430800000000000000
+      internalID: 3748462787496390991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_57"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1936
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d4d3eb895cdda40800000000000000
+      internalID: 5394685188477111618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_58"
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1931
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c804ac4db192b7e90800000000000000
+      internalID: -7026977594070646644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_59"
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1936
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701f2aeb910ef3490800000000000000
+      internalID: -7764240831386291961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_60"
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1931
+        width: 76
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d565c3ad9c28c70800000000000000
+      internalID: 8971955346827795859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_61"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1840
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08851341e76ec4200800000000000000
+      internalID: 165760715484911744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_62"
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1840
+        width: 91
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a11fe0ed9ae59600800000000000000
+      internalID: 474543299561984424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_63"
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1840
+        width: 89
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a8205cc410ed320800000000000000
+      internalID: 2584504665391663674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_64"
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1840
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1c21da0d7baba40800000000000000
+      internalID: 5384818411359617500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_65"
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1840
+        width: 89
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c2de03a2525b7d0800000000000000
+      internalID: -2903373521630712677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_66"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1840
+        width: 88
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5f4b18a31089670800000000000000
+      internalID: 8545581643731367378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_67"
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1840
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cfedb17e01c4bf0800000000000000
+      internalID: -338877287168541692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_68"
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1840
+        width: 91
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4452abfd041b86600800000000000000
+      internalID: 461813853995017540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_69"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1746
+        width: 91
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aecc2bfa389e6f510800000000000000
+      internalID: 1582709070865026282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_70"
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1739
+        width: 91
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b9fe495a148f280800000000000000
+      internalID: -9009378875130537089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_71"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6d49103ad177090800000000000000
+      internalID: -8036922424075954498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_72"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a93a10dffec0e20800000000000000
+      internalID: 3318290895398476301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_73"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66dbb5c934959fa0800000000000000
+      internalID: -5794562369690806674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_74"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1648
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fd38c81db737400800000000000000
+      internalID: 320736138409271154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_75"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1648
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d80b0c65ad62dea0800000000000000
+      internalID: -5849492408751159080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_76"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1648
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e4a23df4dc27fc0800000000000000
+      internalID: -3498508217784578492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_77"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1648
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6913c19eb6beda1f0800000000000000
+      internalID: -1031909890893008490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_78"
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1648
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f2fd25bc0666080800000000000000
+      internalID: -9194555162845302909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_79"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1648
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97c8dfaf4950d8a0800000000000000
+      internalID: -6282423281394333795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_80"
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1648
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94af128ad2152fad0800000000000000
+      internalID: -2669982372541105591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_81"
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1648
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d2fadd9fd65c640800000000000000
+      internalID: 5099603073000484129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_82"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b54a70207c46030800000000000000
+      internalID: 3487130823023680366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_83"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1552
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a6732bef64ea2d0800000000000000
+      internalID: -3265594620071417258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_84"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1552
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca6933bd14b9b5b0800000000000000
+      internalID: -5352048642499188028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_85"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1552
+        width: 76
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b19f7c571457bff0800000000000000
+      internalID: -20455213987032655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_86"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1552
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de054532184e5900800000000000000
+      internalID: 675056237192482520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_87"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1552
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9e6883fce770d10800000000000000
+      internalID: 2091779980408580583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_88"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1552
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d726ba23e931ceb0800000000000000
+      internalID: -4701412888161146923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_89"
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1552
+        width: 76
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c360f27b435351570800000000000000
+      internalID: 8436707977476376124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_90"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1552
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591e5c9ba781534b0800000000000000
+      internalID: -5461432057735028331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_91"
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1456
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ada9ca7482495a10800000000000000
+      internalID: 1898621854676528550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_92"
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1456
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8aa57c9099f97f0800000000000000
+      internalID: -603595557765994278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_93"
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1456
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74dce950955fb8510800000000000000
+      internalID: 1552604259254455623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_94"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1456
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c075383b35707120800000000000000
+      internalID: 2409554697849761993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_95"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea0aa32a79efafc0800000000000000
+      internalID: -3481307276140475674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_96"
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8a141cdd400d160800000000000000
+      internalID: 7048138767311415464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_97"
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a090ce6c3b47210800000000000000
+      internalID: 1329885456926050882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_98"
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1974f7f4b63430470800000000000000
+      internalID: 8359599461504075665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_99"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14c8ec5401503730800000000000000
+      internalID: 3976767550148625438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_100"
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5684253f827a09f50800000000000000
+      internalID: 6886187624572274789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_101"
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 1493
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646fba1e325944600800000000000000
+      internalID: 451649843986429510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_102"
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1456
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559fa093e4f4ecb80800000000000000
+      internalID: -8372667459852109483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_103"
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1456
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c64da9f6b3d1470800000000000000
+      internalID: 8366909033249270907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_104"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1456
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330e05efb1ffad290800000000000000
+      internalID: -7864693303553236941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_105"
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1456
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b9d13aefb25c490800000000000000
+      internalID: -7726721213025903830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_106"
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f643ab75aa3f4f1a0800000000000000
+      internalID: -6776523626343943057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_107"
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1398
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b2b4990774cc470800000000000000
+      internalID: 8416180352582364030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_108"
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4701a5288e5dc24e0800000000000000
+      internalID: -2004992539490643852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_109"
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1399
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe432630bf22d8e50800000000000000
+      internalID: 6813140272770331887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_110"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1360
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509eff6932bc7f560800000000000000
+      internalID: 7347564670795901189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_111"
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1360
+        width: 73
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad90e55684649d760800000000000000
+      internalID: 7483089532605041114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_112"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f988ad13d577390800000000000000
+      internalID: -7820679759204409530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_113"
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a6c4daec6bb5d50800000000000000
+      internalID: 6727171467194952251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_114"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1360
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a5def987381c660800000000000000
+      internalID: 7404343816476252799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_115"
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1360
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da388d3002437400800000000000000
+      internalID: 320672567273208536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_116"
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1360
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1c1ec3a51d58bc0800000000000000
+      internalID: -3781386126608973330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_117"
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1360
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc69babf167227480800000000000000
+      internalID: -8903010211570411829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_118"
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1360
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b49b24db7ceeed0800000000000000
+      internalID: -2382747537150227619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_119"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1360
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ff0ec65353d6e30800000000000000
+      internalID: 4498310106389217125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_120"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1264
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4525a798b2e2070800000000000000
+      internalID: 8083446250639348980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_121"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1264
+        width: 79
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced7259c77bd1ae70800000000000000
+      internalID: 9124815627554553324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_122"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1264
+        width: 81
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad97a52df7eb0a350800000000000000
+      internalID: 6026025757620992474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_123"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1264
+        width: 84
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71a4409dc2808d70800000000000000
+      internalID: 9043371871160279422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_124"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1264
+        width: 83
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9b28d222467f460800000000000000
+      internalID: 7275393820995533299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_125"
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1264
+        width: 85
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106765c4d312bf7b0800000000000000
+      internalID: -5189517598456908287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_126"
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1264
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4bab8f01a866790800000000000000
+      internalID: -7537185120860850967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_127"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1264
+        width: 79
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3a56550ae830d10800000000000000
+      internalID: 2090671471308678109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_128"
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1264
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0f2a7a7c58b1600800000000000000
+      internalID: 440092481156214989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_129"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1168
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dbabc96c84340b0800000000000000
+      internalID: -5745668681724412655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_130"
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1163
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80ed4b631c0d8600800000000000000
+      internalID: 472046813487947916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_131"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1168
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38264ce69736c3690800000000000000
+      internalID: -7621107096217165181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_132"
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1163
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae5a0b7230550960800000000000000
+      internalID: 7567542926608850606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_133"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1072
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edaffc3251737810800000000000000
+      internalID: 1761876477256642023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_134"
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1072
+        width: 91
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783de861079314d40800000000000000
+      internalID: 5566793767984223111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_135"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1072
+        width: 89
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15710a1dbae8fbcc0800000000000000
+      internalID: -3693076300813035695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_136"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1072
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675fa3ddc94c97f90800000000000000
+      internalID: -6955311971491449482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_137"
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1072
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9803ba229501750800000000000000
+      internalID: 6273612286362945992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_138"
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1072
+        width: 88
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a01083fae261430800000000000000
+      internalID: 3753238669553633845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_139"
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1072
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc8b94c628e7fac0800000000000000
+      internalID: -3821330505595646782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_140"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1072
+        width: 91
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0c5dbe94d7e6160800000000000000
+      internalID: 7020686625559920801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_141"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 978
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fda3a40b6f7b8e0800000000000000
+      internalID: -1677601099152171228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_142"
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 971
+        width: 91
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5ff5bbdb00b58b0800000000000000
+      internalID: -5162531732957694510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_143"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96af22370c9a4afe0800000000000000
+      internalID: -1178630558433740183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_144"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b98a57223546eb0800000000000000
+      internalID: -4727562301364200605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_145"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d488f33252ed3a0800000000000000
+      internalID: -6638827967377552119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_146"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457693472056f50f0800000000000000
+      internalID: -1126070320605075628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_147"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d271153dff9d47cf0800000000000000
+      internalID: -255339586068080851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_148"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68954741ed4b78570800000000000000
+      internalID: 8468936490212415878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_149"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f487a41adb2ad50800000000000000
+      internalID: 6747163692191207176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_150"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724c91b910d480d10800000000000000
+      internalID: 2092006696206058535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_151"
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 772
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784ab39033a09c110800000000000000
+      internalID: 1281566783278130311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_152"
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 772
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6137103630a759650800000000000000
+      internalID: 6239027013756220182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_153"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 772
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98c7f1cbd8098400800000000000000
+      internalID: 326802187906173085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_154"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 772
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f482bd93c635ca50800000000000000
+      internalID: 6540694247617758453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_155"
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 806
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c3b3427025c9f00800000000000000
+      internalID: 1124864197561891968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_156"
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e22e6cbba1587b0800000000000000
+      internalID: -5222738799068303861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_157"
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 811
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1c27b67b53cb650800000000000000
+      internalID: 6249929444781375928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_158"
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 807
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2e30806d7ac0740800000000000000
+      internalID: 5119651414112723622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_159"
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436202c05645ff5f0800000000000000
+      internalID: -720764622384126412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_160"
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 812
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc591a4f8f24ba20800000000000000
+      internalID: 3077136737870896351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_161"
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 804
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9fdc8efedccc550800000000000000
+      internalID: 6182542818759539107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_162"
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 805
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e487454f734e252d0800000000000000
+      internalID: -3291317448680900530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_163"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 676
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098cfb6ee0e049940800000000000000
+      internalID: 5301878118485575824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_164"
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 717
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986daced3756d1ba0800000000000000
+      internalID: -6116621170565785975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_165"
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 676
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f850fc2803664a0800000000000000
+      internalID: -6600534865487753428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_166"
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 718
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86aeed25b97027d60800000000000000
+      internalID: 7886374261170825832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_167"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 676
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c629c4d43a4e3f950800000000000000
+      internalID: 6481775678743941740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_168"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 676
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a21dcc9b7153b10800000000000000
+      internalID: 1960499299562367643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_169"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 676
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cce3e1d9a628cc00800000000000000
+      internalID: 921028634609970375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_170"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 676
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63eb107a0d6a26d80800000000000000
+      internalID: -8258855351558750666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_171"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 676
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54359c35de55e9b0800000000000000
+      internalID: -5051527137088687009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_172"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 575
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9b522ef2c658810800000000000000
+      internalID: 1766937381726173630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_173"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bceaa630cf9bd6a20800000000000000
+      internalID: 3057304214094655179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_174"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286c5dd837ca28f50800000000000000
+      internalID: 6882252792876353154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_175"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b788130ccd1ce8c40800000000000000
+      internalID: 5516559747436873851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_176"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 575
+        width: 20
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89519905394259a0800000000000000
+      internalID: -6245849241066841716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_177"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493b993acbaaf9a40800000000000000
+      internalID: 5377204207278994324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_178"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 575
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c9d5a46bc0ca460800000000000000
+      internalID: 7254187076858256457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_179"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 575
+        width: 20
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487e49af3e84c1cb0800000000000000
+      internalID: -4891954951232362620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_180"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 479
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1716eec7807e660800000000000000
+      internalID: 7414904644157141442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_181"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 400
+        width: 20
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716908597f13084a0800000000000000
+      internalID: -6593214915035490793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_182"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 480
+        width: 21
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c6fa08b563373c0800000000000000
+      internalID: -4363083847362974568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_183"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 479
+        width: 20
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27aceb75c59abeaa0800000000000000
+      internalID: -6130620253660591502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_184"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 479
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccc8dc543cafc620800000000000000
+      internalID: 2796643234516356303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_185"
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 479
+        width: 21
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaab88d25532c65d0800000000000000
+      internalID: -3068038397403022678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_186"
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 480
+        width: 21
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9791e5f4707bc50800000000000000
+      internalID: 6680816609689958835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_187"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 479
+        width: 20
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450ef6bf84e67cb00800000000000000
+      internalID: 848768314517741652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_188"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 479
+        width: 20
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f173849ae67e012d0800000000000000
+      internalID: -3309891263644813537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_189"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb69a37d99303c330800000000000000
+      internalID: 3729828875668723387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_190"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea38606c2e81b5b0800000000000000
+      internalID: -5354342160719660311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_191"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79a5640b7cabaab0800000000000000
+      internalID: -4995709717282707076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_192"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a71d4be089c2cb0800000000000000
+      internalID: -4887364306673239516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_193"
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 304
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7cec66752fd22eb0800000000000000
+      internalID: -4745985705301447558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_194"
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 304
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cb5419ff04d25f0800000000000000
+      internalID: -779895694067123189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_195"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 304
+        width: 24
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a5d97b9a65b6c40800000000000000
+      internalID: 5506590256320567953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_196"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 304
+        width: 24
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaad6805c0a281600800000000000000
+      internalID: 439147196047612590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_197"
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 356
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e91533b02508320800000000000000
+      internalID: 2558134796405546502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_198"
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca7ad44791ab0a00800000000000000
+      internalID: 723849836190399169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_199"
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 361
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb00419c8fe2cf590800000000000000
+      internalID: -7639179221866905410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_200"
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 357
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bbba69f39d2dac0800000000000000
+      internalID: -3831761465804866693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_201"
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8b07287a754d240800000000000000
+      internalID: 4815570278525483194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_202"
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 362
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b4cd8675106c9e0800000000000000
+      internalID: -1601591142550582396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_203"
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 354
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e862172ed090f00800000000000000
+      internalID: 1083412451571437149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_204"
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 355
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4511c919e3d5cdca0800000000000000
+      internalID: -5990810880997322412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_205"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 208
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbaa017b111395b0800000000000000
+      internalID: -5362923921709814831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_206"
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 267
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc9692128a0d2090800000000000000
+      internalID: -8057772604522062636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_207"
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 208
+        width: 26
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f23367c73e651bb0800000000000000
+      internalID: -4965941828258680077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_208"
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 268
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996b7f536ce588070800000000000000
+      internalID: 8108835334482540185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_209"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 208
+        width: 24
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032d3e7c05c7f0ce0800000000000000
+      internalID: -1436793069715074512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_210"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 208
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb460214af7e37a0800000000000000
+      internalID: -6395534078165759027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_211"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 208
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e5dd938db27f910800000000000000
+      internalID: 1871012377879469576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_212"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 208
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc2deb609c9d3a80800000000000000
+      internalID: -8485453978796217162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_213"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 208
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be3862dbd1402ac0800000000000000
+      internalID: -3882030466409677134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_214"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 112
+        width: 20
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353cedab3d14c9260800000000000000
+      internalID: 7105626689712866131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_215"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 113
+        width: 20
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a866cf347a9c870800000000000000
+      internalID: 8703671665309420189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_216"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 113
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7ca903d999960a0800000000000000
+      internalID: -6887805254682097714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_217"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 112
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d405dd45a48d5c0800000000000000
+      internalID: -4190517724917510818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_218"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 113
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2663a5f0ff090b4e0800000000000000
+      internalID: -1967913612012276126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_219"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 115
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0dca5a3b897f420800000000000000
+      internalID: 2663765601959071955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_220"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 115
+        width: 20
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a34936a89aea99b0800000000000000
+      internalID: -5072484088934743128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_221"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 113
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: facadf153fb30e820800000000000000
+      internalID: 2945420072538975407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_222"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 16
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d1371c4d4408060800000000000000
+      internalID: 6953633505229348179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_223"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 18
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d3cbba6c36b5d10800000000000000
+      internalID: 2115394154916494677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_224"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 20
+        width: 20
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8e9b20bacd98430800000000000000
+      internalID: 3785799588824869042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_225"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 18
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269a33791bec46030800000000000000
+      internalID: 3487139273632885090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_226"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 16
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600114b5088e7dbf0800000000000000
+      internalID: -299515212212400122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_227"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 18
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78ef14186b9a8950800000000000000
+      internalID: 6452140287478196348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_228"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 20
+        width: 20
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed298a5879551310800000000000000
+      internalID: 1375103634681441771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_socks_brown\u200B\u200B_leading_blackhalter_229"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 18
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c84b4d6588f6a80800000000000000
+      internalID: -8471402467543446416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_0": 996342166571300342
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_1": 1011067207930726125
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_10": 7115708345788891602
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_100": 6886187624572274789
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_101": 451649843986429510
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_102": -8372667459852109483
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_103": 8366909033249270907
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_104": -7864693303553236941
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_105": -7726721213025903830
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_106": -6776523626343943057
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_107": 8416180352582364030
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_108": -2004992539490643852
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_109": 6813140272770331887
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_11": 5250095606191202442
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_110": 7347564670795901189
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_111": 7483089532605041114
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_112": -7820679759204409530
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_113": 6727171467194952251
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_114": 7404343816476252799
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_115": 320672567273208536
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_116": -3781386126608973330
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_117": -8903010211570411829
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_118": -2382747537150227619
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_119": 4498310106389217125
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_12": -3553053207399921254
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_120": 8083446250639348980
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_121": 9124815627554553324
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_122": 6026025757620992474
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_123": 9043371871160279422
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_124": 7275393820995533299
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_125": -5189517598456908287
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_126": -7537185120860850967
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_127": 2090671471308678109
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_128": 440092481156214989
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_129": -5745668681724412655
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_13": -959354746862131306
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_130": 472046813487947916
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_131": -7621107096217165181
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_132": 7567542926608850606
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_133": 1761876477256642023
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_134": 5566793767984223111
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_135": -3693076300813035695
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_136": -6955311971491449482
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_137": 6273612286362945992
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_138": 3753238669553633845
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_139": -3821330505595646782
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_14": -2331138661391765721
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_140": 7020686625559920801
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_141": -1677601099152171228
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_142": -5162531732957694510
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_143": -1178630558433740183
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_144": -4727562301364200605
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_145": -6638827967377552119
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_146": -1126070320605075628
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_147": -255339586068080851
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_148": 8468936490212415878
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_149": 6747163692191207176
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_15": -7084598752100807273
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_150": 2092006696206058535
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_151": 1281566783278130311
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_152": 6239027013756220182
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_153": 326802187906173085
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_154": 6540694247617758453
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_155": 1124864197561891968
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_156": -5222738799068303861
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_157": 6249929444781375928
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_158": 5119651414112723622
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_159": -720764622384126412
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_16": 8510979280544703474
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_160": 3077136737870896351
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_161": 6182542818759539107
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_162": -3291317448680900530
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_163": 5301878118485575824
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_164": -6116621170565785975
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_165": -6600534865487753428
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_166": 7886374261170825832
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_167": 6481775678743941740
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_168": 1960499299562367643
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_169": 921028634609970375
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_17": -6064925424163701550
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_170": -8258855351558750666
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_171": -5051527137088687009
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_172": 1766937381726173630
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_173": 3057304214094655179
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_174": 6882252792876353154
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_175": 5516559747436873851
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_176": -6245849241066841716
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_177": 5377204207278994324
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_178": 7254187076858256457
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_179": -4891954951232362620
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_18": 6910579850733832549
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_180": 7414904644157141442
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_181": -6593214915035490793
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_182": -4363083847362974568
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_183": -6130620253660591502
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_184": 2796643234516356303
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_185": -3068038397403022678
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_186": 6680816609689958835
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_187": 848768314517741652
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_188": -3309891263644813537
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_189": 3729828875668723387
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_19": -1385739096804924233
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_190": -5354342160719660311
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_191": -4995709717282707076
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_192": -4887364306673239516
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_193": -4745985705301447558
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_194": -779895694067123189
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_195": 5506590256320567953
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_196": 439147196047612590
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_197": 2558134796405546502
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_198": 723849836190399169
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_199": -7639179221866905410
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_2": -8082660823795631412
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_20": 8897826889686506490
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_200": -3831761465804866693
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_201": 4815570278525483194
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_202": -1601591142550582396
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_203": 1083412451571437149
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_204": -5990810880997322412
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_205": -5362923921709814831
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_206": -8057772604522062636
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_207": -4965941828258680077
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_208": 8108835334482540185
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_209": -1436793069715074512
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_21": -5550577432489854323
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_210": -6395534078165759027
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_211": 1871012377879469576
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_212": -8485453978796217162
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_213": -3882030466409677134
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_214": 7105626689712866131
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_215": 8703671665309420189
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_216": -6887805254682097714
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_217": -4190517724917510818
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_218": -1967913612012276126
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_219": 2663765601959071955
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_22": 56241972518785968
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_220": -5072484088934743128
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_221": 2945420072538975407
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_222": 6953633505229348179
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_223": 2115394154916494677
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_224": 3785799588824869042
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_225": 3487139273632885090
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_226": -299515212212400122
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_227": 6452140287478196348
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_228": 1375103634681441771
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_229": -8471402467543446416
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_23": -6374303684805581024
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_24": 3767067437472851350
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_25": 5405050074241726256
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_26": 5948180741172269654
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_27": 8135384380565933522
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_28": -6249419876467767770
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_29": 1960003202255560377
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_3": -6324620503530592964
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_30": -8475658564846376118
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_31": 9066364069625050972
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_32": 5246009243897033953
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_33": -3425180137608836700
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_34": 1165443288874849535
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_35": 7277309544205329175
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_36": 6037766392466916596
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_37": -4004182914453984161
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_38": 837163619212187329
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_39": 2690747598401619409
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_4": -5976136044579967261
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_40": 763362875929509090
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_41": 503262588963213081
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_42": 9032606676144435713
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_43": 3462261794236110147
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_44": 7271043989633047870
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_45": -3953269007147025367
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_46": -2315044646589486014
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_47": 2815579368142634398
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_48": -5082261203383382580
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_49": 7486879774750633792
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_5": 6772096362303908390
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_50": -2379336127088872587
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_51": -2956844431037970032
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_52": 4102880071318022099
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_53": 4656069836863062805
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_54": 3210359988572558477
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_55": 5850296967797883233
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_56": 3748462787496390991
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_57": 5394685188477111618
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_58": -7026977594070646644
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_59": -7764240831386291961
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_6": 8265640751532322760
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_60": 8971955346827795859
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_61": 165760715484911744
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_62": 474543299561984424
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_63": 2584504665391663674
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_64": 5384818411359617500
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_65": -2903373521630712677
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_66": 8545581643731367378
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_67": -338877287168541692
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_68": 461813853995017540
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_69": 1582709070865026282
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_7": -2258753349811103773
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_70": -9009378875130537089
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_71": -8036922424075954498
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_72": 3318290895398476301
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_73": -5794562369690806674
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_74": 320736138409271154
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_75": -5849492408751159080
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_76": -3498508217784578492
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_77": -1031909890893008490
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_78": -9194555162845302909
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_79": -6282423281394333795
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_8": 6714555284692216094
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_80": -2669982372541105591
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_81": 5099603073000484129
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_82": 3487130823023680366
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_83": -3265594620071417258
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_84": -5352048642499188028
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_85": -20455213987032655
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_86": 675056237192482520
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_87": 2091779980408580583
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_88": -4701412888161146923
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_89": 8436707977476376124
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_9": 2153687409805526607
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_90": -5461432057735028331
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_91": 1898621854676528550
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_92": -603595557765994278
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_93": 1552604259254455623
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_94": 2409554697849761993
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_95": -3481307276140475674
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_96": 7048138767311415464
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_97": 1329885456926050882
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_98": 8359599461504075665
+      "Horse_socks_brown\u200B\u200B_leading_blackhalter_99": 3976767550148625438
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

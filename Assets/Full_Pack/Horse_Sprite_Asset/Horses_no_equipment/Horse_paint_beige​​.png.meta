@@ -1,0 +1,3380 @@
+fileFormatVersion: 2
+guid: 8ac6877eb99bb1241be5a914d742a129
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4210028793981417529
+    second: "Horse_paint_beige\u200B\u200B_0"
+  - first:
+      213: 3861854539761987679
+    second: "Horse_paint_beige\u200B\u200B_1"
+  - first:
+      213: 8549214944406638054
+    second: "Horse_paint_beige\u200B\u200B_2"
+  - first:
+      213: -857579569745664689
+    second: "Horse_paint_beige\u200B\u200B_3"
+  - first:
+      213: 6235573566082541523
+    second: "Horse_paint_beige\u200B\u200B_4"
+  - first:
+      213: -2032690367944918794
+    second: "Horse_paint_beige\u200B\u200B_5"
+  - first:
+      213: 571285947021237933
+    second: "Horse_paint_beige\u200B\u200B_6"
+  - first:
+      213: -4052709484248258349
+    second: "Horse_paint_beige\u200B\u200B_7"
+  - first:
+      213: 9118423925403853524
+    second: "Horse_paint_beige\u200B\u200B_8"
+  - first:
+      213: 4498795931768371115
+    second: "Horse_paint_beige\u200B\u200B_9"
+  - first:
+      213: -7299806302590400251
+    second: "Horse_paint_beige\u200B\u200B_10"
+  - first:
+      213: 580109928147326953
+    second: "Horse_paint_beige\u200B\u200B_11"
+  - first:
+      213: -8562998572864556753
+    second: "Horse_paint_beige\u200B\u200B_12"
+  - first:
+      213: 4294991505276044471
+    second: "Horse_paint_beige\u200B\u200B_13"
+  - first:
+      213: -4680982908638467990
+    second: "Horse_paint_beige\u200B\u200B_14"
+  - first:
+      213: -4084146341566603473
+    second: "Horse_paint_beige\u200B\u200B_15"
+  - first:
+      213: -3488295229153168466
+    second: "Horse_paint_beige\u200B\u200B_16"
+  - first:
+      213: -9203766978102021174
+    second: "Horse_paint_beige\u200B\u200B_17"
+  - first:
+      213: -1665321812719412882
+    second: "Horse_paint_beige\u200B\u200B_18"
+  - first:
+      213: 9031795912760176745
+    second: "Horse_paint_beige\u200B\u200B_19"
+  - first:
+      213: 7419304820061682257
+    second: "Horse_paint_beige\u200B\u200B_20"
+  - first:
+      213: -1202120730566904746
+    second: "Horse_paint_beige\u200B\u200B_21"
+  - first:
+      213: -4871622609566574652
+    second: "Horse_paint_beige\u200B\u200B_22"
+  - first:
+      213: -6333600368769178348
+    second: "Horse_paint_beige\u200B\u200B_23"
+  - first:
+      213: 2289484380513162871
+    second: "Horse_paint_beige\u200B\u200B_24"
+  - first:
+      213: 963292212706631928
+    second: "Horse_paint_beige\u200B\u200B_25"
+  - first:
+      213: 4256634201722114555
+    second: "Horse_paint_beige\u200B\u200B_26"
+  - first:
+      213: -5566019738058047549
+    second: "Horse_paint_beige\u200B\u200B_27"
+  - first:
+      213: -7255527315938157135
+    second: "Horse_paint_beige\u200B\u200B_28"
+  - first:
+      213: 932179977028874160
+    second: "Horse_paint_beige\u200B\u200B_29"
+  - first:
+      213: 4090234919781942278
+    second: "Horse_paint_beige\u200B\u200B_30"
+  - first:
+      213: -1458884016329142097
+    second: "Horse_paint_beige\u200B\u200B_31"
+  - first:
+      213: -3101347040519031829
+    second: "Horse_paint_beige\u200B\u200B_32"
+  - first:
+      213: 522591387157914908
+    second: "Horse_paint_beige\u200B\u200B_33"
+  - first:
+      213: 6062104925276486617
+    second: "Horse_paint_beige\u200B\u200B_34"
+  - first:
+      213: 7209253752601947746
+    second: "Horse_paint_beige\u200B\u200B_35"
+  - first:
+      213: 169618138665725835
+    second: "Horse_paint_beige\u200B\u200B_36"
+  - first:
+      213: 8386283103055424220
+    second: "Horse_paint_beige\u200B\u200B_37"
+  - first:
+      213: -8078411027264043073
+    second: "Horse_paint_beige\u200B\u200B_38"
+  - first:
+      213: 2280610451550121097
+    second: "Horse_paint_beige\u200B\u200B_39"
+  - first:
+      213: 6165539047475083777
+    second: "Horse_paint_beige\u200B\u200B_40"
+  - first:
+      213: -5463283010461781611
+    second: "Horse_paint_beige\u200B\u200B_41"
+  - first:
+      213: -3396312204348923705
+    second: "Horse_paint_beige\u200B\u200B_42"
+  - first:
+      213: -972518530759703971
+    second: "Horse_paint_beige\u200B\u200B_43"
+  - first:
+      213: 966978285658694460
+    second: "Horse_paint_beige\u200B\u200B_44"
+  - first:
+      213: 740273158715685773
+    second: "Horse_paint_beige\u200B\u200B_45"
+  - first:
+      213: 2314505915352137201
+    second: "Horse_paint_beige\u200B\u200B_46"
+  - first:
+      213: -3061325047488196196
+    second: "Horse_paint_beige\u200B\u200B_47"
+  - first:
+      213: 7503973106250789497
+    second: "Horse_paint_beige\u200B\u200B_48"
+  - first:
+      213: -2533450061927846682
+    second: "Horse_paint_beige\u200B\u200B_49"
+  - first:
+      213: 6114040974706016028
+    second: "Horse_paint_beige\u200B\u200B_50"
+  - first:
+      213: -1969724574671755628
+    second: "Horse_paint_beige\u200B\u200B_51"
+  - first:
+      213: 783811607269287412
+    second: "Horse_paint_beige\u200B\u200B_52"
+  - first:
+      213: 6554106128075051277
+    second: "Horse_paint_beige\u200B\u200B_53"
+  - first:
+      213: -2891958672564551295
+    second: "Horse_paint_beige\u200B\u200B_54"
+  - first:
+      213: -3636186692551503995
+    second: "Horse_paint_beige\u200B\u200B_55"
+  - first:
+      213: -6128009580949621898
+    second: "Horse_paint_beige\u200B\u200B_56"
+  - first:
+      213: -6010125788750903620
+    second: "Horse_paint_beige\u200B\u200B_57"
+  - first:
+      213: 1626602643212402490
+    second: "Horse_paint_beige\u200B\u200B_58"
+  - first:
+      213: -463695434594626134
+    second: "Horse_paint_beige\u200B\u200B_59"
+  - first:
+      213: -5829256302640329545
+    second: "Horse_paint_beige\u200B\u200B_60"
+  - first:
+      213: 1316349035109116731
+    second: "Horse_paint_beige\u200B\u200B_61"
+  - first:
+      213: -5774377755178526549
+    second: "Horse_paint_beige\u200B\u200B_62"
+  - first:
+      213: -8065950000225102815
+    second: "Horse_paint_beige\u200B\u200B_63"
+  - first:
+      213: -5224707455497059249
+    second: "Horse_paint_beige\u200B\u200B_64"
+  - first:
+      213: -3422383251576082525
+    second: "Horse_paint_beige\u200B\u200B_65"
+  - first:
+      213: 3337313735212692159
+    second: "Horse_paint_beige\u200B\u200B_66"
+  - first:
+      213: 24403449853878788
+    second: "Horse_paint_beige\u200B\u200B_67"
+  - first:
+      213: -5040630295324421374
+    second: "Horse_paint_beige\u200B\u200B_68"
+  - first:
+      213: -8004951379545286546
+    second: "Horse_paint_beige\u200B\u200B_69"
+  - first:
+      213: -8238458261305779206
+    second: "Horse_paint_beige\u200B\u200B_70"
+  - first:
+      213: 4054291800351800495
+    second: "Horse_paint_beige\u200B\u200B_71"
+  - first:
+      213: -506485024698427451
+    second: "Horse_paint_beige\u200B\u200B_72"
+  - first:
+      213: 1294907606927833928
+    second: "Horse_paint_beige\u200B\u200B_73"
+  - first:
+      213: -7675019096270388983
+    second: "Horse_paint_beige\u200B\u200B_74"
+  - first:
+      213: -2217420386775556530
+    second: "Horse_paint_beige\u200B\u200B_75"
+  - first:
+      213: -6804082578705380887
+    second: "Horse_paint_beige\u200B\u200B_76"
+  - first:
+      213: -4181175962462358958
+    second: "Horse_paint_beige\u200B\u200B_77"
+  - first:
+      213: -6290361064097574568
+    second: "Horse_paint_beige\u200B\u200B_78"
+  - first:
+      213: 1341915733999451266
+    second: "Horse_paint_beige\u200B\u200B_79"
+  - first:
+      213: 6637409172314491208
+    second: "Horse_paint_beige\u200B\u200B_80"
+  - first:
+      213: 3578410146544609839
+    second: "Horse_paint_beige\u200B\u200B_81"
+  - first:
+      213: -3924150150115219631
+    second: "Horse_paint_beige\u200B\u200B_82"
+  - first:
+      213: 8126003236307670454
+    second: "Horse_paint_beige\u200B\u200B_83"
+  - first:
+      213: -4480831456065509017
+    second: "Horse_paint_beige\u200B\u200B_84"
+  - first:
+      213: -7123789483986867494
+    second: "Horse_paint_beige\u200B\u200B_85"
+  - first:
+      213: -1987070441163217333
+    second: "Horse_paint_beige\u200B\u200B_86"
+  - first:
+      213: -4055296750340652639
+    second: "Horse_paint_beige\u200B\u200B_87"
+  - first:
+      213: -8440487467596974003
+    second: "Horse_paint_beige\u200B\u200B_88"
+  - first:
+      213: 1563460495382708407
+    second: "Horse_paint_beige\u200B\u200B_89"
+  - first:
+      213: -2299707517613527828
+    second: "Horse_paint_beige\u200B\u200B_90"
+  - first:
+      213: 3286784969184352930
+    second: "Horse_paint_beige\u200B\u200B_91"
+  - first:
+      213: -2060854231369454423
+    second: "Horse_paint_beige\u200B\u200B_92"
+  - first:
+      213: 8541057876374545842
+    second: "Horse_paint_beige\u200B\u200B_93"
+  - first:
+      213: -3333241985916110083
+    second: "Horse_paint_beige\u200B\u200B_94"
+  - first:
+      213: 1087716246736396987
+    second: "Horse_paint_beige\u200B\u200B_95"
+  - first:
+      213: -7199894146550140697
+    second: "Horse_paint_beige\u200B\u200B_96"
+  - first:
+      213: 5953281651617522813
+    second: "Horse_paint_beige\u200B\u200B_97"
+  - first:
+      213: 2266588912870410633
+    second: "Horse_paint_beige\u200B\u200B_98"
+  - first:
+      213: -1537680173433825661
+    second: "Horse_paint_beige\u200B\u200B_99"
+  - first:
+      213: -4889312892801226287
+    second: "Horse_paint_beige\u200B\u200B_100"
+  - first:
+      213: 121350572003470860
+    second: "Horse_paint_beige\u200B\u200B_101"
+  - first:
+      213: -7095894672495626173
+    second: "Horse_paint_beige\u200B\u200B_102"
+  - first:
+      213: 51109619632934559
+    second: "Horse_paint_beige\u200B\u200B_103"
+  - first:
+      213: 8184111291314734348
+    second: "Horse_paint_beige\u200B\u200B_104"
+  - first:
+      213: -2335910653702298568
+    second: "Horse_paint_beige\u200B\u200B_105"
+  - first:
+      213: 6320360926844597836
+    second: "Horse_paint_beige\u200B\u200B_106"
+  - first:
+      213: 95325758231437738
+    second: "Horse_paint_beige\u200B\u200B_107"
+  - first:
+      213: 4917494867572217352
+    second: "Horse_paint_beige\u200B\u200B_108"
+  - first:
+      213: 4627374450901323050
+    second: "Horse_paint_beige\u200B\u200B_109"
+  - first:
+      213: -2156840106242227854
+    second: "Horse_paint_beige\u200B\u200B_110"
+  - first:
+      213: -1100762247927677912
+    second: "Horse_paint_beige\u200B\u200B_111"
+  - first:
+      213: 5813199620387226873
+    second: "Horse_paint_beige\u200B\u200B_112"
+  - first:
+      213: 2717918010958530605
+    second: "Horse_paint_beige\u200B\u200B_113"
+  - first:
+      213: -5197325953958535999
+    second: "Horse_paint_beige\u200B\u200B_114"
+  - first:
+      213: 2823804506886790087
+    second: "Horse_paint_beige\u200B\u200B_115"
+  - first:
+      213: -4851410413504694200
+    second: "Horse_paint_beige\u200B\u200B_116"
+  - first:
+      213: -7860117343357251854
+    second: "Horse_paint_beige\u200B\u200B_117"
+  - first:
+      213: -1300557318377826224
+    second: "Horse_paint_beige\u200B\u200B_118"
+  - first:
+      213: -5549597014741234540
+    second: "Horse_paint_beige\u200B\u200B_119"
+  - first:
+      213: -1100937823771382627
+    second: "Horse_paint_beige\u200B\u200B_120"
+  - first:
+      213: 4195581977183726500
+    second: "Horse_paint_beige\u200B\u200B_121"
+  - first:
+      213: 1796574196207176290
+    second: "Horse_paint_beige\u200B\u200B_122"
+  - first:
+      213: -5386658380806223994
+    second: "Horse_paint_beige\u200B\u200B_123"
+  - first:
+      213: 1592125270562452373
+    second: "Horse_paint_beige\u200B\u200B_124"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_0"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938bd67e1e60d6a30800000000000000
+      internalID: 4210028793981417529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_1"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f503eb03e30189530800000000000000
+      internalID: 3861854539761987679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_2"
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1087
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed81dd32b9e4a670800000000000000
+      internalID: 8549214944406638054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_3"
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 1087
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f456daacce34914f0800000000000000
+      internalID: -857579569745664689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_4"
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1087
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d76a21fe15398650800000000000000
+      internalID: 6235573566082541523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_5"
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1087
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8f84841ee6ac3e0800000000000000
+      internalID: -2032690367944918794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_6"
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1087
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae9f51ca8d9de700800000000000000
+      internalID: 571285947021237933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_7"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1087
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8a68d3232e1c7c0800000000000000
+      internalID: -4052709484248258349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_8"
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2ae19af362b8e70800000000000000
+      internalID: 9118423925403853524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_9"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1023
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7b606701fee6e30800000000000000
+      internalID: 4498795931768371115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_10"
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1023
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50901f408d0e1ba90800000000000000
+      internalID: -7299806302590400251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_11"
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1023
+        width: 63
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e716e5f7e6fc0800800000000000000
+      internalID: 580109928147326953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_12"
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1023
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f213b3caa2e1a2980800000000000000
+      internalID: -8562998572864556753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_13"
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1023
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b48c49a400ea9b30800000000000000
+      internalID: 4294991505276044471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_14"
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1023
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68ede278dec90fb0800000000000000
+      internalID: -4680982908638467990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_15"
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1023
+        width: 63
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f16348a823257c0800000000000000
+      internalID: -4084146341566603473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_16"
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1023
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3b2aa88f5179fc0800000000000000
+      internalID: -3488295229153168466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_17"
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 959
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac332c272b6a54080800000000000000
+      internalID: -9203766978102021174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_18"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 959
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69562472a693e8e0800000000000000
+      internalID: -1665321812719412882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_19"
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 959
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96035e7b782675d70800000000000000
+      internalID: 9031795912760176745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_20"
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 959
+        width: 68
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15abe18bc6aa6f660800000000000000
+      internalID: 7419304820061682257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_21"
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 959
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6543d6d8095315fe0800000000000000
+      internalID: -1202120730566904746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_22"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 959
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7d50d2c05846cb0800000000000000
+      internalID: -4871622609566574652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_23"
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 959
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415ea3e75088a18a0800000000000000
+      internalID: -6333600368769178348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_24"
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 959
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776da43f9e1e5cf10800000000000000
+      internalID: 2289484380513162871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_25"
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 959
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f06749e92d4e5d00800000000000000
+      internalID: 963292212706631928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_26"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 897
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1dc6cf04a921b30800000000000000
+      internalID: 4256634201722114555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_27"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 895
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfbc3cc98681c2b0800000000000000
+      internalID: -5566019738058047549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_28"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 895
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bddc5bf8503f4b90800000000000000
+      internalID: -7255527315938157135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_29"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 896
+        width: 74
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfa98d00c4cfec00800000000000000
+      internalID: 932179977028874160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_30"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 898
+        width: 73
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60440811dfe63c830800000000000000
+      internalID: 4090234919781942278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_31"
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 895
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0d43677b001cbe0800000000000000
+      internalID: -1458884016329142097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_32"
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 895
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be377ac5c4dc5f4d0800000000000000
+      internalID: -3101347040519031829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_33"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 895
+        width: 75
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15e93a091e904700800000000000000
+      internalID: 522591387157914908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_34"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 831
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db3046af4ce02450800000000000000
+      internalID: 6062104925276486617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_35"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 831
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ead7b771a6c0460800000000000000
+      internalID: 7209253752601947746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_36"
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 831
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f22a66cca9a5200800000000000000
+      internalID: 169618138665725835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_37"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 835
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdaaa7fbc00126470800000000000000
+      internalID: 8386283103055424220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_38"
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 831
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb70452d8f7b3ef80800000000000000
+      internalID: -8078411027264043073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_39"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 831
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c20bb5f1b56af10800000000000000
+      internalID: 2280610451550121097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_40"
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a7d85e815609550800000000000000
+      internalID: 6165539047475083777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_41"
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591bff53c058e24b0800000000000000
+      internalID: -5463283010461781611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_42"
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 767
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c065796b00edd0d0800000000000000
+      internalID: -3396312204348923705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_43"
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 767
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5245948c8be082f0800000000000000
+      internalID: -972518530759703971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_44"
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 767
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33e336a0a56b6d00800000000000000
+      internalID: 966978285658694460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_45"
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 767
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b3106048af54a00800000000000000
+      internalID: 740273158715685773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_46"
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 767
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdba130ed6ce1020800000000000000
+      internalID: 2314505915352137201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_47"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 767
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91d572c61df385d0800000000000000
+      internalID: -3061325047488196196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_48"
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972b92a48c7732860800000000000000
+      internalID: 7503973106250789497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_49"
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 703
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec699a679067dcd0800000000000000
+      internalID: -2533450061927846682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_50"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 703
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ff8877fdf69d450800000000000000
+      internalID: 6114040974706016028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_51"
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 703
+        width: 63
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49625557fe12aa4e0800000000000000
+      internalID: -1969724574671755628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_52"
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 703
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f52d160188a0ea00800000000000000
+      internalID: 783811607269287412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_53"
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 703
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01df106cccd4fa50800000000000000
+      internalID: 6554106128075051277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_54"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 703
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1810ea8d8e2bdd7d0800000000000000
+      internalID: -2891958672564551295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_55"
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 703
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f077de77ba98dc0800000000000000
+      internalID: -3636186692551503995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_56"
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 703
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673be43f0cfe4faa0800000000000000
+      internalID: -6128009580949621898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_57"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 639
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6861a207eb79ca0800000000000000
+      internalID: -6010125788750903620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_58"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 639
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ff2636c7ad29610800000000000000
+      internalID: 1626602643212402490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_59"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 639
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa55401857f9099f0800000000000000
+      internalID: -463695434594626134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_60"
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 639
+        width: 68
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc8a6807425a1fa0800000000000000
+      internalID: -5829256302640329545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_61"
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 639
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b6b1e197c944210800000000000000
+      internalID: 1316349035109116731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_62"
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 639
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba89aaf860a4ddfa0800000000000000
+      internalID: -5774377755178526549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_63"
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 639
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1245584c53dff0090800000000000000
+      internalID: -8065950000225102815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_64"
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 639
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4443cb304c1e77b0800000000000000
+      internalID: -5224707455497059249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_65"
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 639
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afaf84b0904180d0800000000000000
+      internalID: -3422383251576082525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_66"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 577
+        width: 74
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2726b0925805e20800000000000000
+      internalID: 3337313735212692159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_67"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 575
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402a5dfeec2b65000800000000000000
+      internalID: 24403449853878788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_68"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 575
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2039d1be3751c0ab0800000000000000
+      internalID: -5040630295324421374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_69"
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 576
+        width: 74
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e681ee1e123b8e090800000000000000
+      internalID: -8004951379545286546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_70"
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 578
+        width: 73
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb9cfd4cdd1bad80800000000000000
+      internalID: -8238458261305779206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_71"
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 575
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac7fbf69ecb34830800000000000000
+      internalID: 4054291800351800495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_72"
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 575
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c79bc2bd8a98f8f0800000000000000
+      internalID: -506485024698427451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_73"
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 575
+        width: 75
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b72e79b9f68f110800000000000000
+      internalID: 1294907606927833928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_74"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 511
+        width: 74
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901c672cbcadc7590800000000000000
+      internalID: -7675019096270388983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_75"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 511
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e988818e32a31e0800000000000000
+      internalID: -2217420386775556530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_76"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 511
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e987d9b1fa0391a0800000000000000
+      internalID: -6804082578705380887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_77"
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 515
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252770e6d9a79f5c0800000000000000
+      internalID: -4181175962462358958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_78"
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 511
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8511481a0f524b8a0800000000000000
+      internalID: -6290361064097574568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_79"
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 511
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c7b8310417f9210800000000000000
+      internalID: 1341915733999451266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_80"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 447
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84989b8c970dc1c50800000000000000
+      internalID: 6637409172314491208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_81"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 447
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ae17da11119a130800000000000000
+      internalID: 3578410146544609839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_82"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 385
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1572611ca3e9a89c0800000000000000
+      internalID: -3924150150115219631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_83"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 386
+        width: 20
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b51bc7d3ec55c070800000000000000
+      internalID: 8126003236307670454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_84"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 383
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769a1daf783e0d1c0800000000000000
+      internalID: -4480831456065509017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_85"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 384
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adaac403537332d90800000000000000
+      internalID: -7123789483986867494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_86"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 386
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46a9c236f18c64e0800000000000000
+      internalID: -1987070441163217333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_87"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 387
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a146296711b8b7c0800000000000000
+      internalID: -4055296750340652639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_88"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 386
+        width: 20
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48feba2e5d5dda80800000000000000
+      internalID: -8440487467596974003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_89"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 383
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b084a7790782b510800000000000000
+      internalID: 1563460495382708407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_90"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceca955723cc510e0800000000000000
+      internalID: -2299707517613527828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_91"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 322
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa935de3810d9d20800000000000000
+      internalID: 3286784969184352930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_92"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 319
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acec55deff5663e0800000000000000
+      internalID: -2060854231369454423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_93"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 319
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b56b57d2eee78670800000000000000
+      internalID: 8541057876374545842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_94"
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 322
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa7d07f212fdb1d0800000000000000
+      internalID: -3333241985916110083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_95"
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 324
+        width: 21
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2e427d928581f00800000000000000
+      internalID: 1087716246736396987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_96"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 323
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0f67e9b66d41c90800000000000000
+      internalID: -7199894146550140697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_97"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 319
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74638cce1e4e9250800000000000000
+      internalID: 5953281651617522813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_98"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 255
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989ca7b7b9a847f10800000000000000
+      internalID: 2266588912870410633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_99"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 255
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386d05c770019aae0800000000000000
+      internalID: -1537680173433825661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_100"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 258
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d968d424dba52cb0800000000000000
+      internalID: -4889312892801226287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_101"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 262
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0eae89c3bf1fa100800000000000000
+      internalID: 121350572003470860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_102"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 259
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348bf4a1461568d90800000000000000
+      internalID: -7095894672495626173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_103"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 257
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e83d2ade395b000800000000000000
+      internalID: 51109619632934559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_104"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 63
+        width: 20
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c050411bbddc39170800000000000000
+      internalID: 8184111291314734348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_105"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 128
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834260bf2ad259fd0800000000000000
+      internalID: -2335910653702298568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_106"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 128
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46b4d8b6ce66b750800000000000000
+      internalID: 6320360926844597836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_107"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 127
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa16455a54aa25100800000000000000
+      internalID: 95325758231437738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_108"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 128
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806d27e27837e3440800000000000000
+      internalID: 4917494867572217352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_109"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 130
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d01b4db8cb73040800000000000000
+      internalID: 4627374450901323050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_110"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 130
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271cd1ec95d5112e0800000000000000
+      internalID: -2156840106242227854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_111"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 128
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c3c1e419e49b0f0800000000000000
+      internalID: -1100762247927677912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_112"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4cd9d4142aca050800000000000000
+      internalID: 5813199620387226873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_113"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28c1d3e70cf7b520800000000000000
+      internalID: 2717918010958530605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_114"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc126cd4936fd7b0800000000000000
+      internalID: -5197325953958535999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_115"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb5224ec3b203720800000000000000
+      internalID: 2823804506886790087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_116"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848fb6bcee35cacb0800000000000000
+      internalID: -4851410413504694200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_117"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fecd40cbe04be290800000000000000
+      internalID: -7860117343357251854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_118"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0581e04720e73fde0800000000000000
+      internalID: -1300557318377826224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_119"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49cc7c90beedbf2b0800000000000000
+      internalID: -5549597014741234540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_120"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ca05ed1eea8b0f0800000000000000
+      internalID: -1100937823771382627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_121"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 3
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab21104493b93a30800000000000000
+      internalID: 4195581977183726500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_122"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26acf8976b6bee810800000000000000
+      internalID: 1796574196207176290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_123"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6870aad0ebebe35b0800000000000000
+      internalID: -5386658380806223994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_124"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5933cc58f7d581610800000000000000
+      internalID: 1592125270562452373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Horse_paint_beige\u200B\u200B_0": 4210028793981417529
+      "Horse_paint_beige\u200B\u200B_1": 3861854539761987679
+      "Horse_paint_beige\u200B\u200B_10": -7299806302590400251
+      "Horse_paint_beige\u200B\u200B_100": -4889312892801226287
+      "Horse_paint_beige\u200B\u200B_101": 121350572003470860
+      "Horse_paint_beige\u200B\u200B_102": -7095894672495626173
+      "Horse_paint_beige\u200B\u200B_103": 51109619632934559
+      "Horse_paint_beige\u200B\u200B_104": 8184111291314734348
+      "Horse_paint_beige\u200B\u200B_105": -2335910653702298568
+      "Horse_paint_beige\u200B\u200B_106": 6320360926844597836
+      "Horse_paint_beige\u200B\u200B_107": 95325758231437738
+      "Horse_paint_beige\u200B\u200B_108": 4917494867572217352
+      "Horse_paint_beige\u200B\u200B_109": 4627374450901323050
+      "Horse_paint_beige\u200B\u200B_11": 580109928147326953
+      "Horse_paint_beige\u200B\u200B_110": -2156840106242227854
+      "Horse_paint_beige\u200B\u200B_111": -1100762247927677912
+      "Horse_paint_beige\u200B\u200B_112": 5813199620387226873
+      "Horse_paint_beige\u200B\u200B_113": 2717918010958530605
+      "Horse_paint_beige\u200B\u200B_114": -5197325953958535999
+      "Horse_paint_beige\u200B\u200B_115": 2823804506886790087
+      "Horse_paint_beige\u200B\u200B_116": -4851410413504694200
+      "Horse_paint_beige\u200B\u200B_117": -7860117343357251854
+      "Horse_paint_beige\u200B\u200B_118": -1300557318377826224
+      "Horse_paint_beige\u200B\u200B_119": -5549597014741234540
+      "Horse_paint_beige\u200B\u200B_12": -8562998572864556753
+      "Horse_paint_beige\u200B\u200B_120": -1100937823771382627
+      "Horse_paint_beige\u200B\u200B_121": 4195581977183726500
+      "Horse_paint_beige\u200B\u200B_122": 1796574196207176290
+      "Horse_paint_beige\u200B\u200B_123": -5386658380806223994
+      "Horse_paint_beige\u200B\u200B_124": 1592125270562452373
+      "Horse_paint_beige\u200B\u200B_13": 4294991505276044471
+      "Horse_paint_beige\u200B\u200B_14": -4680982908638467990
+      "Horse_paint_beige\u200B\u200B_15": -4084146341566603473
+      "Horse_paint_beige\u200B\u200B_16": -3488295229153168466
+      "Horse_paint_beige\u200B\u200B_17": -9203766978102021174
+      "Horse_paint_beige\u200B\u200B_18": -1665321812719412882
+      "Horse_paint_beige\u200B\u200B_19": 9031795912760176745
+      "Horse_paint_beige\u200B\u200B_2": 8549214944406638054
+      "Horse_paint_beige\u200B\u200B_20": 7419304820061682257
+      "Horse_paint_beige\u200B\u200B_21": -1202120730566904746
+      "Horse_paint_beige\u200B\u200B_22": -4871622609566574652
+      "Horse_paint_beige\u200B\u200B_23": -6333600368769178348
+      "Horse_paint_beige\u200B\u200B_24": 2289484380513162871
+      "Horse_paint_beige\u200B\u200B_25": 963292212706631928
+      "Horse_paint_beige\u200B\u200B_26": 4256634201722114555
+      "Horse_paint_beige\u200B\u200B_27": -5566019738058047549
+      "Horse_paint_beige\u200B\u200B_28": -7255527315938157135
+      "Horse_paint_beige\u200B\u200B_29": 932179977028874160
+      "Horse_paint_beige\u200B\u200B_3": -857579569745664689
+      "Horse_paint_beige\u200B\u200B_30": 4090234919781942278
+      "Horse_paint_beige\u200B\u200B_31": -1458884016329142097
+      "Horse_paint_beige\u200B\u200B_32": -3101347040519031829
+      "Horse_paint_beige\u200B\u200B_33": 522591387157914908
+      "Horse_paint_beige\u200B\u200B_34": 6062104925276486617
+      "Horse_paint_beige\u200B\u200B_35": 7209253752601947746
+      "Horse_paint_beige\u200B\u200B_36": 169618138665725835
+      "Horse_paint_beige\u200B\u200B_37": 8386283103055424220
+      "Horse_paint_beige\u200B\u200B_38": -8078411027264043073
+      "Horse_paint_beige\u200B\u200B_39": 2280610451550121097
+      "Horse_paint_beige\u200B\u200B_4": 6235573566082541523
+      "Horse_paint_beige\u200B\u200B_40": 6165539047475083777
+      "Horse_paint_beige\u200B\u200B_41": -5463283010461781611
+      "Horse_paint_beige\u200B\u200B_42": -3396312204348923705
+      "Horse_paint_beige\u200B\u200B_43": -972518530759703971
+      "Horse_paint_beige\u200B\u200B_44": 966978285658694460
+      "Horse_paint_beige\u200B\u200B_45": 740273158715685773
+      "Horse_paint_beige\u200B\u200B_46": 2314505915352137201
+      "Horse_paint_beige\u200B\u200B_47": -3061325047488196196
+      "Horse_paint_beige\u200B\u200B_48": 7503973106250789497
+      "Horse_paint_beige\u200B\u200B_49": -2533450061927846682
+      "Horse_paint_beige\u200B\u200B_5": -2032690367944918794
+      "Horse_paint_beige\u200B\u200B_50": 6114040974706016028
+      "Horse_paint_beige\u200B\u200B_51": -1969724574671755628
+      "Horse_paint_beige\u200B\u200B_52": 783811607269287412
+      "Horse_paint_beige\u200B\u200B_53": 6554106128075051277
+      "Horse_paint_beige\u200B\u200B_54": -2891958672564551295
+      "Horse_paint_beige\u200B\u200B_55": -3636186692551503995
+      "Horse_paint_beige\u200B\u200B_56": -6128009580949621898
+      "Horse_paint_beige\u200B\u200B_57": -6010125788750903620
+      "Horse_paint_beige\u200B\u200B_58": 1626602643212402490
+      "Horse_paint_beige\u200B\u200B_59": -463695434594626134
+      "Horse_paint_beige\u200B\u200B_6": 571285947021237933
+      "Horse_paint_beige\u200B\u200B_60": -5829256302640329545
+      "Horse_paint_beige\u200B\u200B_61": 1316349035109116731
+      "Horse_paint_beige\u200B\u200B_62": -5774377755178526549
+      "Horse_paint_beige\u200B\u200B_63": -8065950000225102815
+      "Horse_paint_beige\u200B\u200B_64": -5224707455497059249
+      "Horse_paint_beige\u200B\u200B_65": -3422383251576082525
+      "Horse_paint_beige\u200B\u200B_66": 3337313735212692159
+      "Horse_paint_beige\u200B\u200B_67": 24403449853878788
+      "Horse_paint_beige\u200B\u200B_68": -5040630295324421374
+      "Horse_paint_beige\u200B\u200B_69": -8004951379545286546
+      "Horse_paint_beige\u200B\u200B_7": -4052709484248258349
+      "Horse_paint_beige\u200B\u200B_70": -8238458261305779206
+      "Horse_paint_beige\u200B\u200B_71": 4054291800351800495
+      "Horse_paint_beige\u200B\u200B_72": -506485024698427451
+      "Horse_paint_beige\u200B\u200B_73": 1294907606927833928
+      "Horse_paint_beige\u200B\u200B_74": -7675019096270388983
+      "Horse_paint_beige\u200B\u200B_75": -2217420386775556530
+      "Horse_paint_beige\u200B\u200B_76": -6804082578705380887
+      "Horse_paint_beige\u200B\u200B_77": -4181175962462358958
+      "Horse_paint_beige\u200B\u200B_78": -6290361064097574568
+      "Horse_paint_beige\u200B\u200B_79": 1341915733999451266
+      "Horse_paint_beige\u200B\u200B_8": 9118423925403853524
+      "Horse_paint_beige\u200B\u200B_80": 6637409172314491208
+      "Horse_paint_beige\u200B\u200B_81": 3578410146544609839
+      "Horse_paint_beige\u200B\u200B_82": -3924150150115219631
+      "Horse_paint_beige\u200B\u200B_83": 8126003236307670454
+      "Horse_paint_beige\u200B\u200B_84": -4480831456065509017
+      "Horse_paint_beige\u200B\u200B_85": -7123789483986867494
+      "Horse_paint_beige\u200B\u200B_86": -1987070441163217333
+      "Horse_paint_beige\u200B\u200B_87": -4055296750340652639
+      "Horse_paint_beige\u200B\u200B_88": -8440487467596974003
+      "Horse_paint_beige\u200B\u200B_89": 1563460495382708407
+      "Horse_paint_beige\u200B\u200B_9": 4498795931768371115
+      "Horse_paint_beige\u200B\u200B_90": -2299707517613527828
+      "Horse_paint_beige\u200B\u200B_91": 3286784969184352930
+      "Horse_paint_beige\u200B\u200B_92": -2060854231369454423
+      "Horse_paint_beige\u200B\u200B_93": 8541057876374545842
+      "Horse_paint_beige\u200B\u200B_94": -3333241985916110083
+      "Horse_paint_beige\u200B\u200B_95": 1087716246736396987
+      "Horse_paint_beige\u200B\u200B_96": -7199894146550140697
+      "Horse_paint_beige\u200B\u200B_97": 5953281651617522813
+      "Horse_paint_beige\u200B\u200B_98": 2266588912870410633
+      "Horse_paint_beige\u200B\u200B_99": -1537680173433825661
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

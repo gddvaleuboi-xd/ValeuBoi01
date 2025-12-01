@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: 05573bf1230ace64ca0576b6b40d9a76
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2979395948826658817
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_0
+  - first:
+      213: -569477630965200481
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_1
+  - first:
+      213: 8770956206599542557
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_2
+  - first:
+      213: -7708361646146366071
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_3
+  - first:
+      213: -5314458528526009287
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_4
+  - first:
+      213: -9174629760676324272
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_5
+  - first:
+      213: -5208241656830092149
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_6
+  - first:
+      213: 3013540363299225272
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_7
+  - first:
+      213: 1330427280451497966
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_8
+  - first:
+      213: 7485550624396414903
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_9
+  - first:
+      213: 7736142791245437324
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_10
+  - first:
+      213: -4271733076724350100
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_11
+  - first:
+      213: 380548955415530540
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_12
+  - first:
+      213: -7757037510378573801
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_13
+  - first:
+      213: -6720963516868723125
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_14
+  - first:
+      213: 1666141453981954258
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_15
+  - first:
+      213: -4563026108194447928
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_16
+  - first:
+      213: 8775290589862746186
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_17
+  - first:
+      213: 702639663002195857
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_18
+  - first:
+      213: 6379809429836891450
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_19
+  - first:
+      213: -6641463575363636631
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_20
+  - first:
+      213: -2766004811223455409
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_21
+  - first:
+      213: 4899951209625865719
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_22
+  - first:
+      213: 6733704150269088665
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_23
+  - first:
+      213: 5707129401133019020
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_24
+  - first:
+      213: 341657632726959696
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_25
+  - first:
+      213: 7811808361311939686
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_26
+  - first:
+      213: 2512903477775161839
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_27
+  - first:
+      213: -727690623339789917
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_28
+  - first:
+      213: 7484042117662034802
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_29
+  - first:
+      213: 4724679714159038556
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_30
+  - first:
+      213: -8161038105617843405
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_31
+  - first:
+      213: 6710629383032673912
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_32
+  - first:
+      213: 5790569887392567927
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_33
+  - first:
+      213: 1898097234713487648
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_34
+  - first:
+      213: 2793448052009345706
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_35
+  - first:
+      213: -9104380164213700765
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_36
+  - first:
+      213: 6324614810430974721
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_37
+  - first:
+      213: -2941454044531026978
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_38
+  - first:
+      213: -7198702001502086122
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_39
+  - first:
+      213: 681230744532821216
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_40
+  - first:
+      213: -8257846798022399947
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_41
+  - first:
+      213: -5433182008539936129
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_42
+  - first:
+      213: -8140393119699327092
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_43
+  - first:
+      213: 1705916266600271113
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_44
+  - first:
+      213: -5162848362645463307
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_45
+  - first:
+      213: 5317389244929906892
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_46
+  - first:
+      213: 1504256478175419392
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_47
+  - first:
+      213: 3164906161464444338
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_48
+  - first:
+      213: 3398961389053611358
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_49
+  - first:
+      213: -7100650433985902398
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_50
+  - first:
+      213: -375911820665531072
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_51
+  - first:
+      213: -3611642651369161663
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_52
+  - first:
+      213: 5628575427199363156
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_53
+  - first:
+      213: 6387118454426028881
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_54
+  - first:
+      213: -2283951535818354420
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_55
+  - first:
+      213: -6642477906794278277
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_56
+  - first:
+      213: -4753375194195620701
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_57
+  - first:
+      213: 6309769394711273828
+    second: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 245
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1080d0774d0f85920800000000000000
+      internalID: 2979395948826658817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 245
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99c9c2ac1fc818f0800000000000000
+      internalID: -569477630965200481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 245
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d179fda0332b8b970800000000000000
+      internalID: 8770956206599542557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_3
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 245
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98553396ce5660590800000000000000
+      internalID: -7708361646146366071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_4
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 245
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c79a120204f36b0800000000000000
+      internalID: -5314458528526009287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_5
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 245
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c192987da2da080800000000000000
+      internalID: -9174629760676324272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 245
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c104cbecb98b7b0800000000000000
+      internalID: -5208241656830092149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_7
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 251
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be70c67efe32d920800000000000000
+      internalID: 3013540363299225272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_8
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 262
+        width: 64
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefecca0090a67210800000000000000
+      internalID: 1330427280451497966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_9
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 257
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf0a5bf1a402e760800000000000000
+      internalID: 7485550624396414903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_10
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 245
+        width: 70
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8912eb71ec4c5b60800000000000000
+      internalID: 7736142791245437324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_11
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 245
+        width: 69
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c630f8a3661c7b4c0800000000000000
+      internalID: -4271733076724350100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_12
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 245
+        width: 67
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c403b324bf74500800000000000000
+      internalID: 380548955415530540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_13
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 245
+        width: 71
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710318c9b77795490800000000000000
+      internalID: -7757037510378573801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_14
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 245
+        width: 71
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4efda46a475ab2a0800000000000000
+      internalID: -6720963516868723125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_15
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 245
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0b52623d25f1710800000000000000
+      internalID: 1666141453981954258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_16
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 163
+        width: 74
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd9c383eefdca0c0800000000000000
+      internalID: -4563026108194447928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_17
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 163
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48d8994c4818c970800000000000000
+      internalID: 8775290589862746186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_18
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 163
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197985efc0740c900800000000000000
+      internalID: 702639663002195857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_19
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 163
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a358d10ffd2a98850800000000000000
+      internalID: 6379809429836891450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_20
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 163
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96231c1f018c4d3a0800000000000000
+      internalID: -6641463575363636631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_21
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 163
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f492104774d2d99d0800000000000000
+      internalID: -2766004811223455409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_22
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 163
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdce720aaf100440800000000000000
+      internalID: 4899951209625865719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_23
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 169
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993dc5b7f3ce27d50800000000000000
+      internalID: 6733704150269088665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_24
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 180
+        width: 64
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fa8b1e3fbc33f40800000000000000
+      internalID: 5707129401133019020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_25
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 175
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056cd798ecfcdb400800000000000000
+      internalID: 341657632726959696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_26
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 163
+        width: 70
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cac6dd05e196c60800000000000000
+      internalID: 7811808361311939686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_27
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 163
+        width: 69
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9d1ab2660afd220800000000000000
+      internalID: 2512903477775161839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_28
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 163
+        width: 67
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a10379cb39b6e5f0800000000000000
+      internalID: -727690623339789917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_29
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 163
+        width: 71
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bce4367a8acd760800000000000000
+      internalID: 7484042117662034802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_30
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 163
+        width: 71
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5091f7ea2f619140800000000000000
+      internalID: 4724679714159038556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_31
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 163
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bb83cf41b2ebe80800000000000000
+      internalID: -8161038105617843405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_32
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 81
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87616f29ed1f02d50800000000000000
+      internalID: 6710629383032673912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_33
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 81
+        width: 20
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7729b1102ac3c5050800000000000000
+      internalID: 5790569887392567927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_34
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 84
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029af30e065675a10800000000000000
+      internalID: 1898097234713487648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_35
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 83
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa22686f33254c620800000000000000
+      internalID: 2793448052009345706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_36
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 94
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3670eeb4a7eb6a180800000000000000
+      internalID: -9104380164213700765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_37
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 95
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ba9ec29ab85c750800000000000000
+      internalID: 6324614810430974721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_38
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 104
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed39798812bdd27d0800000000000000
+      internalID: -2941454044531026978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_39
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 108
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c13948ba2191c90800000000000000
+      internalID: -7198702001502086122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_40
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 99
+        width: 20
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e424f9b0c7347900800000000000000
+      internalID: 681230744532821216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_41
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 88
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5382742d61c366d80800000000000000
+      internalID: -8257846798022399947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_42
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 85
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a0fecdfb57994b0800000000000000
+      internalID: -5433182008539936129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_43
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 83
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87a9485693870f80800000000000000
+      internalID: -8140393119699327092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_44
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 83
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d054f5ec1aca710800000000000000
+      internalID: 1705916266600271113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_45
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe5f43a4c0e958b0800000000000000
+      internalID: -5162848362645463307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_46
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8978478592bc940800000000000000
+      internalID: 5317389244929906892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_47
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 3
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cd9b80c4130e410800000000000000
+      internalID: 1504256478175419392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_48
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5888da2610ceb20800000000000000
+      internalID: 3164906161464444338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_49
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d0fc7ff598b2f20800000000000000
+      internalID: 3398961389053611358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_50
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c80c081d0c657d90800000000000000
+      internalID: -7100650433985902398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_51
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 6
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0455c56d03e78caf0800000000000000
+      internalID: -375911820665531072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_52
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 12
+        width: 20
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cbd75d42ed0edc0800000000000000
+      internalID: -3611642651369161663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_53
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 21
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458e5b19787bc1e40800000000000000
+      internalID: 5628575427199363156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_54
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 16
+        width: 20
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bc766d46a93a850800000000000000
+      internalID: 6387118454426028881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_55
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 7
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01d657dd26cd40e0800000000000000
+      internalID: -2283951535818354420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_56
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b729521898d21d3a0800000000000000
+      internalID: -6642477906794278277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_57
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 2
+        width: 20
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac01d1027e980eb0800000000000000
+      internalID: -4753375194195620701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_black_blacksaddled_smallsaddle_jump_58
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 0
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461a56a75ddc09750800000000000000
+      internalID: 6309769394711273828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_0: 2979395948826658817
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_1: -569477630965200481
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_10: 7736142791245437324
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_11: -4271733076724350100
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_12: 380548955415530540
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_13: -7757037510378573801
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_14: -6720963516868723125
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_15: 1666141453981954258
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_16: -4563026108194447928
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_17: 8775290589862746186
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_18: 702639663002195857
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_19: 6379809429836891450
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_2: 8770956206599542557
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_20: -6641463575363636631
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_21: -2766004811223455409
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_22: 4899951209625865719
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_23: 6733704150269088665
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_24: 5707129401133019020
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_25: 341657632726959696
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_26: 7811808361311939686
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_27: 2512903477775161839
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_28: -727690623339789917
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_29: 7484042117662034802
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_3: -7708361646146366071
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_30: 4724679714159038556
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_31: -8161038105617843405
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_32: 6710629383032673912
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_33: 5790569887392567927
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_34: 1898097234713487648
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_35: 2793448052009345706
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_36: -9104380164213700765
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_37: 6324614810430974721
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_38: -2941454044531026978
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_39: -7198702001502086122
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_4: -5314458528526009287
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_40: 681230744532821216
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_41: -8257846798022399947
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_42: -5433182008539936129
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_43: -8140393119699327092
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_44: 1705916266600271113
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_45: -5162848362645463307
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_46: 5317389244929906892
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_47: 1504256478175419392
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_48: 3164906161464444338
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_49: 3398961389053611358
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_5: -9174629760676324272
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_50: -7100650433985902398
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_51: -375911820665531072
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_52: -3611642651369161663
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_53: 5628575427199363156
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_54: 6387118454426028881
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_55: -2283951535818354420
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_56: -6642477906794278277
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_57: -4753375194195620701
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_58: 6309769394711273828
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_6: -5208241656830092149
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_7: 3013540363299225272
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_8: 1330427280451497966
+      Horse_fullcolor_black_blacksaddled_smallsaddle_jump_9: 7485550624396414903
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

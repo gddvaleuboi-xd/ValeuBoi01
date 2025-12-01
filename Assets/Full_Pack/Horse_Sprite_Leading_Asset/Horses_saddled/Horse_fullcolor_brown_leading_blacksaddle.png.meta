@@ -1,0 +1,6084 @@
+fileFormatVersion: 2
+guid: 6fdbedd4ffb949749a06d9d4604d15bb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4619310570870317230
+    second: Horse_fullcolor_brown_leading_blacksaddle_0
+  - first:
+      213: -7011720969086192425
+    second: Horse_fullcolor_brown_leading_blacksaddle_1
+  - first:
+      213: -2293276639361960887
+    second: Horse_fullcolor_brown_leading_blacksaddle_2
+  - first:
+      213: -4883363382569240288
+    second: Horse_fullcolor_brown_leading_blacksaddle_3
+  - first:
+      213: 8849697666693076701
+    second: Horse_fullcolor_brown_leading_blacksaddle_4
+  - first:
+      213: -5828820632615693443
+    second: Horse_fullcolor_brown_leading_blacksaddle_5
+  - first:
+      213: 8005056917734172072
+    second: Horse_fullcolor_brown_leading_blacksaddle_6
+  - first:
+      213: -7630547425013570665
+    second: Horse_fullcolor_brown_leading_blacksaddle_7
+  - first:
+      213: 8849389456404265452
+    second: Horse_fullcolor_brown_leading_blacksaddle_8
+  - first:
+      213: -9207784924111692856
+    second: Horse_fullcolor_brown_leading_blacksaddle_9
+  - first:
+      213: -5922233931942178049
+    second: Horse_fullcolor_brown_leading_blacksaddle_10
+  - first:
+      213: -197781186024566261
+    second: Horse_fullcolor_brown_leading_blacksaddle_11
+  - first:
+      213: -2398402088311593198
+    second: Horse_fullcolor_brown_leading_blacksaddle_12
+  - first:
+      213: -3206631757954797191
+    second: Horse_fullcolor_brown_leading_blacksaddle_13
+  - first:
+      213: -7325366612839112828
+    second: Horse_fullcolor_brown_leading_blacksaddle_14
+  - first:
+      213: -4759698869704266035
+    second: Horse_fullcolor_brown_leading_blacksaddle_15
+  - first:
+      213: -7330796257058844118
+    second: Horse_fullcolor_brown_leading_blacksaddle_16
+  - first:
+      213: 6896275013602182254
+    second: Horse_fullcolor_brown_leading_blacksaddle_17
+  - first:
+      213: 3599550026732113091
+    second: Horse_fullcolor_brown_leading_blacksaddle_18
+  - first:
+      213: -7378240611174965696
+    second: Horse_fullcolor_brown_leading_blacksaddle_19
+  - first:
+      213: -9041295536598480131
+    second: Horse_fullcolor_brown_leading_blacksaddle_20
+  - first:
+      213: 699529281880631562
+    second: Horse_fullcolor_brown_leading_blacksaddle_21
+  - first:
+      213: -4526225170447057218
+    second: Horse_fullcolor_brown_leading_blacksaddle_22
+  - first:
+      213: 6450671635821473596
+    second: Horse_fullcolor_brown_leading_blacksaddle_23
+  - first:
+      213: -3433630328159837684
+    second: Horse_fullcolor_brown_leading_blacksaddle_24
+  - first:
+      213: 5225295586519730151
+    second: Horse_fullcolor_brown_leading_blacksaddle_25
+  - first:
+      213: -5760227770815864877
+    second: Horse_fullcolor_brown_leading_blacksaddle_26
+  - first:
+      213: -2392179113662579019
+    second: Horse_fullcolor_brown_leading_blacksaddle_27
+  - first:
+      213: -8725441728551187145
+    second: Horse_fullcolor_brown_leading_blacksaddle_28
+  - first:
+      213: -623257686228263437
+    second: Horse_fullcolor_brown_leading_blacksaddle_29
+  - first:
+      213: -6390979782247605575
+    second: Horse_fullcolor_brown_leading_blacksaddle_30
+  - first:
+      213: -8525090640276964649
+    second: Horse_fullcolor_brown_leading_blacksaddle_31
+  - first:
+      213: -954195107724062630
+    second: Horse_fullcolor_brown_leading_blacksaddle_32
+  - first:
+      213: 4561480579843670096
+    second: Horse_fullcolor_brown_leading_blacksaddle_33
+  - first:
+      213: 2451741602794313717
+    second: Horse_fullcolor_brown_leading_blacksaddle_34
+  - first:
+      213: 3293332994850348429
+    second: Horse_fullcolor_brown_leading_blacksaddle_35
+  - first:
+      213: -1103927191276971899
+    second: Horse_fullcolor_brown_leading_blacksaddle_36
+  - first:
+      213: 6565433099786371756
+    second: Horse_fullcolor_brown_leading_blacksaddle_37
+  - first:
+      213: 4884959734816553602
+    second: Horse_fullcolor_brown_leading_blacksaddle_38
+  - first:
+      213: 8826828818246991147
+    second: Horse_fullcolor_brown_leading_blacksaddle_39
+  - first:
+      213: 8962531036435374498
+    second: Horse_fullcolor_brown_leading_blacksaddle_40
+  - first:
+      213: 6401404739854186353
+    second: Horse_fullcolor_brown_leading_blacksaddle_41
+  - first:
+      213: -2574229497184249411
+    second: Horse_fullcolor_brown_leading_blacksaddle_42
+  - first:
+      213: -919142358982536553
+    second: Horse_fullcolor_brown_leading_blacksaddle_43
+  - first:
+      213: 5308896389430072265
+    second: Horse_fullcolor_brown_leading_blacksaddle_44
+  - first:
+      213: 4621368783106715759
+    second: Horse_fullcolor_brown_leading_blacksaddle_45
+  - first:
+      213: -4284089970631544138
+    second: Horse_fullcolor_brown_leading_blacksaddle_46
+  - first:
+      213: 7056967606737399669
+    second: Horse_fullcolor_brown_leading_blacksaddle_47
+  - first:
+      213: 6839580958978608624
+    second: Horse_fullcolor_brown_leading_blacksaddle_48
+  - first:
+      213: 7030397868167581138
+    second: Horse_fullcolor_brown_leading_blacksaddle_49
+  - first:
+      213: -1835082551272996574
+    second: Horse_fullcolor_brown_leading_blacksaddle_50
+  - first:
+      213: 815778280889998919
+    second: Horse_fullcolor_brown_leading_blacksaddle_51
+  - first:
+      213: -1333157137461359243
+    second: Horse_fullcolor_brown_leading_blacksaddle_52
+  - first:
+      213: -3621162024889719954
+    second: Horse_fullcolor_brown_leading_blacksaddle_53
+  - first:
+      213: -2201826661162301543
+    second: Horse_fullcolor_brown_leading_blacksaddle_54
+  - first:
+      213: 3032250766895663034
+    second: Horse_fullcolor_brown_leading_blacksaddle_55
+  - first:
+      213: -5292302107978941304
+    second: Horse_fullcolor_brown_leading_blacksaddle_56
+  - first:
+      213: 5079890560087512098
+    second: Horse_fullcolor_brown_leading_blacksaddle_57
+  - first:
+      213: 2483305139739055084
+    second: Horse_fullcolor_brown_leading_blacksaddle_58
+  - first:
+      213: -6539113135483547650
+    second: Horse_fullcolor_brown_leading_blacksaddle_59
+  - first:
+      213: 8316878114716118335
+    second: Horse_fullcolor_brown_leading_blacksaddle_60
+  - first:
+      213: -7653895069139112718
+    second: Horse_fullcolor_brown_leading_blacksaddle_61
+  - first:
+      213: -7280465597542240768
+    second: Horse_fullcolor_brown_leading_blacksaddle_62
+  - first:
+      213: -8063150103432473323
+    second: Horse_fullcolor_brown_leading_blacksaddle_63
+  - first:
+      213: -9203961547303601916
+    second: Horse_fullcolor_brown_leading_blacksaddle_64
+  - first:
+      213: -3600228954524900836
+    second: Horse_fullcolor_brown_leading_blacksaddle_65
+  - first:
+      213: 2859527613407149680
+    second: Horse_fullcolor_brown_leading_blacksaddle_66
+  - first:
+      213: 5827014534906518247
+    second: Horse_fullcolor_brown_leading_blacksaddle_67
+  - first:
+      213: -464357360885207106
+    second: Horse_fullcolor_brown_leading_blacksaddle_68
+  - first:
+      213: -279433343802861608
+    second: Horse_fullcolor_brown_leading_blacksaddle_69
+  - first:
+      213: -8355362716233624604
+    second: Horse_fullcolor_brown_leading_blacksaddle_70
+  - first:
+      213: 3014331200815012486
+    second: Horse_fullcolor_brown_leading_blacksaddle_71
+  - first:
+      213: -1627197579112566912
+    second: Horse_fullcolor_brown_leading_blacksaddle_72
+  - first:
+      213: -7281805692533174002
+    second: Horse_fullcolor_brown_leading_blacksaddle_73
+  - first:
+      213: 1190643386823078096
+    second: Horse_fullcolor_brown_leading_blacksaddle_74
+  - first:
+      213: -8342439565856292334
+    second: Horse_fullcolor_brown_leading_blacksaddle_75
+  - first:
+      213: 8595405377012178767
+    second: Horse_fullcolor_brown_leading_blacksaddle_76
+  - first:
+      213: 1613658799122965261
+    second: Horse_fullcolor_brown_leading_blacksaddle_77
+  - first:
+      213: 7525470060880296576
+    second: Horse_fullcolor_brown_leading_blacksaddle_78
+  - first:
+      213: 4816133955402474150
+    second: Horse_fullcolor_brown_leading_blacksaddle_79
+  - first:
+      213: 5226145455223387599
+    second: Horse_fullcolor_brown_leading_blacksaddle_80
+  - first:
+      213: -7010241797475296578
+    second: Horse_fullcolor_brown_leading_blacksaddle_81
+  - first:
+      213: -7568182086144740885
+    second: Horse_fullcolor_brown_leading_blacksaddle_82
+  - first:
+      213: 4540971280453429091
+    second: Horse_fullcolor_brown_leading_blacksaddle_83
+  - first:
+      213: 5879164388540708588
+    second: Horse_fullcolor_brown_leading_blacksaddle_84
+  - first:
+      213: 3857319932248381442
+    second: Horse_fullcolor_brown_leading_blacksaddle_85
+  - first:
+      213: 9044935168670815823
+    second: Horse_fullcolor_brown_leading_blacksaddle_86
+  - first:
+      213: 537740178917261117
+    second: Horse_fullcolor_brown_leading_blacksaddle_87
+  - first:
+      213: -2421326194540075159
+    second: Horse_fullcolor_brown_leading_blacksaddle_88
+  - first:
+      213: 5446671812762413648
+    second: Horse_fullcolor_brown_leading_blacksaddle_89
+  - first:
+      213: 381272579446418315
+    second: Horse_fullcolor_brown_leading_blacksaddle_90
+  - first:
+      213: -5375649945946862855
+    second: Horse_fullcolor_brown_leading_blacksaddle_91
+  - first:
+      213: -4642008199823227924
+    second: Horse_fullcolor_brown_leading_blacksaddle_92
+  - first:
+      213: -5158031330371467152
+    second: Horse_fullcolor_brown_leading_blacksaddle_93
+  - first:
+      213: -4307030582948697159
+    second: Horse_fullcolor_brown_leading_blacksaddle_94
+  - first:
+      213: -7352789200636340660
+    second: Horse_fullcolor_brown_leading_blacksaddle_95
+  - first:
+      213: -2149169668252157264
+    second: Horse_fullcolor_brown_leading_blacksaddle_96
+  - first:
+      213: 1960733469435934799
+    second: Horse_fullcolor_brown_leading_blacksaddle_97
+  - first:
+      213: 6917369192052560211
+    second: Horse_fullcolor_brown_leading_blacksaddle_98
+  - first:
+      213: 1477461655430047706
+    second: Horse_fullcolor_brown_leading_blacksaddle_99
+  - first:
+      213: 7946338698742815425
+    second: Horse_fullcolor_brown_leading_blacksaddle_100
+  - first:
+      213: -152592414956447892
+    second: Horse_fullcolor_brown_leading_blacksaddle_101
+  - first:
+      213: 7874338815206782947
+    second: Horse_fullcolor_brown_leading_blacksaddle_102
+  - first:
+      213: -6855392171825739890
+    second: Horse_fullcolor_brown_leading_blacksaddle_103
+  - first:
+      213: 8939558672167363265
+    second: Horse_fullcolor_brown_leading_blacksaddle_104
+  - first:
+      213: -2713594074174609177
+    second: Horse_fullcolor_brown_leading_blacksaddle_105
+  - first:
+      213: 8352123961706671662
+    second: Horse_fullcolor_brown_leading_blacksaddle_106
+  - first:
+      213: 3896760026460101604
+    second: Horse_fullcolor_brown_leading_blacksaddle_107
+  - first:
+      213: 2780629195844677861
+    second: Horse_fullcolor_brown_leading_blacksaddle_108
+  - first:
+      213: -2923321644679514308
+    second: Horse_fullcolor_brown_leading_blacksaddle_109
+  - first:
+      213: 7646032940609920761
+    second: Horse_fullcolor_brown_leading_blacksaddle_110
+  - first:
+      213: 7370028352755404268
+    second: Horse_fullcolor_brown_leading_blacksaddle_111
+  - first:
+      213: 4534568723311603189
+    second: Horse_fullcolor_brown_leading_blacksaddle_112
+  - first:
+      213: 8864781725294299550
+    second: Horse_fullcolor_brown_leading_blacksaddle_113
+  - first:
+      213: 9035217925517580053
+    second: Horse_fullcolor_brown_leading_blacksaddle_114
+  - first:
+      213: -2516807401451087533
+    second: Horse_fullcolor_brown_leading_blacksaddle_115
+  - first:
+      213: 3297213095004928414
+    second: Horse_fullcolor_brown_leading_blacksaddle_116
+  - first:
+      213: -668179104437308798
+    second: Horse_fullcolor_brown_leading_blacksaddle_117
+  - first:
+      213: 8412732168335878561
+    second: Horse_fullcolor_brown_leading_blacksaddle_118
+  - first:
+      213: 1997974295315238453
+    second: Horse_fullcolor_brown_leading_blacksaddle_119
+  - first:
+      213: -3607858087879997045
+    second: Horse_fullcolor_brown_leading_blacksaddle_120
+  - first:
+      213: 2953754140632597565
+    second: Horse_fullcolor_brown_leading_blacksaddle_121
+  - first:
+      213: -160464440282930675
+    second: Horse_fullcolor_brown_leading_blacksaddle_122
+  - first:
+      213: 6946428933672257699
+    second: Horse_fullcolor_brown_leading_blacksaddle_123
+  - first:
+      213: 3593727639848560241
+    second: Horse_fullcolor_brown_leading_blacksaddle_124
+  - first:
+      213: 3773639233626101731
+    second: Horse_fullcolor_brown_leading_blacksaddle_125
+  - first:
+      213: 2224628057856717811
+    second: Horse_fullcolor_brown_leading_blacksaddle_126
+  - first:
+      213: -1969237784942068041
+    second: Horse_fullcolor_brown_leading_blacksaddle_127
+  - first:
+      213: 8520210380285003372
+    second: Horse_fullcolor_brown_leading_blacksaddle_128
+  - first:
+      213: -495807356628582078
+    second: Horse_fullcolor_brown_leading_blacksaddle_129
+  - first:
+      213: -2091532425535791898
+    second: Horse_fullcolor_brown_leading_blacksaddle_130
+  - first:
+      213: -8483478334195430682
+    second: Horse_fullcolor_brown_leading_blacksaddle_131
+  - first:
+      213: -2213396845503946458
+    second: Horse_fullcolor_brown_leading_blacksaddle_132
+  - first:
+      213: 6398419923491629803
+    second: Horse_fullcolor_brown_leading_blacksaddle_133
+  - first:
+      213: 3900585683385238983
+    second: Horse_fullcolor_brown_leading_blacksaddle_134
+  - first:
+      213: 6858074896426327310
+    second: Horse_fullcolor_brown_leading_blacksaddle_135
+  - first:
+      213: 8821644742511313484
+    second: Horse_fullcolor_brown_leading_blacksaddle_136
+  - first:
+      213: -6685416833648453679
+    second: Horse_fullcolor_brown_leading_blacksaddle_137
+  - first:
+      213: 8941841202849054085
+    second: Horse_fullcolor_brown_leading_blacksaddle_138
+  - first:
+      213: 2856363078370322771
+    second: Horse_fullcolor_brown_leading_blacksaddle_139
+  - first:
+      213: 229373900511441898
+    second: Horse_fullcolor_brown_leading_blacksaddle_140
+  - first:
+      213: 8252612306094752050
+    second: Horse_fullcolor_brown_leading_blacksaddle_141
+  - first:
+      213: 5807997466670753963
+    second: Horse_fullcolor_brown_leading_blacksaddle_142
+  - first:
+      213: -7918859417349689798
+    second: Horse_fullcolor_brown_leading_blacksaddle_143
+  - first:
+      213: -2738863327863626912
+    second: Horse_fullcolor_brown_leading_blacksaddle_144
+  - first:
+      213: 3653727160571206444
+    second: Horse_fullcolor_brown_leading_blacksaddle_145
+  - first:
+      213: 8337167546639525583
+    second: Horse_fullcolor_brown_leading_blacksaddle_146
+  - first:
+      213: -3845238531670100759
+    second: Horse_fullcolor_brown_leading_blacksaddle_147
+  - first:
+      213: -3855161566806640553
+    second: Horse_fullcolor_brown_leading_blacksaddle_148
+  - first:
+      213: -5381039734835250807
+    second: Horse_fullcolor_brown_leading_blacksaddle_149
+  - first:
+      213: 6812525614138654737
+    second: Horse_fullcolor_brown_leading_blacksaddle_150
+  - first:
+      213: -3100501480744392690
+    second: Horse_fullcolor_brown_leading_blacksaddle_151
+  - first:
+      213: 8868556805240970732
+    second: Horse_fullcolor_brown_leading_blacksaddle_152
+  - first:
+      213: -3356852569787304311
+    second: Horse_fullcolor_brown_leading_blacksaddle_153
+  - first:
+      213: -1352402291566983069
+    second: Horse_fullcolor_brown_leading_blacksaddle_154
+  - first:
+      213: 8971349039392023764
+    second: Horse_fullcolor_brown_leading_blacksaddle_155
+  - first:
+      213: 186106626312707289
+    second: Horse_fullcolor_brown_leading_blacksaddle_156
+  - first:
+      213: -1237732558231291864
+    second: Horse_fullcolor_brown_leading_blacksaddle_157
+  - first:
+      213: -5169473622826172957
+    second: Horse_fullcolor_brown_leading_blacksaddle_158
+  - first:
+      213: 8958383233424855107
+    second: Horse_fullcolor_brown_leading_blacksaddle_159
+  - first:
+      213: 6164504319528319043
+    second: Horse_fullcolor_brown_leading_blacksaddle_160
+  - first:
+      213: 7548859066999596271
+    second: Horse_fullcolor_brown_leading_blacksaddle_161
+  - first:
+      213: 8466670391913444923
+    second: Horse_fullcolor_brown_leading_blacksaddle_162
+  - first:
+      213: 5196294392193150854
+    second: Horse_fullcolor_brown_leading_blacksaddle_163
+  - first:
+      213: 1885909873395546122
+    second: Horse_fullcolor_brown_leading_blacksaddle_164
+  - first:
+      213: 6384603541297738728
+    second: Horse_fullcolor_brown_leading_blacksaddle_165
+  - first:
+      213: 7958273262866209408
+    second: Horse_fullcolor_brown_leading_blacksaddle_166
+  - first:
+      213: 1594175415879206345
+    second: Horse_fullcolor_brown_leading_blacksaddle_167
+  - first:
+      213: 4223545042269851991
+    second: Horse_fullcolor_brown_leading_blacksaddle_168
+  - first:
+      213: -6133276676559465449
+    second: Horse_fullcolor_brown_leading_blacksaddle_169
+  - first:
+      213: 5337291028812833599
+    second: Horse_fullcolor_brown_leading_blacksaddle_170
+  - first:
+      213: -415205031452997188
+    second: Horse_fullcolor_brown_leading_blacksaddle_171
+  - first:
+      213: -3993522011021603876
+    second: Horse_fullcolor_brown_leading_blacksaddle_172
+  - first:
+      213: -1281869222459694552
+    second: Horse_fullcolor_brown_leading_blacksaddle_173
+  - first:
+      213: 4584218064432633440
+    second: Horse_fullcolor_brown_leading_blacksaddle_174
+  - first:
+      213: 4943257267962622706
+    second: Horse_fullcolor_brown_leading_blacksaddle_175
+  - first:
+      213: -5216371471022161406
+    second: Horse_fullcolor_brown_leading_blacksaddle_176
+  - first:
+      213: 1775534722224501205
+    second: Horse_fullcolor_brown_leading_blacksaddle_177
+  - first:
+      213: -8260430388126392220
+    second: Horse_fullcolor_brown_leading_blacksaddle_178
+  - first:
+      213: -2106408861982212501
+    second: Horse_fullcolor_brown_leading_blacksaddle_179
+  - first:
+      213: -2030209847012156988
+    second: Horse_fullcolor_brown_leading_blacksaddle_180
+  - first:
+      213: 6608323551254621147
+    second: Horse_fullcolor_brown_leading_blacksaddle_181
+  - first:
+      213: 1869450711989241989
+    second: Horse_fullcolor_brown_leading_blacksaddle_182
+  - first:
+      213: 5202934875357631590
+    second: Horse_fullcolor_brown_leading_blacksaddle_183
+  - first:
+      213: -1958985829226427577
+    second: Horse_fullcolor_brown_leading_blacksaddle_184
+  - first:
+      213: 1447708326718130531
+    second: Horse_fullcolor_brown_leading_blacksaddle_185
+  - first:
+      213: -8049545277650016570
+    second: Horse_fullcolor_brown_leading_blacksaddle_186
+  - first:
+      213: 3802923311425059466
+    second: Horse_fullcolor_brown_leading_blacksaddle_187
+  - first:
+      213: -8557519964454289922
+    second: Horse_fullcolor_brown_leading_blacksaddle_188
+  - first:
+      213: -2832772568351920792
+    second: Horse_fullcolor_brown_leading_blacksaddle_189
+  - first:
+      213: 1589089572817662345
+    second: Horse_fullcolor_brown_leading_blacksaddle_190
+  - first:
+      213: -388598684305019526
+    second: Horse_fullcolor_brown_leading_blacksaddle_191
+  - first:
+      213: -4497610239219062848
+    second: Horse_fullcolor_brown_leading_blacksaddle_192
+  - first:
+      213: 954041941040849995
+    second: Horse_fullcolor_brown_leading_blacksaddle_193
+  - first:
+      213: -4958442283367652102
+    second: Horse_fullcolor_brown_leading_blacksaddle_194
+  - first:
+      213: 3375292148984749563
+    second: Horse_fullcolor_brown_leading_blacksaddle_195
+  - first:
+      213: -6501785837168979533
+    second: Horse_fullcolor_brown_leading_blacksaddle_196
+  - first:
+      213: -5389856691542034928
+    second: Horse_fullcolor_brown_leading_blacksaddle_197
+  - first:
+      213: -6469725948326536361
+    second: Horse_fullcolor_brown_leading_blacksaddle_198
+  - first:
+      213: 5416858435495483796
+    second: Horse_fullcolor_brown_leading_blacksaddle_199
+  - first:
+      213: 4444195555155186526
+    second: Horse_fullcolor_brown_leading_blacksaddle_200
+  - first:
+      213: -1126048330591886734
+    second: Horse_fullcolor_brown_leading_blacksaddle_201
+  - first:
+      213: 5893271835229408698
+    second: Horse_fullcolor_brown_leading_blacksaddle_202
+  - first:
+      213: -3260516537380865523
+    second: Horse_fullcolor_brown_leading_blacksaddle_203
+  - first:
+      213: -345348169621210677
+    second: Horse_fullcolor_brown_leading_blacksaddle_204
+  - first:
+      213: 4545891565392879312
+    second: Horse_fullcolor_brown_leading_blacksaddle_205
+  - first:
+      213: -2175320266509000553
+    second: Horse_fullcolor_brown_leading_blacksaddle_206
+  - first:
+      213: 7156101976565401317
+    second: Horse_fullcolor_brown_leading_blacksaddle_207
+  - first:
+      213: 4510012366977155089
+    second: Horse_fullcolor_brown_leading_blacksaddle_208
+  - first:
+      213: 1255164944741641324
+    second: Horse_fullcolor_brown_leading_blacksaddle_209
+  - first:
+      213: -3380441583740653184
+    second: Horse_fullcolor_brown_leading_blacksaddle_210
+  - first:
+      213: 4116744457689547521
+    second: Horse_fullcolor_brown_leading_blacksaddle_211
+  - first:
+      213: 4834019659776466656
+    second: Horse_fullcolor_brown_leading_blacksaddle_212
+  - first:
+      213: -8270714612952910675
+    second: Horse_fullcolor_brown_leading_blacksaddle_213
+  - first:
+      213: 6933157368699060774
+    second: Horse_fullcolor_brown_leading_blacksaddle_214
+  - first:
+      213: 5813354525423807893
+    second: Horse_fullcolor_brown_leading_blacksaddle_215
+  - first:
+      213: 1009281013466237355
+    second: Horse_fullcolor_brown_leading_blacksaddle_216
+  - first:
+      213: -8729647570245360743
+    second: Horse_fullcolor_brown_leading_blacksaddle_217
+  - first:
+      213: -2577534992015315164
+    second: Horse_fullcolor_brown_leading_blacksaddle_218
+  - first:
+      213: 9139230155477847652
+    second: Horse_fullcolor_brown_leading_blacksaddle_219
+  - first:
+      213: -8753515682889943908
+    second: Horse_fullcolor_brown_leading_blacksaddle_220
+  - first:
+      213: 1630546846712472963
+    second: Horse_fullcolor_brown_leading_blacksaddle_221
+  - first:
+      213: 1713878616305169224
+    second: Horse_fullcolor_brown_leading_blacksaddle_222
+  - first:
+      213: 216769783192636341
+    second: Horse_fullcolor_brown_leading_blacksaddle_223
+  - first:
+      213: -7457699880594845893
+    second: Horse_fullcolor_brown_leading_blacksaddle_224
+  - first:
+      213: 4608563962494856083
+    second: Horse_fullcolor_brown_leading_blacksaddle_225
+  - first:
+      213: -485701196172157783
+    second: Horse_fullcolor_brown_leading_blacksaddle_226
+  - first:
+      213: 1471232196439749541
+    second: Horse_fullcolor_brown_leading_blacksaddle_227
+  - first:
+      213: -1732159799646990897
+    second: Horse_fullcolor_brown_leading_blacksaddle_228
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0aee37d761b1040800000000000000
+      internalID: 4619310570870317230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4b575adec51be90800000000000000
+      internalID: -7011720969086192425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_2
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944f02bfb05ac20e0800000000000000
+      internalID: -2293276639361960887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_3
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0297fc070eeca3cb0800000000000000
+      internalID: -4883363382569240288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_4
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 2416
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd618d0e32170da70800000000000000
+      internalID: 8849697666693076701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_5
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 2416
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73597d548edb1fa0800000000000000
+      internalID: -5828820632615693443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_6
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 2416
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a52454aadca71f60800000000000000
+      internalID: 8005056917734172072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_7
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 2416
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7936b4a9b89da1690800000000000000
+      internalID: -7630547425013570665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_8
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 2416
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9301413d85fca70800000000000000
+      internalID: 8849389456404265452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_9
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 2416
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb102e7560673080800000000000000
+      internalID: -9207784924111692856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_10
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff252d1cd9fffcda0800000000000000
+      internalID: -5922233931942178049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_11
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2320
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0210c72f07514df0800000000000000
+      internalID: -197781186024566261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_12
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 2320
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217e1a9020a27bed0800000000000000
+      internalID: -2398402088311593198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_13
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 2320
+        width: 76
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9713e95d761cf73d0800000000000000
+      internalID: -3206631757954797191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_14
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 2320
+        width: 75
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fd73880e1175a90800000000000000
+      internalID: -7325366612839112828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_15
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 2320
+        width: 75
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcee271981722fdb0800000000000000
+      internalID: -4759698869704266035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_16
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 2320
+        width: 75
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a229e39f4a7c34a90800000000000000
+      internalID: -7330796257058844118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_17
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 2320
+        width: 76
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64092b369d74bf50800000000000000
+      internalID: 6896275013602182254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_18
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 2320
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc8d969dab24f130800000000000000
+      internalID: 3599550026732113091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_19
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2224
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e1e8771493b9990800000000000000
+      internalID: -7378240611174965696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_20
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2224
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa09bfbc9dd68280800000000000000
+      internalID: -9041295536598480131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_21
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2224
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09aa74fc2a35b900800000000000000
+      internalID: 699529281880631562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_22
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2224
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe321e303e9f21c0800000000000000
+      internalID: -4526225170447057218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_23
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fa3d7fca3658950800000000000000
+      internalID: 6450671635821473596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_24
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c026600a86b4950d0800000000000000
+      internalID: -3433630328159837684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_25
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7cce0b6aaf38840800000000000000
+      internalID: 5225295586519730151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_26
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df1e278c5f8f00b0800000000000000
+      internalID: -5760227770815864877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_27
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be780b35c54dced0800000000000000
+      internalID: -2392179113662579019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_28
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d065d2af009e680800000000000000
+      internalID: -8725441728551187145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_29
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2261
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd15d0cf6eb957f0800000000000000
+      internalID: -623257686228263437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_30
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 2224
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba9d68bfbdae47a0800000000000000
+      internalID: -6390979782247605575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_31
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 2224
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dab8440b3bc0b980800000000000000
+      internalID: -8525090640276964649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_32
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 2224
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5011b5ea9402c2f0800000000000000
+      internalID: -954195107724062630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_33
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 2224
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050cc6b6b62ad4f30800000000000000
+      internalID: 4561480579843670096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_34
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f71a937ff5560220800000000000000
+      internalID: 2451741602794313717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_35
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 2166
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8dd025f8e444bd20800000000000000
+      internalID: 3293332994850348429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_36
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5889a0281101ea0f0800000000000000
+      internalID: -1103927191276971899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_37
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 2167
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2cb5d7e9a1d1b50800000000000000
+      internalID: 6565433099786371756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_38
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2128
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ab3d74ffcdac340800000000000000
+      internalID: 4884959734816553602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_39
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2128
+        width: 73
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2dfacc2b023f7a70800000000000000
+      internalID: 8826828818246991147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_40
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1e42bfd7e416c70800000000000000
+      internalID: 8962531036435374498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_41
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177b28ed1bb56d850800000000000000
+      internalID: 6401404739854186353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_42
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 2128
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9100249ef764cd0800000000000000
+      internalID: -2574229497184249411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_43
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2128
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792d4d2f4ec8e33f0800000000000000
+      internalID: -919142358982536553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_44
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 2128
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c35551732dfca940800000000000000
+      internalID: 5308896389430072265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_45
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 2128
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60b7255c66622040800000000000000
+      internalID: 4621368783106715759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_46
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 2128
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b271baaedadb84c0800000000000000
+      internalID: -4284089970631544138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_47
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 2128
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f650f16a26fe160800000000000000
+      internalID: 7056967606737399669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_48
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2032
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd027005a21bee50800000000000000
+      internalID: 6839580958978608624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_49
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2032
+        width: 79
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddcac9cc9df09160800000000000000
+      internalID: 7030397868167581138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_50
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2032
+        width: 81
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2210bdd642a7886e0800000000000000
+      internalID: -1835082551272996574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_51
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 2032
+        width: 84
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e5de7360a325b00800000000000000
+      internalID: 815778280889998919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_52
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 2032
+        width: 83
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57dc6d795acaf7de0800000000000000
+      internalID: -1333157137461359243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_53
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 2032
+        width: 83
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e636058f25c0fbdc0800000000000000
+      internalID: -3621162024889719954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_54
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 2032
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997cf64415a8171e0800000000000000
+      internalID: -2201826661162301543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_55
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2032
+        width: 79
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7c8b6c108b41a20800000000000000
+      internalID: 3032250766895663034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_56
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 2032
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c3dd9c547fd86b0800000000000000
+      internalID: -5292302107978941304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_57
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1936
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22450ebcc856f7640800000000000000
+      internalID: 5079890560087512098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_58
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1931
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce35c031ed8767220800000000000000
+      internalID: 2483305139739055084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_59
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1936
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff896dbf376045a0800000000000000
+      internalID: -6539113135483547650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_60
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1931
+        width: 76
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3defd3a49c7b6370800000000000000
+      internalID: 8316878114716118335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_61
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1840
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc69d79cf6e7c590800000000000000
+      internalID: -7653895069139112718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_62
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1840
+        width: 91
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00eea03dc1796fa90800000000000000
+      internalID: -7280465597542240768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_63
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1840
+        width: 89
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515d04a83bfe91090800000000000000
+      internalID: -8063150103432473323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_64
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1840
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4093d96ccb5f44080800000000000000
+      internalID: -9203961547303601916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_65
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1840
+        width: 89
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12a77737da690ec0800000000000000
+      internalID: -3600228954524900836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_66
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1840
+        width: 88
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ebd86c6351fa720800000000000000
+      internalID: 2859527613407149680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_67
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1840
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea142eb8d6bdd050800000000000000
+      internalID: 5827014534906518247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_68
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1840
+        width: 91
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf6997c0754e89f0800000000000000
+      internalID: -464357360885207106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_69
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1746
+        width: 91
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d71b34bad04f1cf0800000000000000
+      internalID: -279433343802861608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_70
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1739
+        width: 91
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e31a51d0e9cb0c80800000000000000
+      internalID: -8355362716233624604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a94fba14e05d920800000000000000
+      internalID: 3014331200815012486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_72
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fae9d4c680b69e0800000000000000
+      internalID: -1627197579112566912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_73
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e019425ad44d1fa90800000000000000
+      internalID: -7281805692533174002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_74
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0f1cd1ad3068010800000000000000
+      internalID: 1190643386823078096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_75
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1648
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212c8fc3a63b93c80800000000000000
+      internalID: -8342439565856292334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_76
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1648
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f1b4566a3094770800000000000000
+      internalID: 8595405377012178767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_77
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1648
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d036866d02ed46610800000000000000
+      internalID: 1613658799122965261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_78
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1648
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a7b921627df6860800000000000000
+      internalID: 7525470060880296576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_79
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1648
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a22672c05856d240800000000000000
+      internalID: 4816133955402474150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_80
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1648
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5bc1b2a9ff68840800000000000000
+      internalID: 5226145455223387599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_81
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba93ef1a3e96be90800000000000000
+      internalID: -7010241797475296578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1552
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be13ed79d7a68f690800000000000000
+      internalID: -7568182086144740885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_83
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1552
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3676daa0255c40f30800000000000000
+      internalID: 4540971280453429091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_84
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1552
+        width: 75
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6781bbcdcf69150800000000000000
+      internalID: 5879164388540708588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_85
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1552
+        width: 75
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208d2ba9a04f78530800000000000000
+      internalID: 3857319932248381442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_86
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1552
+        width: 75
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46df012d90168d70800000000000000
+      internalID: 9044935168670815823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_87
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1552
+        width: 75
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f71d9f7df667700800000000000000
+      internalID: 537740178917261117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_88
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1552
+        width: 76
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9672711a7a8b56ed0800000000000000
+      internalID: -2421326194540075159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_89
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1552
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a26dfe727769b40800000000000000
+      internalID: 5446671812762413648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_90
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1456
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b2084146d8a4500800000000000000
+      internalID: 381272579446418315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_91
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1456
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa4df60bdad565b0800000000000000
+      internalID: -5375649945946862855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_92
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1456
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3061df226449fb0800000000000000
+      internalID: -4642008199823227924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_93
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1456
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0788fdc55ddfa68b0800000000000000
+      internalID: -5158031330371467152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_94
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb6992218a5a34c0800000000000000
+      internalID: -4307030582948697159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_95
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c461eb3cd25a5f990800000000000000
+      internalID: -7352789200636340660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_96
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba39c1d29d9c22e0800000000000000
+      internalID: -2149169668252157264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_97
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48b2f8b3bce53b10800000000000000
+      internalID: 1960733469435934799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_98
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351168061ae6fff50800000000000000
+      internalID: 6917369192052560211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_99
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad72b253c8ff08410800000000000000
+      internalID: 1477461655430047706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_100
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 1493
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca518be1f0174e60800000000000000
+      internalID: 7946338698742815425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_101
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1456
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c671a1fc102e1edf0800000000000000
+      internalID: -152592414956447892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_102
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1456
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e77871be65474d60800000000000000
+      internalID: 7874338815206782947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_103
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1456
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8745522421ccd0a0800000000000000
+      internalID: -6855392171825739890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_104
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1456
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c26c4f9f31bf0c70800000000000000
+      internalID: 8939558672167363265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_105
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8a7381190675ad0800000000000000
+      internalID: -2713594074174609177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_106
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1398
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2eed81ed74b8e370800000000000000
+      internalID: 8352123961706671662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_107
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb98102992141630800000000000000
+      internalID: 3896760026460101604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_108
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1399
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0f66e6587c69620800000000000000
+      internalID: 2780629195844677861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_109
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1360
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37baacd3764e67d0800000000000000
+      internalID: -2923321644679514308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_110
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1360
+        width: 73
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe5df5f27a2c1a60800000000000000
+      internalID: 7646032940609920761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_111
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced0b8e1db9974660800000000000000
+      internalID: 7370028352755404268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_112
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fda59a8a360eee30800000000000000
+      internalID: 4534568723311603189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_113
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1360
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e998a83f208060b70800000000000000
+      internalID: 8864781725294299550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_114
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1360
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51797b625da836d70800000000000000
+      internalID: 9035217925517580053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_115
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1360
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3591f64c001821dd0800000000000000
+      internalID: -2516807401451087533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_116
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1360
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99f88c27dd02cd20800000000000000
+      internalID: 3297213095004928414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_117
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1360
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282fca905a62ab6f0800000000000000
+      internalID: -668179104437308798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_118
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1360
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a96924a55700c470800000000000000
+      internalID: 8412732168335878561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_119
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1264
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e40ae290b3abb10800000000000000
+      internalID: 1997974295315238453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_120
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1264
+        width: 79
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8984ef2f205eedc0800000000000000
+      internalID: -3607858087879997045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_121
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1264
+        width: 81
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34ce32cdb7ddf820800000000000000
+      internalID: 2953754140632597565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_122
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1264
+        width: 84
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02aad5117ae5cdf0800000000000000
+      internalID: -160464440282930675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_123
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1264
+        width: 83
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8c709bf4ca66060800000000000000
+      internalID: 6946428933672257699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_124
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1264
+        width: 85
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1762da08f3c7fd130800000000000000
+      internalID: 3593727639848560241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_125
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1264
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7d2cea3e8ae5430800000000000000
+      internalID: 3773639233626101731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_126
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1264
+        width: 79
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3bae99e677fde10800000000000000
+      internalID: 2224628057856717811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_127
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1264
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be30460bacdba4e0800000000000000
+      internalID: -1969237784942068041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_128
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1168
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66cb78e23edd3670800000000000000
+      internalID: 8520210380285003372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_129
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1163
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241c02706d98e19f0800000000000000
+      internalID: -495807356628582078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_130
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1168
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec5ab3275269f2e0800000000000000
+      internalID: -2091532425535791898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_131
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1163
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea0f860761a44a80800000000000000
+      internalID: -8483478334195430682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1072
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62164cccb4f6841e0800000000000000
+      internalID: -2213396845503946458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_133
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1072
+        width: 91
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea20872501cbc850800000000000000
+      internalID: 6398419923491629803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_134
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1072
+        width: 89
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5c62a430aa12630800000000000000
+      internalID: 3900585683385238983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_135
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1072
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0dd38c58c6cc2f50800000000000000
+      internalID: 6858074896426327310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_136
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1072
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42441c7727cc6a70800000000000000
+      internalID: 8821644742511313484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_137
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1072
+        width: 88
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d797f68fc0a833a0800000000000000
+      internalID: -6685416833648453679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_138
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1072
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58df4c5b23dc71c70800000000000000
+      internalID: 8941841202849054085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_139
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1072
+        width: 91
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359edcb0617d3a720800000000000000
+      internalID: 2856363078370322771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_140
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 978
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3fab4e856ee2300800000000000000
+      internalID: 229373900511441898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_141
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 971
+        width: 91
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2318bcd0b2b278270800000000000000
+      internalID: 8252612306094752050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_142
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba867418ce62a9050800000000000000
+      internalID: 5807997466670753963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_143
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e6d9ad05f8a1290800000000000000
+      internalID: -7918859417349689798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_144
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063285e705a9df9d0800000000000000
+      internalID: -2738863327863626912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_145
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b1b088e75a4b230800000000000000
+      internalID: 3653727160571206444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_146
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc62d5226b193b370800000000000000
+      internalID: 8337167546639525583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_147
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4b82bade7f2aac0800000000000000
+      internalID: -3845238531670100759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_148
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75870c20bf6bf7ac0800000000000000
+      internalID: -3855161566806640553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_149
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 772
+        width: 20
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989f1e20fd4b255b0800000000000000
+      internalID: -5381039734835250807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_150
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 772
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1100cf5a3f3fa8e50800000000000000
+      internalID: 6812525614138654737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_151
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 772
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0868a6945ec8f4d0800000000000000
+      internalID: -3100501480744392690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_152
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 772
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedd2ce3d61731b70800000000000000
+      internalID: 8868556805240970732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_153
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 772
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98678768f501a61d0800000000000000
+      internalID: -3356852569787304311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_154
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 806
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368c9b9f74d4b3de0800000000000000
+      internalID: -1352402291566983069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_155
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4e0094b62a08c70800000000000000
+      internalID: 8971349039392023764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_156
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 811
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc17b79dfe259200800000000000000
+      internalID: 186106626312707289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_157
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 807
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82830bbcbc0b2dee0800000000000000
+      internalID: -1237732558231291864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_158
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edb1bb01275248b0800000000000000
+      internalID: -5169473622826172957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_159
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 812
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3409a165612925c70800000000000000
+      internalID: 8958383233424855107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_160
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 804
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348b8d58408bc8550800000000000000
+      internalID: 6164504319528319043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_161
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 805
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe46ffb635fe2c860800000000000000
+      internalID: 7548859066999596271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_162
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 676
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b367154fcd7af7570800000000000000
+      internalID: 8466670391913444923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_163
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 717
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68fe603f732fc1840800000000000000
+      internalID: 5196294392193150854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_164
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 676
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08b422b9091c2a10800000000000000
+      internalID: 1885909873395546122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_165
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 718
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3b0cef71baa9850800000000000000
+      internalID: 6384603541297738728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_166
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 676
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a11aa2e57717e60800000000000000
+      internalID: 7958273262866209408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_167
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 676
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5042d2816af1610800000000000000
+      internalID: 1594175415879206345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_168
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 676
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7515b51b6db0d9a30800000000000000
+      internalID: 4223545042269851991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_169
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 676
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7141c70bb5932eaa0800000000000000
+      internalID: -6133276676559465449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_170
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 676
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33a44b99edd11a40800000000000000
+      internalID: 5337291028812833599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_171
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 575
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb90a474935ec3af0800000000000000
+      internalID: -415205031452997188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_172
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb8a5ab3e82498c0800000000000000
+      internalID: -3993522011021603876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_173
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822a8cadbb2e53ee0800000000000000
+      internalID: -1281869222459694552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_174
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0669f679a0a6e9f30800000000000000
+      internalID: 4584218064432633440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_175
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 575
+        width: 20
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2b7427b4af99440800000000000000
+      internalID: 4943257267962622706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_176
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2020e3dd8c9bb97b0800000000000000
+      internalID: -5216371471022161406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_177
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 575
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d130943c67f3a810800000000000000
+      internalID: 1775534722224501205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_178
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 575
+        width: 20
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46062efd35e0d5d80800000000000000
+      internalID: -8260430388126392220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_179
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 479
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6eb0dddc4884c2e0800000000000000
+      internalID: -2106408861982212501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_180
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 400
+        width: 20
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9175196ee33d3e0800000000000000
+      internalID: -2030209847012156988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_181
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 480
+        width: 21
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb2169e14b75bb50800000000000000
+      internalID: 6608323551254621147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_182
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 479
+        width: 20
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588483d848f91f910800000000000000
+      internalID: 1869450711989241989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_183
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 479
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664de2be3b9843840800000000000000
+      internalID: 5202934875357631590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_184
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 479
+        width: 21
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b4fe874c840d4e0800000000000000
+      internalID: -1958985829226427577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_185
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 480
+        width: 21
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369c8688d0b471410800000000000000
+      internalID: 1447708326718130531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_186
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 479
+        width: 20
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c66f32e7354a4090800000000000000
+      internalID: -8049545277650016570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_187
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 479
+        width: 20
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8afa8d5a92b6c430800000000000000
+      internalID: 3802923311425059466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_188
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd73689ee49d3980800000000000000
+      internalID: -8557519964454289922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_189
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86da9e59b58ffa8d0800000000000000
+      internalID: -2832772568351920792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_190
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981f2101c849d0610800000000000000
+      internalID: 1589089572817662345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_191
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7da0d53e8b6b9af0800000000000000
+      internalID: -388598684305019526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_192
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 304
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7203911574591c0800000000000000
+      internalID: -4497610239219062848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_193
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 304
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44609437107d3d00800000000000000
+      internalID: 954041941040849995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_194
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 304
+        width: 24
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af42894a303103bb0800000000000000
+      internalID: -4958442283367652102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_195
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 304
+        width: 24
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd9661935277de20800000000000000
+      internalID: 3375292148984749563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_196
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 356
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b190e1aa3405c5a0800000000000000
+      internalID: -6501785837168979533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_197
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016ff5e45e16335b0800000000000000
+      internalID: -5389856691542034928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_198
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 361
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b9edf278ae636a0800000000000000
+      internalID: -6469725948326536361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_199
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 357
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499594e1c0c8c2b40800000000000000
+      internalID: 5416858435495483796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_200
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e531561af44fcad30800000000000000
+      internalID: 4444195555155186526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_201
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 362
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272262762097f50f0800000000000000
+      internalID: -1126048330591886734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_202
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 354
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdc9af928b19c150800000000000000
+      internalID: 5893271835229408698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_203
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 355
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a7025fb7150c2d0800000000000000
+      internalID: -3260516537380865523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_204
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 208
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc975e16ba3153bf0800000000000000
+      internalID: -345348169621210677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_205
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 267
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dedfa62b40461f30800000000000000
+      internalID: 4545891565392879312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_206
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 208
+        width: 26
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790e5023eb5bfc1e0800000000000000
+      internalID: -2175320266509000553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_207
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 268
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6c6a145d49f4360800000000000000
+      internalID: 7156101976565401317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_208
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 208
+        width: 24
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110ca4a4a58c69e30800000000000000
+      internalID: 4510012366977155089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_209
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 208
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c29d9fddd3b6110800000000000000
+      internalID: 1255164944741641324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_210
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 208
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081fd293a424611d0800000000000000
+      internalID: -3380441583740653184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_211
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 208
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103c4a7d54d912930800000000000000
+      internalID: 4116744457689547521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_212
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 208
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee1b32d443e51340800000000000000
+      internalID: 4834019659776466656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_213
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 113
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da43f4031e4883d80800000000000000
+      internalID: -8270714612952910675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_214
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 113
+        width: 20
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6228035b4e5873060800000000000000
+      internalID: 6933157368699060774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_215
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 113
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59dab41f32f2da050800000000000000
+      internalID: 5813354525423807893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_216
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 112
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9833efbbfa10e00800000000000000
+      internalID: 1009281013466237355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_217
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 113
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9936c2959cf0ad680800000000000000
+      internalID: -8729647570245360743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_218
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 115
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fa9c4c491ca3cd0800000000000000
+      internalID: -2577534992015315164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_219
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 115
+        width: 20
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e8bc9976115de70800000000000000
+      internalID: 9139230155477847652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_220
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 113
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94b8815dd3458680800000000000000
+      internalID: -8753515682889943908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_221
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 16
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3852ee3d7bdd0a610800000000000000
+      internalID: 1630546846712472963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_222
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 18
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843f101658be8c710800000000000000
+      internalID: 1713878616305169224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_223
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 20
+        width: 20
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb4c3528fe120300800000000000000
+      internalID: 216769783192636341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_224
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 18
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fcbaf987de08890800000000000000
+      internalID: -7457699880594845893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_225
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 16
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b2c25b188e4ff30800000000000000
+      internalID: 4608563962494856083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_226
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 18
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac1d2fd5517249f0800000000000000
+      internalID: -485701196172157783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_227
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 20
+        width: 20
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3b8e243edda6410800000000000000
+      internalID: 1471232196439749541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_fullcolor_brown_leading_blacksaddle_228
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 18
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd44dfe6d126f7e0800000000000000
+      internalID: -1732159799646990897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Horse_fullcolor_brown_leading_blacksaddle_0: 4619310570870317230
+      Horse_fullcolor_brown_leading_blacksaddle_1: -7011720969086192425
+      Horse_fullcolor_brown_leading_blacksaddle_10: -5922233931942178049
+      Horse_fullcolor_brown_leading_blacksaddle_100: 7946338698742815425
+      Horse_fullcolor_brown_leading_blacksaddle_101: -152592414956447892
+      Horse_fullcolor_brown_leading_blacksaddle_102: 7874338815206782947
+      Horse_fullcolor_brown_leading_blacksaddle_103: -6855392171825739890
+      Horse_fullcolor_brown_leading_blacksaddle_104: 8939558672167363265
+      Horse_fullcolor_brown_leading_blacksaddle_105: -2713594074174609177
+      Horse_fullcolor_brown_leading_blacksaddle_106: 8352123961706671662
+      Horse_fullcolor_brown_leading_blacksaddle_107: 3896760026460101604
+      Horse_fullcolor_brown_leading_blacksaddle_108: 2780629195844677861
+      Horse_fullcolor_brown_leading_blacksaddle_109: -2923321644679514308
+      Horse_fullcolor_brown_leading_blacksaddle_11: -197781186024566261
+      Horse_fullcolor_brown_leading_blacksaddle_110: 7646032940609920761
+      Horse_fullcolor_brown_leading_blacksaddle_111: 7370028352755404268
+      Horse_fullcolor_brown_leading_blacksaddle_112: 4534568723311603189
+      Horse_fullcolor_brown_leading_blacksaddle_113: 8864781725294299550
+      Horse_fullcolor_brown_leading_blacksaddle_114: 9035217925517580053
+      Horse_fullcolor_brown_leading_blacksaddle_115: -2516807401451087533
+      Horse_fullcolor_brown_leading_blacksaddle_116: 3297213095004928414
+      Horse_fullcolor_brown_leading_blacksaddle_117: -668179104437308798
+      Horse_fullcolor_brown_leading_blacksaddle_118: 8412732168335878561
+      Horse_fullcolor_brown_leading_blacksaddle_119: 1997974295315238453
+      Horse_fullcolor_brown_leading_blacksaddle_12: -2398402088311593198
+      Horse_fullcolor_brown_leading_blacksaddle_120: -3607858087879997045
+      Horse_fullcolor_brown_leading_blacksaddle_121: 2953754140632597565
+      Horse_fullcolor_brown_leading_blacksaddle_122: -160464440282930675
+      Horse_fullcolor_brown_leading_blacksaddle_123: 6946428933672257699
+      Horse_fullcolor_brown_leading_blacksaddle_124: 3593727639848560241
+      Horse_fullcolor_brown_leading_blacksaddle_125: 3773639233626101731
+      Horse_fullcolor_brown_leading_blacksaddle_126: 2224628057856717811
+      Horse_fullcolor_brown_leading_blacksaddle_127: -1969237784942068041
+      Horse_fullcolor_brown_leading_blacksaddle_128: 8520210380285003372
+      Horse_fullcolor_brown_leading_blacksaddle_129: -495807356628582078
+      Horse_fullcolor_brown_leading_blacksaddle_13: -3206631757954797191
+      Horse_fullcolor_brown_leading_blacksaddle_130: -2091532425535791898
+      Horse_fullcolor_brown_leading_blacksaddle_131: -8483478334195430682
+      Horse_fullcolor_brown_leading_blacksaddle_132: -2213396845503946458
+      Horse_fullcolor_brown_leading_blacksaddle_133: 6398419923491629803
+      Horse_fullcolor_brown_leading_blacksaddle_134: 3900585683385238983
+      Horse_fullcolor_brown_leading_blacksaddle_135: 6858074896426327310
+      Horse_fullcolor_brown_leading_blacksaddle_136: 8821644742511313484
+      Horse_fullcolor_brown_leading_blacksaddle_137: -6685416833648453679
+      Horse_fullcolor_brown_leading_blacksaddle_138: 8941841202849054085
+      Horse_fullcolor_brown_leading_blacksaddle_139: 2856363078370322771
+      Horse_fullcolor_brown_leading_blacksaddle_14: -7325366612839112828
+      Horse_fullcolor_brown_leading_blacksaddle_140: 229373900511441898
+      Horse_fullcolor_brown_leading_blacksaddle_141: 8252612306094752050
+      Horse_fullcolor_brown_leading_blacksaddle_142: 5807997466670753963
+      Horse_fullcolor_brown_leading_blacksaddle_143: -7918859417349689798
+      Horse_fullcolor_brown_leading_blacksaddle_144: -2738863327863626912
+      Horse_fullcolor_brown_leading_blacksaddle_145: 3653727160571206444
+      Horse_fullcolor_brown_leading_blacksaddle_146: 8337167546639525583
+      Horse_fullcolor_brown_leading_blacksaddle_147: -3845238531670100759
+      Horse_fullcolor_brown_leading_blacksaddle_148: -3855161566806640553
+      Horse_fullcolor_brown_leading_blacksaddle_149: -5381039734835250807
+      Horse_fullcolor_brown_leading_blacksaddle_15: -4759698869704266035
+      Horse_fullcolor_brown_leading_blacksaddle_150: 6812525614138654737
+      Horse_fullcolor_brown_leading_blacksaddle_151: -3100501480744392690
+      Horse_fullcolor_brown_leading_blacksaddle_152: 8868556805240970732
+      Horse_fullcolor_brown_leading_blacksaddle_153: -3356852569787304311
+      Horse_fullcolor_brown_leading_blacksaddle_154: -1352402291566983069
+      Horse_fullcolor_brown_leading_blacksaddle_155: 8971349039392023764
+      Horse_fullcolor_brown_leading_blacksaddle_156: 186106626312707289
+      Horse_fullcolor_brown_leading_blacksaddle_157: -1237732558231291864
+      Horse_fullcolor_brown_leading_blacksaddle_158: -5169473622826172957
+      Horse_fullcolor_brown_leading_blacksaddle_159: 8958383233424855107
+      Horse_fullcolor_brown_leading_blacksaddle_16: -7330796257058844118
+      Horse_fullcolor_brown_leading_blacksaddle_160: 6164504319528319043
+      Horse_fullcolor_brown_leading_blacksaddle_161: 7548859066999596271
+      Horse_fullcolor_brown_leading_blacksaddle_162: 8466670391913444923
+      Horse_fullcolor_brown_leading_blacksaddle_163: 5196294392193150854
+      Horse_fullcolor_brown_leading_blacksaddle_164: 1885909873395546122
+      Horse_fullcolor_brown_leading_blacksaddle_165: 6384603541297738728
+      Horse_fullcolor_brown_leading_blacksaddle_166: 7958273262866209408
+      Horse_fullcolor_brown_leading_blacksaddle_167: 1594175415879206345
+      Horse_fullcolor_brown_leading_blacksaddle_168: 4223545042269851991
+      Horse_fullcolor_brown_leading_blacksaddle_169: -6133276676559465449
+      Horse_fullcolor_brown_leading_blacksaddle_17: 6896275013602182254
+      Horse_fullcolor_brown_leading_blacksaddle_170: 5337291028812833599
+      Horse_fullcolor_brown_leading_blacksaddle_171: -415205031452997188
+      Horse_fullcolor_brown_leading_blacksaddle_172: -3993522011021603876
+      Horse_fullcolor_brown_leading_blacksaddle_173: -1281869222459694552
+      Horse_fullcolor_brown_leading_blacksaddle_174: 4584218064432633440
+      Horse_fullcolor_brown_leading_blacksaddle_175: 4943257267962622706
+      Horse_fullcolor_brown_leading_blacksaddle_176: -5216371471022161406
+      Horse_fullcolor_brown_leading_blacksaddle_177: 1775534722224501205
+      Horse_fullcolor_brown_leading_blacksaddle_178: -8260430388126392220
+      Horse_fullcolor_brown_leading_blacksaddle_179: -2106408861982212501
+      Horse_fullcolor_brown_leading_blacksaddle_18: 3599550026732113091
+      Horse_fullcolor_brown_leading_blacksaddle_180: -2030209847012156988
+      Horse_fullcolor_brown_leading_blacksaddle_181: 6608323551254621147
+      Horse_fullcolor_brown_leading_blacksaddle_182: 1869450711989241989
+      Horse_fullcolor_brown_leading_blacksaddle_183: 5202934875357631590
+      Horse_fullcolor_brown_leading_blacksaddle_184: -1958985829226427577
+      Horse_fullcolor_brown_leading_blacksaddle_185: 1447708326718130531
+      Horse_fullcolor_brown_leading_blacksaddle_186: -8049545277650016570
+      Horse_fullcolor_brown_leading_blacksaddle_187: 3802923311425059466
+      Horse_fullcolor_brown_leading_blacksaddle_188: -8557519964454289922
+      Horse_fullcolor_brown_leading_blacksaddle_189: -2832772568351920792
+      Horse_fullcolor_brown_leading_blacksaddle_19: -7378240611174965696
+      Horse_fullcolor_brown_leading_blacksaddle_190: 1589089572817662345
+      Horse_fullcolor_brown_leading_blacksaddle_191: -388598684305019526
+      Horse_fullcolor_brown_leading_blacksaddle_192: -4497610239219062848
+      Horse_fullcolor_brown_leading_blacksaddle_193: 954041941040849995
+      Horse_fullcolor_brown_leading_blacksaddle_194: -4958442283367652102
+      Horse_fullcolor_brown_leading_blacksaddle_195: 3375292148984749563
+      Horse_fullcolor_brown_leading_blacksaddle_196: -6501785837168979533
+      Horse_fullcolor_brown_leading_blacksaddle_197: -5389856691542034928
+      Horse_fullcolor_brown_leading_blacksaddle_198: -6469725948326536361
+      Horse_fullcolor_brown_leading_blacksaddle_199: 5416858435495483796
+      Horse_fullcolor_brown_leading_blacksaddle_2: -2293276639361960887
+      Horse_fullcolor_brown_leading_blacksaddle_20: -9041295536598480131
+      Horse_fullcolor_brown_leading_blacksaddle_200: 4444195555155186526
+      Horse_fullcolor_brown_leading_blacksaddle_201: -1126048330591886734
+      Horse_fullcolor_brown_leading_blacksaddle_202: 5893271835229408698
+      Horse_fullcolor_brown_leading_blacksaddle_203: -3260516537380865523
+      Horse_fullcolor_brown_leading_blacksaddle_204: -345348169621210677
+      Horse_fullcolor_brown_leading_blacksaddle_205: 4545891565392879312
+      Horse_fullcolor_brown_leading_blacksaddle_206: -2175320266509000553
+      Horse_fullcolor_brown_leading_blacksaddle_207: 7156101976565401317
+      Horse_fullcolor_brown_leading_blacksaddle_208: 4510012366977155089
+      Horse_fullcolor_brown_leading_blacksaddle_209: 1255164944741641324
+      Horse_fullcolor_brown_leading_blacksaddle_21: 699529281880631562
+      Horse_fullcolor_brown_leading_blacksaddle_210: -3380441583740653184
+      Horse_fullcolor_brown_leading_blacksaddle_211: 4116744457689547521
+      Horse_fullcolor_brown_leading_blacksaddle_212: 4834019659776466656
+      Horse_fullcolor_brown_leading_blacksaddle_213: -8270714612952910675
+      Horse_fullcolor_brown_leading_blacksaddle_214: 6933157368699060774
+      Horse_fullcolor_brown_leading_blacksaddle_215: 5813354525423807893
+      Horse_fullcolor_brown_leading_blacksaddle_216: 1009281013466237355
+      Horse_fullcolor_brown_leading_blacksaddle_217: -8729647570245360743
+      Horse_fullcolor_brown_leading_blacksaddle_218: -2577534992015315164
+      Horse_fullcolor_brown_leading_blacksaddle_219: 9139230155477847652
+      Horse_fullcolor_brown_leading_blacksaddle_22: -4526225170447057218
+      Horse_fullcolor_brown_leading_blacksaddle_220: -8753515682889943908
+      Horse_fullcolor_brown_leading_blacksaddle_221: 1630546846712472963
+      Horse_fullcolor_brown_leading_blacksaddle_222: 1713878616305169224
+      Horse_fullcolor_brown_leading_blacksaddle_223: 216769783192636341
+      Horse_fullcolor_brown_leading_blacksaddle_224: -7457699880594845893
+      Horse_fullcolor_brown_leading_blacksaddle_225: 4608563962494856083
+      Horse_fullcolor_brown_leading_blacksaddle_226: -485701196172157783
+      Horse_fullcolor_brown_leading_blacksaddle_227: 1471232196439749541
+      Horse_fullcolor_brown_leading_blacksaddle_228: -1732159799646990897
+      Horse_fullcolor_brown_leading_blacksaddle_23: 6450671635821473596
+      Horse_fullcolor_brown_leading_blacksaddle_24: -3433630328159837684
+      Horse_fullcolor_brown_leading_blacksaddle_25: 5225295586519730151
+      Horse_fullcolor_brown_leading_blacksaddle_26: -5760227770815864877
+      Horse_fullcolor_brown_leading_blacksaddle_27: -2392179113662579019
+      Horse_fullcolor_brown_leading_blacksaddle_28: -8725441728551187145
+      Horse_fullcolor_brown_leading_blacksaddle_29: -623257686228263437
+      Horse_fullcolor_brown_leading_blacksaddle_3: -4883363382569240288
+      Horse_fullcolor_brown_leading_blacksaddle_30: -6390979782247605575
+      Horse_fullcolor_brown_leading_blacksaddle_31: -8525090640276964649
+      Horse_fullcolor_brown_leading_blacksaddle_32: -954195107724062630
+      Horse_fullcolor_brown_leading_blacksaddle_33: 4561480579843670096
+      Horse_fullcolor_brown_leading_blacksaddle_34: 2451741602794313717
+      Horse_fullcolor_brown_leading_blacksaddle_35: 3293332994850348429
+      Horse_fullcolor_brown_leading_blacksaddle_36: -1103927191276971899
+      Horse_fullcolor_brown_leading_blacksaddle_37: 6565433099786371756
+      Horse_fullcolor_brown_leading_blacksaddle_38: 4884959734816553602
+      Horse_fullcolor_brown_leading_blacksaddle_39: 8826828818246991147
+      Horse_fullcolor_brown_leading_blacksaddle_4: 8849697666693076701
+      Horse_fullcolor_brown_leading_blacksaddle_40: 8962531036435374498
+      Horse_fullcolor_brown_leading_blacksaddle_41: 6401404739854186353
+      Horse_fullcolor_brown_leading_blacksaddle_42: -2574229497184249411
+      Horse_fullcolor_brown_leading_blacksaddle_43: -919142358982536553
+      Horse_fullcolor_brown_leading_blacksaddle_44: 5308896389430072265
+      Horse_fullcolor_brown_leading_blacksaddle_45: 4621368783106715759
+      Horse_fullcolor_brown_leading_blacksaddle_46: -4284089970631544138
+      Horse_fullcolor_brown_leading_blacksaddle_47: 7056967606737399669
+      Horse_fullcolor_brown_leading_blacksaddle_48: 6839580958978608624
+      Horse_fullcolor_brown_leading_blacksaddle_49: 7030397868167581138
+      Horse_fullcolor_brown_leading_blacksaddle_5: -5828820632615693443
+      Horse_fullcolor_brown_leading_blacksaddle_50: -1835082551272996574
+      Horse_fullcolor_brown_leading_blacksaddle_51: 815778280889998919
+      Horse_fullcolor_brown_leading_blacksaddle_52: -1333157137461359243
+      Horse_fullcolor_brown_leading_blacksaddle_53: -3621162024889719954
+      Horse_fullcolor_brown_leading_blacksaddle_54: -2201826661162301543
+      Horse_fullcolor_brown_leading_blacksaddle_55: 3032250766895663034
+      Horse_fullcolor_brown_leading_blacksaddle_56: -5292302107978941304
+      Horse_fullcolor_brown_leading_blacksaddle_57: 5079890560087512098
+      Horse_fullcolor_brown_leading_blacksaddle_58: 2483305139739055084
+      Horse_fullcolor_brown_leading_blacksaddle_59: -6539113135483547650
+      Horse_fullcolor_brown_leading_blacksaddle_6: 8005056917734172072
+      Horse_fullcolor_brown_leading_blacksaddle_60: 8316878114716118335
+      Horse_fullcolor_brown_leading_blacksaddle_61: -7653895069139112718
+      Horse_fullcolor_brown_leading_blacksaddle_62: -7280465597542240768
+      Horse_fullcolor_brown_leading_blacksaddle_63: -8063150103432473323
+      Horse_fullcolor_brown_leading_blacksaddle_64: -9203961547303601916
+      Horse_fullcolor_brown_leading_blacksaddle_65: -3600228954524900836
+      Horse_fullcolor_brown_leading_blacksaddle_66: 2859527613407149680
+      Horse_fullcolor_brown_leading_blacksaddle_67: 5827014534906518247
+      Horse_fullcolor_brown_leading_blacksaddle_68: -464357360885207106
+      Horse_fullcolor_brown_leading_blacksaddle_69: -279433343802861608
+      Horse_fullcolor_brown_leading_blacksaddle_7: -7630547425013570665
+      Horse_fullcolor_brown_leading_blacksaddle_70: -8355362716233624604
+      Horse_fullcolor_brown_leading_blacksaddle_71: 3014331200815012486
+      Horse_fullcolor_brown_leading_blacksaddle_72: -1627197579112566912
+      Horse_fullcolor_brown_leading_blacksaddle_73: -7281805692533174002
+      Horse_fullcolor_brown_leading_blacksaddle_74: 1190643386823078096
+      Horse_fullcolor_brown_leading_blacksaddle_75: -8342439565856292334
+      Horse_fullcolor_brown_leading_blacksaddle_76: 8595405377012178767
+      Horse_fullcolor_brown_leading_blacksaddle_77: 1613658799122965261
+      Horse_fullcolor_brown_leading_blacksaddle_78: 7525470060880296576
+      Horse_fullcolor_brown_leading_blacksaddle_79: 4816133955402474150
+      Horse_fullcolor_brown_leading_blacksaddle_8: 8849389456404265452
+      Horse_fullcolor_brown_leading_blacksaddle_80: 5226145455223387599
+      Horse_fullcolor_brown_leading_blacksaddle_81: -7010241797475296578
+      Horse_fullcolor_brown_leading_blacksaddle_82: -7568182086144740885
+      Horse_fullcolor_brown_leading_blacksaddle_83: 4540971280453429091
+      Horse_fullcolor_brown_leading_blacksaddle_84: 5879164388540708588
+      Horse_fullcolor_brown_leading_blacksaddle_85: 3857319932248381442
+      Horse_fullcolor_brown_leading_blacksaddle_86: 9044935168670815823
+      Horse_fullcolor_brown_leading_blacksaddle_87: 537740178917261117
+      Horse_fullcolor_brown_leading_blacksaddle_88: -2421326194540075159
+      Horse_fullcolor_brown_leading_blacksaddle_89: 5446671812762413648
+      Horse_fullcolor_brown_leading_blacksaddle_9: -9207784924111692856
+      Horse_fullcolor_brown_leading_blacksaddle_90: 381272579446418315
+      Horse_fullcolor_brown_leading_blacksaddle_91: -5375649945946862855
+      Horse_fullcolor_brown_leading_blacksaddle_92: -4642008199823227924
+      Horse_fullcolor_brown_leading_blacksaddle_93: -5158031330371467152
+      Horse_fullcolor_brown_leading_blacksaddle_94: -4307030582948697159
+      Horse_fullcolor_brown_leading_blacksaddle_95: -7352789200636340660
+      Horse_fullcolor_brown_leading_blacksaddle_96: -2149169668252157264
+      Horse_fullcolor_brown_leading_blacksaddle_97: 1960733469435934799
+      Horse_fullcolor_brown_leading_blacksaddle_98: 6917369192052560211
+      Horse_fullcolor_brown_leading_blacksaddle_99: 1477461655430047706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

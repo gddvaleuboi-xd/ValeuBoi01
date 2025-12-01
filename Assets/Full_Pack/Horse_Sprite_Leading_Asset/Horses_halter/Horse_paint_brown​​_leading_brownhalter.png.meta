@@ -1,0 +1,6110 @@
+fileFormatVersion: 2
+guid: a737960dd3735c8419fc2c92087d87ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7887515503149693756
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_0"
+  - first:
+      213: 1421563331861633432
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_1"
+  - first:
+      213: -3867012680724776872
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_2"
+  - first:
+      213: -7742069776883766895
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_3"
+  - first:
+      213: 1271545060494359573
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_4"
+  - first:
+      213: 5230532709830850629
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_5"
+  - first:
+      213: 486553865685831292
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_6"
+  - first:
+      213: -5071744426762287886
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_7"
+  - first:
+      213: -7239089830423702998
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_8"
+  - first:
+      213: 2960349400450839442
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_9"
+  - first:
+      213: 3391795236780401539
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_10"
+  - first:
+      213: 2913184593050205325
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_11"
+  - first:
+      213: -3400851398458065375
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_12"
+  - first:
+      213: 3528009850297823555
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_13"
+  - first:
+      213: 1906944274367419631
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_14"
+  - first:
+      213: -63402848566580856
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_15"
+  - first:
+      213: -8491261596742298328
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_16"
+  - first:
+      213: 1161433038477797572
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_17"
+  - first:
+      213: -1174313277136597756
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_18"
+  - first:
+      213: -3327663676178972409
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_19"
+  - first:
+      213: 2326490309930342112
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_20"
+  - first:
+      213: -4934821627657952860
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_21"
+  - first:
+      213: 4205164434200808235
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_22"
+  - first:
+      213: -6580259162322649956
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_23"
+  - first:
+      213: 7856498656188256487
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_24"
+  - first:
+      213: -6359422218485571849
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_25"
+  - first:
+      213: -2833974936247562501
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_26"
+  - first:
+      213: -3822243591708494140
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_27"
+  - first:
+      213: 6898575494369472609
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_28"
+  - first:
+      213: 600941352738116730
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_29"
+  - first:
+      213: 2054278437568447354
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_30"
+  - first:
+      213: 8413896820502601761
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_31"
+  - first:
+      213: -5242099395943822753
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_32"
+  - first:
+      213: 1201996688890693691
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_33"
+  - first:
+      213: -815287020222588934
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_34"
+  - first:
+      213: 5907190828969055181
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_35"
+  - first:
+      213: -4122795392498383122
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_36"
+  - first:
+      213: 1302852418771715485
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_37"
+  - first:
+      213: -3885887163099031121
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_38"
+  - first:
+      213: -4458215491718207920
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_39"
+  - first:
+      213: -4917235587818993030
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_40"
+  - first:
+      213: -8770113100277631798
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_41"
+  - first:
+      213: 6754224687376081561
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_42"
+  - first:
+      213: -5224058004178246089
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_43"
+  - first:
+      213: -7982434295601771701
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_44"
+  - first:
+      213: -2940888196804501152
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_45"
+  - first:
+      213: -3102178745510778249
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_46"
+  - first:
+      213: -1893531999607531538
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_47"
+  - first:
+      213: -2734113015944088798
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_48"
+  - first:
+      213: -4702023992253542778
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_49"
+  - first:
+      213: 2958889986919291559
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_50"
+  - first:
+      213: 3397709303717626076
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_51"
+  - first:
+      213: -444824115637987684
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_52"
+  - first:
+      213: -56240020460982844
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_53"
+  - first:
+      213: 6052118301213320587
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_54"
+  - first:
+      213: 3622092587379209847
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_55"
+  - first:
+      213: 4182757052508809800
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_56"
+  - first:
+      213: 3857502644396942647
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_57"
+  - first:
+      213: -3039042048565186081
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_58"
+  - first:
+      213: -4583611757395887445
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_59"
+  - first:
+      213: -3787156050056606201
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_60"
+  - first:
+      213: -2739571587303740920
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_61"
+  - first:
+      213: -8832703219640883854
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_62"
+  - first:
+      213: 2567086243290275524
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_63"
+  - first:
+      213: 7356706677070275210
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_64"
+  - first:
+      213: -8111776708165361579
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_65"
+  - first:
+      213: 5309197303640411137
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_66"
+  - first:
+      213: 6109061281140737930
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_67"
+  - first:
+      213: -8121551702365555523
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_68"
+  - first:
+      213: -8603792068120968814
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_69"
+  - first:
+      213: -4565665528691746811
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_70"
+  - first:
+      213: -1802360486747112903
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_71"
+  - first:
+      213: -7114603598350633582
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_72"
+  - first:
+      213: -5930846165072118555
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_73"
+  - first:
+      213: -8726398274891580202
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_74"
+  - first:
+      213: 1977915647880422457
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_75"
+  - first:
+      213: -6555806444349692340
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_76"
+  - first:
+      213: -6628638480554260439
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_77"
+  - first:
+      213: -3317428624705503751
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_78"
+  - first:
+      213: 2876495226563706466
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_79"
+  - first:
+      213: -8470174678357063205
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_80"
+  - first:
+      213: 3857533587174119176
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_81"
+  - first:
+      213: -8343162521178814419
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_82"
+  - first:
+      213: -5346814248909126010
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_83"
+  - first:
+      213: -2298247802433607299
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_84"
+  - first:
+      213: -6311968161972467759
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_85"
+  - first:
+      213: -1757051787505568073
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_86"
+  - first:
+      213: 1130340314112389428
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_87"
+  - first:
+      213: -459365857896353545
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_88"
+  - first:
+      213: 4135043945964938556
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_89"
+  - first:
+      213: -8069250967002162520
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_90"
+  - first:
+      213: 181352665716101481
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_91"
+  - first:
+      213: 5883274620188503795
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_92"
+  - first:
+      213: 8705684578845375235
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_93"
+  - first:
+      213: -4023257809517101670
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_94"
+  - first:
+      213: -3883302327042414357
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_95"
+  - first:
+      213: 2282225187592550294
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_96"
+  - first:
+      213: -6152396704149334503
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_97"
+  - first:
+      213: 870821173258012838
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_98"
+  - first:
+      213: -6497801883620254390
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_99"
+  - first:
+      213: 7173264215554676785
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_100"
+  - first:
+      213: -3702634452042939138
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_101"
+  - first:
+      213: 2317256503095001878
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_102"
+  - first:
+      213: -7250615331160270988
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_103"
+  - first:
+      213: -4094347626604929565
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_104"
+  - first:
+      213: -8322766380264083714
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_105"
+  - first:
+      213: -5155928897730709449
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_106"
+  - first:
+      213: 2733828329808117962
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_107"
+  - first:
+      213: 2670305070315852553
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_108"
+  - first:
+      213: -3969498752568526882
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_109"
+  - first:
+      213: 6495883428934295775
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_110"
+  - first:
+      213: 6757159888387241569
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_111"
+  - first:
+      213: -5215524702117883254
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_112"
+  - first:
+      213: -558575174096499776
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_113"
+  - first:
+      213: -7190518699224001686
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_114"
+  - first:
+      213: 7834232081530083670
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_115"
+  - first:
+      213: 6819429440956045928
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_116"
+  - first:
+      213: -6449296073922099541
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_117"
+  - first:
+      213: -2186968038839927062
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_118"
+  - first:
+      213: -7481790644249327984
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_119"
+  - first:
+      213: -2723615303189383158
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_120"
+  - first:
+      213: 6806372340069297031
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_121"
+  - first:
+      213: 4399362933653703744
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_122"
+  - first:
+      213: -7219111705611083743
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_123"
+  - first:
+      213: 1048941155525621239
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_124"
+  - first:
+      213: 7920021744173297425
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_125"
+  - first:
+      213: 3690573157871036575
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_126"
+  - first:
+      213: -719898677259795347
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_127"
+  - first:
+      213: -2647968257918352981
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_128"
+  - first:
+      213: -6633434433203444770
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_129"
+  - first:
+      213: -5737425932821984023
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_130"
+  - first:
+      213: -8490888077133706657
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_131"
+  - first:
+      213: 4383293912934707103
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_132"
+  - first:
+      213: 7506683667748705076
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_133"
+  - first:
+      213: 840194554101520093
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_134"
+  - first:
+      213: 6106115408290152382
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_135"
+  - first:
+      213: 3221526856571614774
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_136"
+  - first:
+      213: 3497176167867355562
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_137"
+  - first:
+      213: 4868511507849918900
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_138"
+  - first:
+      213: -6307204339753248532
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_139"
+  - first:
+      213: -3336852714342405230
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_140"
+  - first:
+      213: -8850156907068512446
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_141"
+  - first:
+      213: 6009196745694840734
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_142"
+  - first:
+      213: -5053939268611565648
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_143"
+  - first:
+      213: -6123713823711970578
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_144"
+  - first:
+      213: 241758797721837269
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_145"
+  - first:
+      213: -3221156425404383684
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_146"
+  - first:
+      213: -8375683621436350467
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_147"
+  - first:
+      213: -3146523454280160817
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_148"
+  - first:
+      213: 22939130565300609
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_149"
+  - first:
+      213: -2387948048059815766
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_150"
+  - first:
+      213: -6654695950038902201
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_151"
+  - first:
+      213: 7657484645199558673
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_152"
+  - first:
+      213: 6701233299027138479
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_153"
+  - first:
+      213: 4835241863323231102
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_154"
+  - first:
+      213: -5355924607160274781
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_155"
+  - first:
+      213: -7295550099965418332
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_156"
+  - first:
+      213: -2107166124934643339
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_157"
+  - first:
+      213: -3877360325390452625
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_158"
+  - first:
+      213: 6275560263467435535
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_159"
+  - first:
+      213: -8530972020480007264
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_160"
+  - first:
+      213: 6599506440061846200
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_161"
+  - first:
+      213: -65069331751999262
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_162"
+  - first:
+      213: -6785168329059256788
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_163"
+  - first:
+      213: -5831132872685181573
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_164"
+  - first:
+      213: 5058175966166481823
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_165"
+  - first:
+      213: -8177893364936137010
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_166"
+  - first:
+      213: -5143479494679265292
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_167"
+  - first:
+      213: 2443156107679786218
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_168"
+  - first:
+      213: 6751270815486142213
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_169"
+  - first:
+      213: 8402341098962726147
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_170"
+  - first:
+      213: -6999736879406318889
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_171"
+  - first:
+      213: -9104870725554523953
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_172"
+  - first:
+      213: -8586607025145645737
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_173"
+  - first:
+      213: -3638479576319956829
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_174"
+  - first:
+      213: -6245815121990148569
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_175"
+  - first:
+      213: 8838018526131497131
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_176"
+  - first:
+      213: 4898072969156084078
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_177"
+  - first:
+      213: -2076700130925581198
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_178"
+  - first:
+      213: 3866797333969352578
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_179"
+  - first:
+      213: 7964286600050021692
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_180"
+  - first:
+      213: 497679459488222438
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_181"
+  - first:
+      213: 3192343697742207465
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_182"
+  - first:
+      213: 8911393092545311751
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_183"
+  - first:
+      213: -2020792099269464497
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_184"
+  - first:
+      213: 2473904481619260461
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_185"
+  - first:
+      213: 6284574598868413369
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_186"
+  - first:
+      213: -86411517382383023
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_187"
+  - first:
+      213: -6013630519410754195
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_188"
+  - first:
+      213: -3835876687398067578
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_189"
+  - first:
+      213: -1187568941995337745
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_190"
+  - first:
+      213: -4912429185115947929
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_191"
+  - first:
+      213: 5779133804110210519
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_192"
+  - first:
+      213: 7670971238688726213
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_193"
+  - first:
+      213: 8738885972744417041
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_194"
+  - first:
+      213: 5775453442846648143
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_195"
+  - first:
+      213: -2114280774672491257
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_196"
+  - first:
+      213: 7999065281380602979
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_197"
+  - first:
+      213: -2461241609028392075
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_198"
+  - first:
+      213: -1744355167223059349
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_199"
+  - first:
+      213: -4713589465863926212
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_200"
+  - first:
+      213: 6362133911677179207
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_201"
+  - first:
+      213: -2912486449832038904
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_202"
+  - first:
+      213: 5113833947757099977
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_203"
+  - first:
+      213: -6283815768998534730
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_204"
+  - first:
+      213: 1602622617363413797
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_205"
+  - first:
+      213: 8967824733809251429
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_206"
+  - first:
+      213: -5091774202857322948
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_207"
+  - first:
+      213: -2330975070497841520
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_208"
+  - first:
+      213: -3749908615715907289
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_209"
+  - first:
+      213: 2626863784139183052
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_210"
+  - first:
+      213: -3687796777814774750
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_211"
+  - first:
+      213: 9165706193607725033
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_212"
+  - first:
+      213: -951820535139741644
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_213"
+  - first:
+      213: 3443390224837316689
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_214"
+  - first:
+      213: 4818805602282852415
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_215"
+  - first:
+      213: 8950823841702875484
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_216"
+  - first:
+      213: 2076877611126431579
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_217"
+  - first:
+      213: 6275187737912252044
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_218"
+  - first:
+      213: -8312761646389316660
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_219"
+  - first:
+      213: -7907335988044558009
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_220"
+  - first:
+      213: -5167167658704124358
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_221"
+  - first:
+      213: 3636001575997172997
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_222"
+  - first:
+      213: 5820768024840387372
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_223"
+  - first:
+      213: 7546787426862590844
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_224"
+  - first:
+      213: 878160718188728096
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_225"
+  - first:
+      213: 3039927017643653979
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_226"
+  - first:
+      213: 7761497252911759572
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_227"
+  - first:
+      213: -5410989414656638147
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_228"
+  - first:
+      213: -8743058937057944567
+    second: "Horse_paint_brown\u200B\u200B_leading_brownhalter_229"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_0"
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c44062907ae98290800000000000000
+      internalID: -7887515503149693756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_1"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899555d81586ab310800000000000000
+      internalID: 1421563331861633432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_2"
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858f777847c955ac0800000000000000
+      internalID: -3867012680724776872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_3"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1992e82ae84ae8490800000000000000
+      internalID: -7742069776883766895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_4"
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 2416
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c3baede7f65a110800000000000000
+      internalID: 1271545060494359573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_5"
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 2416
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548778b79c5969840800000000000000
+      internalID: 5230532709830850629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_6"
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 2416
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e0c48b92690c600800000000000000
+      internalID: 486553865685831292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_7"
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 2416
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4444ba05b8d99b0800000000000000
+      internalID: -5071744426762287886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_8"
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 2416
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22d3705726998b90800000000000000
+      internalID: -7239089830423702998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_9"
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 2416
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293b9e85816451920800000000000000
+      internalID: 2960349400450839442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_10"
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 2416
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383682f1cc3121f20800000000000000
+      internalID: 3391795236780401539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_11"
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2320
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cf5e1e3f5bd6820800000000000000
+      internalID: 2913184593050205325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_12"
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 2320
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e340debafbdc0d0800000000000000
+      internalID: -3400851398458065375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_13"
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 2320
+        width: 76
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341b413444206f030800000000000000
+      internalID: 3528009850297823555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_14"
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 2320
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe49220d6b3d67a10800000000000000
+      internalID: 1906944274367419631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_15"
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 2320
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889e075f17fbe1ff0800000000000000
+      internalID: -63402848566580856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_16"
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 2320
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825524ff09af82a80800000000000000
+      internalID: -8491261596742298328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_17"
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 2320
+        width: 76
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c82fd8e13d3e1010800000000000000
+      internalID: 1161433038477797572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_18"
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 2320
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d8f35db4004bfe0800000000000000
+      internalID: -1174313277136597756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_19"
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2224
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701c1696483c1d1d0800000000000000
+      internalID: -3327663676178972409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_20"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2224
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e659c05c9a594020800000000000000
+      internalID: 2326490309930342112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_21"
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2224
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1688d10edf38bb0800000000000000
+      internalID: -4934821627657952860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_22"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2224
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b45a2e5cebb5a30800000000000000
+      internalID: 4205164434200808235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_23"
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9cbfb3d7293ea4a0800000000000000
+      internalID: -6580259162322649956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_24"
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e05f6cf6e3e70d60800000000000000
+      internalID: 7856498656188256487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_25"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fed07a9f2bceb7a0800000000000000
+      internalID: -6359422218485571849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_26"
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe8a9e7fc2bba8d0800000000000000
+      internalID: -2833974936247562501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_27"
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6b33754b9a4fac0800000000000000
+      internalID: -3822243591708494140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_28"
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 2224
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1607b16acd9acbf50800000000000000
+      internalID: 6898575494369472609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_29"
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2261
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a745cc4f9f8f65800800000000000000
+      internalID: 600941352738116730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_30"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 2224
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73030dda53428c10800000000000000
+      internalID: 2054278437568447354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_31"
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 2224
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120a8da549a24c470800000000000000
+      internalID: 8413896820502601761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_32"
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 2224
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a8a7b8f525047b0800000000000000
+      internalID: -5242099395943822753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_33"
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 2224
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38868ebe995ea010800000000000000
+      internalID: 1201996688890693691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_34"
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af755a156c48fa4f0800000000000000
+      internalID: -815287020222588934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_35"
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 2166
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc35525e2ce8af150800000000000000
+      internalID: 5907190828969055181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_36"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6448c1f63e8c6c0800000000000000
+      internalID: -4122795392498383122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_37"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 2167
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9585af3f59a41210800000000000000
+      internalID: 1302852418771715485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_38"
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2128
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa95b36a63e821ac0800000000000000
+      internalID: -3885887163099031121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_39"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2128
+        width: 73
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0562ef381ac3122c0800000000000000
+      internalID: -4458215491718207920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_40"
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ac327194872cbb0800000000000000
+      internalID: -4917235587818993030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_41"
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 2128
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4b3f1f99c4a4680800000000000000
+      internalID: -8770113100277631798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_42"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 2128
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992a9385193dbbd50800000000000000
+      internalID: 6754224687376081561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_43"
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2128
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7366be66cea6087b0800000000000000
+      internalID: -5224058004178246089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_44"
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 2128
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bc2c70d42b83190800000000000000
+      internalID: -7982434295601771701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_45"
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 2128
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061245934cddf27d0800000000000000
+      internalID: -2940888196804501152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_46"
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 2128
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a2014fdd8d2f4d0800000000000000
+      internalID: -3102178745510778249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_47"
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 2128
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7de80cda2d8b5e0800000000000000
+      internalID: -1893531999607531538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_48"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2032
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22371eca2ba7e0ad0800000000000000
+      internalID: -2734113015944088798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_49"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2032
+        width: 79
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e0d58671e0fbeb0800000000000000
+      internalID: -4702023992253542778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_50"
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2032
+        width: 81
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aad8c724c6101920800000000000000
+      internalID: 2958889986919291559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_51"
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 2032
+        width: 84
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd001222c96172f20800000000000000
+      internalID: 3397709303717626076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_52"
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 2032
+        width: 83
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96ded7d2daa3d9f0800000000000000
+      internalID: -444824115637987684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_53"
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 2032
+        width: 83
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd2346dff1383ff0800000000000000
+      internalID: -56240020460982844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_54"
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 2032
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85e57a87817df350800000000000000
+      internalID: 6052118301213320587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_55"
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2032
+        width: 79
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776305e7402444230800000000000000
+      internalID: 3622092587379209847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_56"
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 2032
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a2c88c0632c0a30800000000000000
+      internalID: 4182757052508809800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_57"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1936
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735e867973a988530800000000000000
+      internalID: 3857502644396942647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_58"
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1931
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1fbcdbb5723d5d0800000000000000
+      internalID: -3039042048565186081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_59"
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1936
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa3d14446db360c0800000000000000
+      internalID: -4583611757395887445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_60"
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1931
+        width: 76
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e876f33a1517bc0800000000000000
+      internalID: -3787156050056606201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_61"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1840
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ae10ef7261bf9d0800000000000000
+      internalID: -2739571587303740920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_62"
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1840
+        width: 91
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2752bda283feb6580800000000000000
+      internalID: -8832703219640883854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_63"
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1840
+        width: 89
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cedb17565f10a320800000000000000
+      internalID: 2567086243290275524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_64"
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1840
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82a48bceb5481660800000000000000
+      internalID: 7356706677070275210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_65"
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1840
+        width: 89
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550248cdf0e2d6f80800000000000000
+      internalID: -8111776708165361579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_66"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1840
+        width: 88
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cc2fd71de0ea940800000000000000
+      internalID: 5309197303640411137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_67"
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1840
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a878c753edeb7c450800000000000000
+      internalID: 6109061281140737930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_68"
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1840
+        width: 91
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4388ba1c37a4f80800000000000000
+      internalID: -8121551702365555523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_69"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1746
+        width: 91
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291835ae2b0399880800000000000000
+      internalID: -8603792068120968814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_70"
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1739
+        width: 91
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508151f346f73a0c0800000000000000
+      internalID: -4565665528691746811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_71"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93afc36cfaabcf6e0800000000000000
+      internalID: -1802360486747112903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_72"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295389ad8b9d34d90800000000000000
+      internalID: -7114603598350633582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_73"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec7369f5d661bda0800000000000000
+      internalID: -5930846165072118555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_74"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1648
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc7180e00b95e680800000000000000
+      internalID: -8726398274891580202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_75"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1648
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93469936dc7f27b10800000000000000
+      internalID: 1977915647880422457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_76"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1648
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46e154e5c81505a0800000000000000
+      internalID: -6555806444349692340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_77"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1648
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92804160c685204a0800000000000000
+      internalID: -6628638480554260439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_78"
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1648
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd37b80e3026f1d0800000000000000
+      internalID: -3317428624705503751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_79"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1648
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ebf611b2d5be720800000000000000
+      internalID: 2876495226563706466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_80"
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1648
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9c407c105e37a80800000000000000
+      internalID: -8470174678357063205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_81"
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1648
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807d6a40c56b88530800000000000000
+      internalID: 3857533587174119176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_82"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1648
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28c8c514e1273c80800000000000000
+      internalID: -8343162521178814419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_83"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1552
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68646cde4cc4cc5b0800000000000000
+      internalID: -5346814248909126010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_84"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1552
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d796f12eccbfa10e0800000000000000
+      internalID: -2298247802433607299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_85"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1552
+        width: 76
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d74e0026626768a0800000000000000
+      internalID: -6311968161972467759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_86"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1552
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6f3c165b2bd97e0800000000000000
+      internalID: -1757051787505568073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_87"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1552
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431f8f1e686cfaf00800000000000000
+      internalID: 1130340314112389428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_88"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1552
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f03522af2100a9f0800000000000000
+      internalID: -459365857896353545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_89"
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1552
+        width: 76
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35aed97f80a26930800000000000000
+      internalID: 4135043945964938556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_90"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1552
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aadb5c8ff2440090800000000000000
+      internalID: -8069250967002162520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_91"
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1456
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9611413e94b448200800000000000000
+      internalID: 181352665716101481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_92"
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1456
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe286c981795a150800000000000000
+      internalID: 5883274620188503795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_93"
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1456
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bbca0fffdc0d870800000000000000
+      internalID: 8705684578845375235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_94"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1456
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dbaef96548a28c0800000000000000
+      internalID: -4023257809517101670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_95"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be86031bb1dbb1ac0800000000000000
+      internalID: -3883302327042414357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_96"
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69737e367b71caf10800000000000000
+      internalID: 2282225187592550294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_97"
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91615eb5bcb4e9aa0800000000000000
+      internalID: -6152396704149334503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_98"
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8cee64e37c51c00800000000000000
+      internalID: 870821173258012838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_99"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d53f91d9b23d5a0800000000000000
+      internalID: -6497801883620254390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_100"
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1456
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13858286ccd8c8360800000000000000
+      internalID: 7173264215554676785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_101"
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 1493
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef48bd055999d9cc0800000000000000
+      internalID: -3702634452042939138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_102"
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1456
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6130170238c882020800000000000000
+      internalID: 2317256503095001878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_103"
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1456
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477d03f85c3a06b90800000000000000
+      internalID: -7250615331160270988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_104"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1456
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eddf31c684fd27c0800000000000000
+      internalID: -4094347626604929565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_105"
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1456
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efeabc3b2189f7c80800000000000000
+      internalID: -8322766380264083714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_106"
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738f69b1cf57278b0800000000000000
+      internalID: -5155928897730709449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_107"
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1398
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0cc1ba16280f520800000000000000
+      internalID: 2733828329808117962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_108"
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903d9164054de0520800000000000000
+      internalID: 2670305070315852553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_109"
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1399
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7fbc47ae189e8c0800000000000000
+      internalID: -3969498752568526882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_110"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1360
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0a9fbdf83062a50800000000000000
+      internalID: 6495883428934295775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_111"
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1360
+        width: 73
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166f6d51e1146cd50800000000000000
+      internalID: 6757159888387241569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_112"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a821dfc9aebbe97b0800000000000000
+      internalID: -5215524702117883254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_113"
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1360
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb40afa6da8f38f0800000000000000
+      internalID: -558575174096499776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_114"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1360
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6313fd0755263c90800000000000000
+      internalID: -7190518699224001686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_115"
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1360
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659d1931298c8bc60800000000000000
+      internalID: 7834232081530083670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_116"
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1360
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a960712fa73ae50800000000000000
+      internalID: 6819429440956045928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_117"
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1360
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba64d8ef36f7f76a0800000000000000
+      internalID: -6449296073922099541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_118"
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1360
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee30ddd72456a1e0800000000000000
+      internalID: -2186968038839927062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_119"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1360
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0968dad9c075b2890800000000000000
+      internalID: -7481790644249327984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_120"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1264
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a083494ef46c33ad0800000000000000
+      internalID: -2723615303189383158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_121"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1264
+        width: 79
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78befd2e497157e50800000000000000
+      internalID: 6806372340069297031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_122"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1264
+        width: 81
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c0372874dad0d30800000000000000
+      internalID: 4399362933653703744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_123"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1264
+        width: 84
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120ef29f62090db90800000000000000
+      internalID: -7219111705611083743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_124"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1264
+        width: 83
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f574656c669e8e00800000000000000
+      internalID: 1048941155525621239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_125"
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1264
+        width: 85
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fa1d270d199ed60800000000000000
+      internalID: 7920021744173297425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_126"
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1264
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98ae7ccbbc873330800000000000000
+      internalID: 3690573157871036575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_127"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1264
+        width: 79
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6408ab97f76206f0800000000000000
+      internalID: -719898677259795347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_128"
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1264
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1444226e6804bd0800000000000000
+      internalID: -2647968257918352981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_129"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1168
+        width: 76
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed36018478e41f3a0800000000000000
+      internalID: -6633434433203444770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_130"
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1163
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec080523819060b0800000000000000
+      internalID: -5737425932821984023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_131"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1168
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a88dec74e4a2a80800000000000000
+      internalID: -8490888077133706657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_132"
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1163
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9fea92179694dc30800000000000000
+      internalID: 4383293912934707103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_133"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1072
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433536116091d2860800000000000000
+      internalID: 7506683667748705076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_134"
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1072
+        width: 91
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd65073de78f8ab00800000000000000
+      internalID: 840194554101520093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_135"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1072
+        width: 89
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf7cacbc974db450800000000000000
+      internalID: 6106115408290152382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_136"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1072
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636f4509b9925bc20800000000000000
+      internalID: 3221526856571614774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_137"
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1072
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa112b22237788030800000000000000
+      internalID: 3497176167867355562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_138"
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1072
+        width: 88
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9bb420c6d609340800000000000000
+      internalID: 4868511507849918900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_139"
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1072
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8943be11f4878a0800000000000000
+      internalID: -6307204339753248532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_140"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1072
+        width: 91
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ba2ddb22e11b1d0800000000000000
+      internalID: -3336852714342405230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_141"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 978
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24726b3ee2ded2580800000000000000
+      internalID: -8850156907068512446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_142"
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 971
+        width: 91
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9703942a94f46350800000000000000
+      internalID: 6009196745694840734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_143"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7920a130dccd9b0800000000000000
+      internalID: -5053939268611565648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_144"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeabf7fd8b2340ba0800000000000000
+      internalID: -6123713823711970578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_145"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de198b7856ea5300800000000000000
+      internalID: 241758797721837269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_146"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 863
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3efdc92c472c43d0800000000000000
+      internalID: -3221156425404383684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_147"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff9a316f1893cb80800000000000000
+      internalID: -8375683621436350467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_148"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9223ed69d4554d0800000000000000
+      internalID: -3146523454280160817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_149"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1811dc8840f715000800000000000000
+      internalID: 22939130565300609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_150"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8ae45f6ed4cded0800000000000000
+      internalID: -2387948048059815766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_151"
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 772
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a53b1aa45c5a3a0800000000000000
+      internalID: -6654695950038902201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_152"
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 772
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118b026b6b9d44a60800000000000000
+      internalID: 7657484645199558673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_153"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 772
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa718894e209ffc50800000000000000
+      internalID: 6701233299027138479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_154"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 772
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73aa724bda3a1340800000000000000
+      internalID: 4835241863323231102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_155"
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 806
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0307a52feeba5b0800000000000000
+      internalID: -5355924607160274781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_156"
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4ee7a66dff0ca90800000000000000
+      internalID: -7295550099965418332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_157"
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 811
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571c888d297d1c2e0800000000000000
+      internalID: -2107166124934643339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_158"
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 807
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68b8e2c359d03ac0800000000000000
+      internalID: -3877360325390452625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_159"
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 772
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06888e6fc4471750800000000000000
+      internalID: 6275560263467435535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_160"
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 812
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a32e7a7526eb9980800000000000000
+      internalID: -8530972020480007264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_161"
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 804
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b20acc3428269b50800000000000000
+      internalID: 6599506440061846200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_162"
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 805
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8662b99c3d81ff0800000000000000
+      internalID: -65069331751999262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_163"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 676
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c263135aa5d36d1a0800000000000000
+      internalID: -6785168329059256788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_164"
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 717
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b752f750c87a31fa0800000000000000
+      internalID: -5831132872685181573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_165"
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 676
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b75caed30423640800000000000000
+      internalID: 5058175966166481823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_166"
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 718
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec625fb1059428e80800000000000000
+      internalID: -8177893364936137010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_167"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 676
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fff222a6a0be98b0800000000000000
+      internalID: -5143479494679265292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_168"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 676
+        width: 25
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae464191985d7e120800000000000000
+      internalID: 2443156107679786218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_169"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 676
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5076383790551bd50800000000000000
+      internalID: 6751270815486142213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_170"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 676
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30da65546bc1b9470800000000000000
+      internalID: 8402341098962726147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_171"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 676
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7daf8c5f460fbde90800000000000000
+      internalID: -6999736879406318889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_172"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 575
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc03875905005a180800000000000000
+      internalID: -9104870725554523953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_173"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755f158876e36d880800000000000000
+      internalID: -8586607025145645737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_174"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a86fe25a16818dc0800000000000000
+      internalID: -3638479576319956829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_175"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e93010d386259a0800000000000000
+      internalID: -6245815121990148569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_176"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 575
+        width: 20
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8a3601603f6aa70800000000000000
+      internalID: 8838018526131497131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_177"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 575
+        width: 20
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61cd721a6379f340800000000000000
+      internalID: 4898072969156084078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_178"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 575
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c6c27db341e23e0800000000000000
+      internalID: -2076700130925581198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_179"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 575
+        width: 20
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287bba520bf99a530800000000000000
+      internalID: 3866797333969352578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_180"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 479
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3592655774d68e60800000000000000
+      internalID: 7964286600050021692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_181"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 400
+        width: 20
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eccdc2e4dc18e600800000000000000
+      internalID: 497679459488222438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_182"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 480
+        width: 21
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e991e8edab7d4c20800000000000000
+      internalID: 3192343697742207465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_183"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 479
+        width: 20
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70478079dc0abab70800000000000000
+      internalID: 8911393092545311751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_184"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 479
+        width: 20
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ea026da44b4f3e0800000000000000
+      internalID: -2020792099269464497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_185"
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 479
+        width: 21
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24b92bc403155220800000000000000
+      internalID: 2473904481619260461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_186"
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 480
+        width: 21
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbaef1fc4b473750800000000000000
+      internalID: 6284574598868413369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_187"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 479
+        width: 20
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aabe9ce210dcef0800000000000000
+      internalID: -86411517382383023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_188"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 479
+        width: 20
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6df21877ea4b8ca0800000000000000
+      internalID: -6013630519410754195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_189"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682af65e97a34cac0800000000000000
+      internalID: -3835876687398067578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_190"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7d41ad658e48fe0800000000000000
+      internalID: -1187568941995337745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_191"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cf6eceeab83dbb0800000000000000
+      internalID: -4912429185115947929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_192"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5e07f539b933050800000000000000
+      internalID: 5779133804110210519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_193"
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 304
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc9744f2b3c47a60800000000000000
+      internalID: 7670971238688726213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_194"
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 304
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f231add72c64970800000000000000
+      internalID: 8738885972744417041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_195"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 304
+        width: 24
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f476ead7e48862050800000000000000
+      internalID: 5775453442846648143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_196"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 304
+        width: 24
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d553e56d098a2e0800000000000000
+      internalID: -2114280774672491257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_197"
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 356
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364d9d71e73620f60800000000000000
+      internalID: 7999065281380602979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_198"
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ba37bfbc9e7ddd0800000000000000
+      internalID: -2461241609028392075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_199"
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 361
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c6d87a73ecac7e0800000000000000
+      internalID: -1744355167223059349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_200"
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 357
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e482eba57f59eb0800000000000000
+      internalID: -4713589465863926212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_201"
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 304
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7451cfaa517da4850800000000000000
+      internalID: 6362133911677179207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_202"
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 362
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e6f904105c497d0800000000000000
+      internalID: -2912486449832038904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_203"
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 354
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb356891ecf7f640800000000000000
+      internalID: 5113833947757099977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_204"
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 355
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b128d6e9d66bc8a0800000000000000
+      internalID: -6283815768998534730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_205"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 208
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bf3f887c8ad3610800000000000000
+      internalID: 1602622617363413797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_206"
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 267
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56499a2f41d147c70800000000000000
+      internalID: 8967824733809251429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_207"
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 208
+        width: 26
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36013207526659b0800000000000000
+      internalID: -5091774202857322948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_208"
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 268
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e5faef586b6afd0800000000000000
+      internalID: -2330975070497841520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_209"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 208
+        width: 24
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729931c5bf5a5fbc0800000000000000
+      internalID: -3749908615715907289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_210"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 208
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc354f6a1be747420800000000000000
+      internalID: 2626863784139183052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_211"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 208
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c258e8e5052dcc0800000000000000
+      internalID: -3687796777814774750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_212"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 208
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef06999831233f70800000000000000
+      internalID: 9165706193607725033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_213"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 208
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430d21924447ac2f0800000000000000
+      internalID: -951820535139741644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_214"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 112
+        width: 20
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1501b766a2169cf20800000000000000
+      internalID: 3443390224837316689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_215"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 113
+        width: 20
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f305bb50a26dfd240800000000000000
+      internalID: 4818805602282852415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_216"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 113
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c511ccb4cd6b73c70800000000000000
+      internalID: 8950823841702875484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_217"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 112
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f172dfe2d82dc10800000000000000
+      internalID: 2076877611126431579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_218"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 113
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8695211002f51750800000000000000
+      internalID: 6275187737912252044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_219"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 115
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc33974535323ac80800000000000000
+      internalID: -8312761646389316660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_220"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 115
+        width: 20
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74111f050df734290800000000000000
+      internalID: -7907335988044558009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_221"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 113
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36cd0824688a48b0800000000000000
+      internalID: -5167167658704124358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_222"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 16
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d62144b2ca57230800000000000000
+      internalID: 3636001575997172997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_223"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 18
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b3098cda587c050800000000000000
+      internalID: 5820768024840387372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_224"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 20
+        width: 20
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b678d1e239bb860800000000000000
+      internalID: 7546787426862590844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_225"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 18
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f475f358adf2c00800000000000000
+      internalID: 878160718188728096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_226"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 16
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b33cd248dff2a20800000000000000
+      internalID: 3039927017643653979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_227"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 18
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0c9fc11a066bb60800000000000000
+      internalID: 7761497252911759572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_228"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 20
+        width: 20
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d330ef7cbcd48e4b0800000000000000
+      internalID: -5410989414656638147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_brown\u200B\u200B_leading_brownhalter_229"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 18
+        width: 20
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c5b5e283a6aa680800000000000000
+      internalID: -8743058937057944567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_0": -7887515503149693756
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_1": 1421563331861633432
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_10": 3391795236780401539
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_100": 7173264215554676785
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_101": -3702634452042939138
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_102": 2317256503095001878
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_103": -7250615331160270988
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_104": -4094347626604929565
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_105": -8322766380264083714
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_106": -5155928897730709449
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_107": 2733828329808117962
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_108": 2670305070315852553
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_109": -3969498752568526882
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_11": 2913184593050205325
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_110": 6495883428934295775
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_111": 6757159888387241569
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_112": -5215524702117883254
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_113": -558575174096499776
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_114": -7190518699224001686
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_115": 7834232081530083670
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_116": 6819429440956045928
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_117": -6449296073922099541
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_118": -2186968038839927062
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_119": -7481790644249327984
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_12": -3400851398458065375
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_120": -2723615303189383158
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_121": 6806372340069297031
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_122": 4399362933653703744
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_123": -7219111705611083743
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_124": 1048941155525621239
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_125": 7920021744173297425
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_126": 3690573157871036575
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_127": -719898677259795347
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_128": -2647968257918352981
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_129": -6633434433203444770
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_13": 3528009850297823555
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_130": -5737425932821984023
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_131": -8490888077133706657
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_132": 4383293912934707103
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_133": 7506683667748705076
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_134": 840194554101520093
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_135": 6106115408290152382
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_136": 3221526856571614774
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_137": 3497176167867355562
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_138": 4868511507849918900
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_139": -6307204339753248532
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_14": 1906944274367419631
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_140": -3336852714342405230
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_141": -8850156907068512446
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_142": 6009196745694840734
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_143": -5053939268611565648
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_144": -6123713823711970578
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_145": 241758797721837269
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_146": -3221156425404383684
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_147": -8375683621436350467
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_148": -3146523454280160817
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_149": 22939130565300609
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_15": -63402848566580856
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_150": -2387948048059815766
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_151": -6654695950038902201
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_152": 7657484645199558673
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_153": 6701233299027138479
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_154": 4835241863323231102
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_155": -5355924607160274781
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_156": -7295550099965418332
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_157": -2107166124934643339
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_158": -3877360325390452625
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_159": 6275560263467435535
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_16": -8491261596742298328
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_160": -8530972020480007264
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_161": 6599506440061846200
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_162": -65069331751999262
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_163": -6785168329059256788
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_164": -5831132872685181573
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_165": 5058175966166481823
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_166": -8177893364936137010
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_167": -5143479494679265292
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_168": 2443156107679786218
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_169": 6751270815486142213
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_17": 1161433038477797572
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_170": 8402341098962726147
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_171": -6999736879406318889
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_172": -9104870725554523953
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_173": -8586607025145645737
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_174": -3638479576319956829
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_175": -6245815121990148569
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_176": 8838018526131497131
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_177": 4898072969156084078
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_178": -2076700130925581198
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_179": 3866797333969352578
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_18": -1174313277136597756
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_180": 7964286600050021692
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_181": 497679459488222438
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_182": 3192343697742207465
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_183": 8911393092545311751
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_184": -2020792099269464497
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_185": 2473904481619260461
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_186": 6284574598868413369
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_187": -86411517382383023
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_188": -6013630519410754195
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_189": -3835876687398067578
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_19": -3327663676178972409
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_190": -1187568941995337745
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_191": -4912429185115947929
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_192": 5779133804110210519
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_193": 7670971238688726213
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_194": 8738885972744417041
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_195": 5775453442846648143
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_196": -2114280774672491257
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_197": 7999065281380602979
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_198": -2461241609028392075
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_199": -1744355167223059349
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_2": -3867012680724776872
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_20": 2326490309930342112
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_200": -4713589465863926212
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_201": 6362133911677179207
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_202": -2912486449832038904
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_203": 5113833947757099977
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_204": -6283815768998534730
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_205": 1602622617363413797
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_206": 8967824733809251429
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_207": -5091774202857322948
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_208": -2330975070497841520
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_209": -3749908615715907289
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_21": -4934821627657952860
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_210": 2626863784139183052
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_211": -3687796777814774750
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_212": 9165706193607725033
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_213": -951820535139741644
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_214": 3443390224837316689
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_215": 4818805602282852415
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_216": 8950823841702875484
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_217": 2076877611126431579
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_218": 6275187737912252044
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_219": -8312761646389316660
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_22": 4205164434200808235
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_220": -7907335988044558009
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_221": -5167167658704124358
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_222": 3636001575997172997
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_223": 5820768024840387372
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_224": 7546787426862590844
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_225": 878160718188728096
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_226": 3039927017643653979
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_227": 7761497252911759572
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_228": -5410989414656638147
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_229": -8743058937057944567
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_23": -6580259162322649956
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_24": 7856498656188256487
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_25": -6359422218485571849
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_26": -2833974936247562501
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_27": -3822243591708494140
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_28": 6898575494369472609
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_29": 600941352738116730
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_3": -7742069776883766895
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_30": 2054278437568447354
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_31": 8413896820502601761
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_32": -5242099395943822753
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_33": 1201996688890693691
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_34": -815287020222588934
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_35": 5907190828969055181
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_36": -4122795392498383122
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_37": 1302852418771715485
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_38": -3885887163099031121
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_39": -4458215491718207920
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_4": 1271545060494359573
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_40": -4917235587818993030
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_41": -8770113100277631798
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_42": 6754224687376081561
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_43": -5224058004178246089
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_44": -7982434295601771701
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_45": -2940888196804501152
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_46": -3102178745510778249
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_47": -1893531999607531538
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_48": -2734113015944088798
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_49": -4702023992253542778
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_5": 5230532709830850629
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_50": 2958889986919291559
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_51": 3397709303717626076
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_52": -444824115637987684
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_53": -56240020460982844
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_54": 6052118301213320587
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_55": 3622092587379209847
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_56": 4182757052508809800
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_57": 3857502644396942647
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_58": -3039042048565186081
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_59": -4583611757395887445
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_6": 486553865685831292
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_60": -3787156050056606201
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_61": -2739571587303740920
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_62": -8832703219640883854
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_63": 2567086243290275524
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_64": 7356706677070275210
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_65": -8111776708165361579
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_66": 5309197303640411137
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_67": 6109061281140737930
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_68": -8121551702365555523
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_69": -8603792068120968814
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_7": -5071744426762287886
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_70": -4565665528691746811
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_71": -1802360486747112903
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_72": -7114603598350633582
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_73": -5930846165072118555
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_74": -8726398274891580202
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_75": 1977915647880422457
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_76": -6555806444349692340
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_77": -6628638480554260439
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_78": -3317428624705503751
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_79": 2876495226563706466
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_8": -7239089830423702998
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_80": -8470174678357063205
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_81": 3857533587174119176
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_82": -8343162521178814419
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_83": -5346814248909126010
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_84": -2298247802433607299
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_85": -6311968161972467759
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_86": -1757051787505568073
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_87": 1130340314112389428
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_88": -459365857896353545
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_89": 4135043945964938556
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_9": 2960349400450839442
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_90": -8069250967002162520
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_91": 181352665716101481
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_92": 5883274620188503795
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_93": 8705684578845375235
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_94": -4023257809517101670
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_95": -3883302327042414357
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_96": 2282225187592550294
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_97": -6152396704149334503
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_98": 870821173258012838
+      "Horse_paint_brown\u200B\u200B_leading_brownhalter_99": -6497801883620254390
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

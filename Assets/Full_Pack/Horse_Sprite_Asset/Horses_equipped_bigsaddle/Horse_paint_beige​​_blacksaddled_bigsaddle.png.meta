@@ -1,0 +1,3380 @@
+fileFormatVersion: 2
+guid: 10656e90380c8ea4dbc9e2400d4bafbe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5399911606656523009
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_0"
+  - first:
+      213: 3315597982136290908
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_1"
+  - first:
+      213: 1969052759059189037
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_2"
+  - first:
+      213: 7649542892731196119
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_3"
+  - first:
+      213: -421665361237244512
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_4"
+  - first:
+      213: 2672165935119151556
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_5"
+  - first:
+      213: -513999127634376950
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_6"
+  - first:
+      213: -8082988648939175292
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_7"
+  - first:
+      213: 7971360232163616968
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_8"
+  - first:
+      213: 6034676487662094533
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_9"
+  - first:
+      213: 6278127906319352899
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_10"
+  - first:
+      213: -7938045334143030401
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_11"
+  - first:
+      213: 2982037045441318691
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_12"
+  - first:
+      213: -7701917052160488563
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_13"
+  - first:
+      213: 6449579634797470791
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_14"
+  - first:
+      213: -1635189281975310602
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_15"
+  - first:
+      213: -1113045847223904173
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_16"
+  - first:
+      213: 4948861105942272494
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_17"
+  - first:
+      213: -1420834795891237990
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_18"
+  - first:
+      213: 999866934244048745
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_19"
+  - first:
+      213: -5332359224371392263
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_20"
+  - first:
+      213: -5938938431913291503
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_21"
+  - first:
+      213: -8791374513568749834
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_22"
+  - first:
+      213: 5212162570067502869
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_23"
+  - first:
+      213: 3024325520807596600
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_24"
+  - first:
+      213: -8802778309578134593
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_25"
+  - first:
+      213: -7559883941559141110
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_26"
+  - first:
+      213: 3945415094567350490
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_27"
+  - first:
+      213: 5808580567095751477
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_28"
+  - first:
+      213: -8155270906497224540
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_29"
+  - first:
+      213: 4455040081273394107
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_30"
+  - first:
+      213: 8706523712443492189
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_31"
+  - first:
+      213: 932732811803863957
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_32"
+  - first:
+      213: 4152996767864599326
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_33"
+  - first:
+      213: 6341986534335617641
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_34"
+  - first:
+      213: -8828682501703113040
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_35"
+  - first:
+      213: -8150478596050386959
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_36"
+  - first:
+      213: -1964561252036266439
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_37"
+  - first:
+      213: 1850351045127029300
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_38"
+  - first:
+      213: -2697226544047168427
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_39"
+  - first:
+      213: -59348734103409896
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_40"
+  - first:
+      213: 348259737955186739
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_41"
+  - first:
+      213: -7988109036619876022
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_42"
+  - first:
+      213: 7237764056485467713
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_43"
+  - first:
+      213: 6404321167117123983
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_44"
+  - first:
+      213: 5740191886575623860
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_45"
+  - first:
+      213: -3251079108355598481
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_46"
+  - first:
+      213: -6816758618658654770
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_47"
+  - first:
+      213: -3948110113789498072
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_48"
+  - first:
+      213: 5013614626934249450
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_49"
+  - first:
+      213: -7452635760847205662
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_50"
+  - first:
+      213: -3191213197436405498
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_51"
+  - first:
+      213: 6002275943673976732
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_52"
+  - first:
+      213: 8738351449194360124
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_53"
+  - first:
+      213: 3846908695491137713
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_54"
+  - first:
+      213: -1027425671310901770
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_55"
+  - first:
+      213: -521850448105839648
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_56"
+  - first:
+      213: 6909472270763858288
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_57"
+  - first:
+      213: 7050552344725914543
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_58"
+  - first:
+      213: -5614397349130027618
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_59"
+  - first:
+      213: 7432387789797981061
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_60"
+  - first:
+      213: 6921502539097850755
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_61"
+  - first:
+      213: 6920552814012428275
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_62"
+  - first:
+      213: 8436007340639377812
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_63"
+  - first:
+      213: -962972565867111824
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_64"
+  - first:
+      213: -7372526362855639520
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_65"
+  - first:
+      213: -8337714970834331003
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_66"
+  - first:
+      213: -5755757319453037497
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_67"
+  - first:
+      213: 5146493707599613707
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_68"
+  - first:
+      213: 3085070258132839831
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_69"
+  - first:
+      213: 3559338189009085759
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_70"
+  - first:
+      213: 4831595012793907361
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_71"
+  - first:
+      213: -8572123464615075527
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_72"
+  - first:
+      213: -3089836444331985989
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_73"
+  - first:
+      213: -2512341116739004018
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_74"
+  - first:
+      213: -2381288622646979336
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_75"
+  - first:
+      213: 3336400368765541970
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_76"
+  - first:
+      213: -1608816372857755795
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_77"
+  - first:
+      213: 747303874209784907
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_78"
+  - first:
+      213: -687388674105372624
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_79"
+  - first:
+      213: 6458010248894545827
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_80"
+  - first:
+      213: 8832820223204700516
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_81"
+  - first:
+      213: -6614675024556727183
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_82"
+  - first:
+      213: 3983832529727541251
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_83"
+  - first:
+      213: 7346574512148025808
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_84"
+  - first:
+      213: -5674528983184873773
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_85"
+  - first:
+      213: 6237998885571358959
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_86"
+  - first:
+      213: -5984174394032356682
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_87"
+  - first:
+      213: -6881358018070993365
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_88"
+  - first:
+      213: -7985914298744796331
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_89"
+  - first:
+      213: -5344813011635113720
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_90"
+  - first:
+      213: 2507749795202475075
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_91"
+  - first:
+      213: 8121754240644940377
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_92"
+  - first:
+      213: -4220545495979198648
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_93"
+  - first:
+      213: -6988727099776418447
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_94"
+  - first:
+      213: 616933213161936753
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_95"
+  - first:
+      213: 1468689034492537416
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_96"
+  - first:
+      213: -7777756176691548766
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_97"
+  - first:
+      213: -742267965706892160
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_98"
+  - first:
+      213: 2043090410094645478
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_99"
+  - first:
+      213: -4725511832888084633
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_100"
+  - first:
+      213: 265874781344741399
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_101"
+  - first:
+      213: 3926382708042787084
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_102"
+  - first:
+      213: 5618223043269344560
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_103"
+  - first:
+      213: -218576455049866665
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_104"
+  - first:
+      213: -5786857769599089050
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_105"
+  - first:
+      213: 6456380821917814493
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_106"
+  - first:
+      213: -7675807487731601628
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_107"
+  - first:
+      213: -8040326752406988491
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_108"
+  - first:
+      213: -3923565372861081576
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_109"
+  - first:
+      213: -1777717981043594861
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_110"
+  - first:
+      213: 1312364280126518234
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_111"
+  - first:
+      213: -8361742308751286006
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_112"
+  - first:
+      213: 7038218906639705059
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_113"
+  - first:
+      213: -8800723979153173935
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_114"
+  - first:
+      213: -3652707907606937124
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_115"
+  - first:
+      213: -5335791849468448469
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_116"
+  - first:
+      213: 5464688428323450794
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_117"
+  - first:
+      213: -2874495608904711122
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_118"
+  - first:
+      213: 5327295757418877088
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_119"
+  - first:
+      213: 1556336168255689265
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_120"
+  - first:
+      213: 5997713843642255110
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_121"
+  - first:
+      213: -6015891809439754256
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_122"
+  - first:
+      213: 7324290202053937573
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_123"
+  - first:
+      213: -5470720843548195617
+    second: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_124"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_0"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b554d0ff650fa40800000000000000
+      internalID: 5399911606656523009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_1"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e4c374cce530e20800000000000000
+      internalID: 3315597982136290908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_2"
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1087
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dc9b74d0b735b10800000000000000
+      internalID: 1969052759059189037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_3"
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 1087
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d26b5f5bb2a82a60800000000000000
+      internalID: 7649542892731196119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_4"
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1087
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a50e598691f52af0800000000000000
+      internalID: -421665361237244512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_5"
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1087
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c13daf92c0751520800000000000000
+      internalID: 2672165935119151556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_6"
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1087
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a070e764488edd8f0800000000000000
+      internalID: -513999127634376950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_7"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1087
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482477836a473df80800000000000000
+      internalID: -8082988648939175292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_8"
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1087
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8a9c6a5e5ff9e60800000000000000
+      internalID: 7971360232163616968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_9"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1023
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8408dda4a7fb350800000000000000
+      internalID: 6034676487662094533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_10"
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1023
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344c1ae5114602750800000000000000
+      internalID: 6278127906319352899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_11"
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1023
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b257f73d566d190800000000000000
+      internalID: -7938045334143030401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_12"
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1023
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fc590b4e2526920800000000000000
+      internalID: 2982037045441318691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_13"
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1023
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b43706f3b4d1590800000000000000
+      internalID: -7701917052160488563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_14"
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1023
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74462baa182818950800000000000000
+      internalID: 6449579634797470791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_15"
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1023
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6e55bf204ae49e0800000000000000
+      internalID: -1635189281975310602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_16"
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1023
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358de79f2baad80f0800000000000000
+      internalID: -1113045847223904173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_17"
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 959
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee99f66a4f2eda440800000000000000
+      internalID: 4948861105942272494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_18"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 959
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b5362f74e284ce0800000000000000
+      internalID: -1420834795891237990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_19"
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 959
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f764eddad30ed00800000000000000
+      internalID: 999866934244048745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_20"
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 959
+        width: 68
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0d0989987aff5b0800000000000000
+      internalID: -5332359224371392263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_21"
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 959
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11194e646f6a49da0800000000000000
+      internalID: -5938938431913291503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_22"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 959
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6ef476573cef580800000000000000
+      internalID: -8791374513568749834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_23"
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 959
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517e5740e32555840800000000000000
+      internalID: 5212162570067502869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_24"
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 959
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83292e0a90098f920800000000000000
+      internalID: 3024325520807596600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_25"
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 959
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbe41d34cf36d580800000000000000
+      internalID: -8802778309578134593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_26"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 897
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0dff20fb95e51790800000000000000
+      internalID: -7559883941559141110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_27"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 895
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0b623ff1ee0c630800000000000000
+      internalID: 3945415094567350490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_28"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 895
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533baf620493c9050800000000000000
+      internalID: 5808580567095751477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_29"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 896
+        width: 74
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0b72ba158a2de80800000000000000
+      internalID: -8155270906497224540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_30"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 898
+        width: 73
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb39d60a95b73dd30800000000000000
+      internalID: 4455040081273394107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_31"
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 895
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57a5b4ff29c3d870800000000000000
+      internalID: 8706523712443492189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_32"
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 895
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59babedec8bb1fc00800000000000000
+      internalID: 932732811803863957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_33"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 895
+        width: 75
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e133aed8e8862a930800000000000000
+      internalID: 4152996767864599326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_34"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 831
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a9265d623430850800000000000000
+      internalID: 6341986534335617641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_35"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 831
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b667438a083a7580800000000000000
+      internalID: -8828682501703113040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_36"
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 831
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fffdf466eea3ee80800000000000000
+      internalID: -8150478596050386959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_37"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 835
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936b1e033f97cb4e0800000000000000
+      internalID: -1964561252036266439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_38"
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 831
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432c192d874cda910800000000000000
+      internalID: 1850351045127029300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_39"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 831
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554605bafb6819ad0800000000000000
+      internalID: -2697226544047168427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_40"
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ba5e904a62d2ff0800000000000000
+      internalID: -59348734103409896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_41"
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338b362f26445d400800000000000000
+      internalID: 348259737955186739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_42"
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 767
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a493f2d6729842190800000000000000
+      internalID: -7988109036619876022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_43"
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 767
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14618e2ef04b17460800000000000000
+      internalID: 7237764056485467713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_44"
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 767
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8108818b28b0e850800000000000000
+      internalID: 6404321167117123983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_45"
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 767
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be5be5ab1249af40800000000000000
+      internalID: 5740191886575623860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_46"
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 767
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6755c1a6c8d1e2d0800000000000000
+      internalID: -3251079108355598481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_47"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 767
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5b44f27220661a0800000000000000
+      internalID: -6816758618658654770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_48"
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 767
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d237df4ce7539c0800000000000000
+      internalID: -3948110113789498072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_49"
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 703
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae75e1f90ffe39540800000000000000
+      internalID: 5013614626934249450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_50"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 703
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea4452e24be29890800000000000000
+      internalID: -7452635760847205662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_51"
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 703
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609b344318886b3d0800000000000000
+      internalID: -3191213197436405498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_52"
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 703
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c975f8a5b2e5c4350800000000000000
+      internalID: 6002275943673976732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_53"
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 703
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3defb3685cd44970800000000000000
+      internalID: 8738351449194360124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_54"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 703
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b05c16a317f26530800000000000000
+      internalID: 3846908695491137713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_55"
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 703
+        width: 63
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd7564abc9ddb1f0800000000000000
+      internalID: -1027425671310901770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_56"
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 703
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3e5c648c302c8f0800000000000000
+      internalID: -521850448105839648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_57"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 639
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0799a4c1c6063ef50800000000000000
+      internalID: 6909472270763858288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_58"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 639
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa38fa9800898d160800000000000000
+      internalID: 7050552344725914543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_59"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 639
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9db5397b57a512b0800000000000000
+      internalID: -5614397349130027618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_60"
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 639
+        width: 68
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bfbdbf055252760800000000000000
+      internalID: 7432387789797981061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_61"
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 639
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38344ea33ed1e0060800000000000000
+      internalID: 6921502539097850755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_62"
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 639
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff6a802e1eba0060800000000000000
+      internalID: 6920552814012428275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_63"
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 639
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499d56dfaf7b21570800000000000000
+      internalID: 8436007340639377812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_64"
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 639
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a5b0bad85d2a2f0800000000000000
+      internalID: -962972565867111824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_65"
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 639
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02679c495568fa990800000000000000
+      internalID: -7372526362855639520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_66"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 577
+        width: 74
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a96fcb86c7a4c80800000000000000
+      internalID: -8337714970834331003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_67"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 575
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ca5a896317f10b0800000000000000
+      internalID: -5755757319453037497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_68"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 575
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f024082c40c6740800000000000000
+      internalID: 5146493707599613707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_69"
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 576
+        width: 74
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d612bed0f50da20800000000000000
+      internalID: 3085070258132839831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_70"
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 578
+        width: 73
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f356e57893f456130800000000000000
+      internalID: 3559338189009085759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_71"
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 575
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a83124b0164d0340800000000000000
+      internalID: 4831595012793907361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_72"
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 575
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931e3d04023b90980800000000000000
+      internalID: -8572123464615075527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_73"
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 575
+        width: 75
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb33981ef12be15d0800000000000000
+      internalID: -3089836444331985989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_74"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 511
+        width: 74
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89d926b01f522dd0800000000000000
+      internalID: -2512341116739004018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_75"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 511
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f492734d96f3fed0800000000000000
+      internalID: -2381288622646979336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_76"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 511
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e90c855764d4e20800000000000000
+      internalID: 3336400368765541970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_77"
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 515
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d672bf268065ca9e0800000000000000
+      internalID: -1608816372857755795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_78"
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 511
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b442c890ae4fe5a00800000000000000
+      internalID: 747303874209784907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_79"
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 511
+        width: 73
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030925194a7e576f0800000000000000
+      internalID: -687388674105372624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_80"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 447
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aff039fa167f9950800000000000000
+      internalID: 6458010248894545827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_81"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 447
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461b009d13b749a70800000000000000
+      internalID: 8832820223204700516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_82"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 385
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174e5a87c14f334a0800000000000000
+      internalID: -6614675024556727183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_83"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 386
+        width: 20
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3005e0b149a694730800000000000000
+      internalID: 3983832529727541251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_84"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 383
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d19580589644f560800000000000000
+      internalID: 7346574512148025808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_85"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 384
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d66b9964f50041b0800000000000000
+      internalID: -5674528983184873773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_86"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 386
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe073c3afe2d19650800000000000000
+      internalID: 6237998885571358959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_87"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 387
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b286b91811f3fca0800000000000000
+      internalID: -5984174394032356682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_88"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 386
+        width: 20
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26a79077518080a0800000000000000
+      internalID: -6881358018070993365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_89"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 383
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b8a98a1455c2190800000000000000
+      internalID: -7985914298744796331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_90"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8017a9a42e863d5b0800000000000000
+      internalID: -5344813011635113720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_91"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 322
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3442a90f6215dc220800000000000000
+      internalID: 2507749795202475075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_92"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 319
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9520aa2737446b070800000000000000
+      internalID: 8121754240644940377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_93"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 319
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847f8c99b3c9d65c0800000000000000
+      internalID: -4220545495979198648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_94"
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 322
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d3ea90bbd030f90800000000000000
+      internalID: -6988727099776418447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_95"
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 324
+        width: 21
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17758ac1d79cf8800800000000000000
+      internalID: 616933213161936753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_96"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 323
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a607a35e4d16410800000000000000
+      internalID: 1468689034492537416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_97"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 319
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad23b237fbdf0490800000000000000
+      internalID: -7777756176691548766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_98"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 255
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c83e7c73fe2b5f0800000000000000
+      internalID: -742267965706892160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_99"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 255
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0d2b937e38a5c10800000000000000
+      internalID: 2043090410094645478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_100"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 258
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767fcca560c9b6eb0800000000000000
+      internalID: -4725511832888084633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_101"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 262
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718b9c874b390b300800000000000000
+      internalID: 265874781344741399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_102"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 259
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09602525405d7630800000000000000
+      internalID: 3926382708042787084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_103"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 257
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03dbbfa5710f7fd40800000000000000
+      internalID: 5618223043269344560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_104"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 63
+        width: 20
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7521d784fd577fcf0800000000000000
+      internalID: -218576455049866665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_105"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 128
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6664655c483f0bfa0800000000000000
+      internalID: -5786857769599089050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_106"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 128
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde4e01762ca99950800000000000000
+      internalID: 6456380821917814493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_107"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 127
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f697112cd0a7590800000000000000
+      internalID: -7675807487731601628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_108"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 128
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53916bc0b650b6090800000000000000
+      internalID: -8040326752406988491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_109"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 130
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8189791d412bc89c0800000000000000
+      internalID: -3923565372861081576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_110"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 130
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399621d3ae64457e0800000000000000
+      internalID: -1777717981043594861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_111"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 128
+        width: 20
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad33adc0c54763210800000000000000
+      internalID: 1312364280126518234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_112"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01668f2caf15fb80800000000000000
+      internalID: -8361742308751286006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_113"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3a2b53ec6cca160800000000000000
+      internalID: 7038218906639705059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_114"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15210505b2c8dd580800000000000000
+      internalID: -8800723979153173935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_115"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd104dac289fe4dc0800000000000000
+      internalID: -3652707907606937124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_116"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b213209459573f5b0800000000000000
+      internalID: -5335791849468448469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_117"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 67
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf28622c2976db40800000000000000
+      internalID: 5464688428323450794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_118"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 65
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2480d2397dbb18d0800000000000000
+      internalID: -2874495608904711122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_119"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0d562244b5ee940800000000000000
+      internalID: 5327295757418877088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_120"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13219fbcf77399510800000000000000
+      internalID: 1556336168255689265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_121"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 3
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6074dbaa6f82c3350800000000000000
+      internalID: 5997713843642255110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_122"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7592bd542438ca0800000000000000
+      internalID: -6015891809439754256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_123"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 3
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a98c4d022b15a560800000000000000
+      internalID: 7324290202053937573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_124"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 20
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd40cfeb0681414b0800000000000000
+      internalID: -5470720843548195617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_0": 5399911606656523009
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_1": 3315597982136290908
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_10": 6278127906319352899
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_100": -4725511832888084633
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_101": 265874781344741399
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_102": 3926382708042787084
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_103": 5618223043269344560
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_104": -218576455049866665
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_105": -5786857769599089050
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_106": 6456380821917814493
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_107": -7675807487731601628
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_108": -8040326752406988491
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_109": -3923565372861081576
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_11": -7938045334143030401
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_110": -1777717981043594861
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_111": 1312364280126518234
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_112": -8361742308751286006
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_113": 7038218906639705059
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_114": -8800723979153173935
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_115": -3652707907606937124
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_116": -5335791849468448469
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_117": 5464688428323450794
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_118": -2874495608904711122
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_119": 5327295757418877088
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_12": 2982037045441318691
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_120": 1556336168255689265
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_121": 5997713843642255110
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_122": -6015891809439754256
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_123": 7324290202053937573
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_124": -5470720843548195617
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_13": -7701917052160488563
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_14": 6449579634797470791
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_15": -1635189281975310602
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_16": -1113045847223904173
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_17": 4948861105942272494
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_18": -1420834795891237990
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_19": 999866934244048745
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_2": 1969052759059189037
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_20": -5332359224371392263
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_21": -5938938431913291503
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_22": -8791374513568749834
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_23": 5212162570067502869
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_24": 3024325520807596600
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_25": -8802778309578134593
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_26": -7559883941559141110
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_27": 3945415094567350490
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_28": 5808580567095751477
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_29": -8155270906497224540
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_3": 7649542892731196119
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_30": 4455040081273394107
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_31": 8706523712443492189
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_32": 932732811803863957
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_33": 4152996767864599326
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_34": 6341986534335617641
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_35": -8828682501703113040
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_36": -8150478596050386959
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_37": -1964561252036266439
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_38": 1850351045127029300
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_39": -2697226544047168427
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_4": -421665361237244512
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_40": -59348734103409896
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_41": 348259737955186739
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_42": -7988109036619876022
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_43": 7237764056485467713
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_44": 6404321167117123983
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_45": 5740191886575623860
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_46": -3251079108355598481
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_47": -6816758618658654770
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_48": -3948110113789498072
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_49": 5013614626934249450
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_5": 2672165935119151556
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_50": -7452635760847205662
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_51": -3191213197436405498
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_52": 6002275943673976732
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_53": 8738351449194360124
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_54": 3846908695491137713
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_55": -1027425671310901770
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_56": -521850448105839648
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_57": 6909472270763858288
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_58": 7050552344725914543
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_59": -5614397349130027618
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_6": -513999127634376950
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_60": 7432387789797981061
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_61": 6921502539097850755
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_62": 6920552814012428275
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_63": 8436007340639377812
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_64": -962972565867111824
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_65": -7372526362855639520
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_66": -8337714970834331003
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_67": -5755757319453037497
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_68": 5146493707599613707
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_69": 3085070258132839831
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_7": -8082988648939175292
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_70": 3559338189009085759
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_71": 4831595012793907361
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_72": -8572123464615075527
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_73": -3089836444331985989
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_74": -2512341116739004018
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_75": -2381288622646979336
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_76": 3336400368765541970
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_77": -1608816372857755795
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_78": 747303874209784907
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_79": -687388674105372624
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_8": 7971360232163616968
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_80": 6458010248894545827
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_81": 8832820223204700516
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_82": -6614675024556727183
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_83": 3983832529727541251
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_84": 7346574512148025808
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_85": -5674528983184873773
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_86": 6237998885571358959
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_87": -5984174394032356682
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_88": -6881358018070993365
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_89": -7985914298744796331
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_9": 6034676487662094533
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_90": -5344813011635113720
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_91": 2507749795202475075
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_92": 8121754240644940377
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_93": -4220545495979198648
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_94": -6988727099776418447
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_95": 616933213161936753
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_96": 1468689034492537416
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_97": -7777756176691548766
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_98": -742267965706892160
+      "Horse_paint_beige\u200B\u200B_blacksaddled_bigsaddle_99": 2043090410094645478
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
